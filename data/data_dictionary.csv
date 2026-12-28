@@ -1,0 +1,159 @@
+﻿file,column,description
+data/codes_and_labels.csv,type,"codes_and_labels.csv: perspective or configuration; kde_map_summary.csv: llm, human or reddit"
+data/codes_and_labels.csv,label_in_figures,Short label used in figures and matrices
+data/codes_and_labels.csv,code_in_file_names,Code used in file and folder names
+data/codes_and_labels.csv,original_value,Value in the data files
+data/codes_and_labels.csv,max_output_tokens,"Token limit of the request (API parameter maxTokens). Applies to output_tokens only (answer + reasoning), not to input_tokens or total_tokens"
+data/human/santiago_human_named_entities.csv,source,"Human source: Wikipedia, Wikitravel, Wikivoyage, Britannica, chile.travel, Reddit"
+data/human/santiago_human_named_entities.csv,file_or_thread,File name of the source text or thread_id of the Reddit thread
+data/human/santiago_human_named_entities.csv,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+data/human/santiago_human_named_entities.csv,named_entity,Normalised named entity
+data/human/santiago_human_named_entities.csv,mentions,Number of mentions of this name in this text
+data/human/santiago_human_place_names.csv,source,"Human source: Wikipedia, Wikitravel, Wikivoyage, Britannica, chile.travel, Reddit"
+data/human/santiago_human_place_names.csv,file_or_thread,File name of the source text or thread_id of the Reddit thread
+data/human/santiago_human_place_names.csv,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+data/human/santiago_human_place_names.csv,place_name,Normalised place name (spelling variants merged; the city itself and generic words removed)
+data/human/santiago_human_place_names.csv,mentions,Number of mentions of this name in this text
+data/human/santiago_human_place_names.csv,latitude,"WGS 84, decimal degrees; empty = not found or not a point"
+data/human/santiago_human_place_names.csv,longitude,"WGS 84, decimal degrees; empty = not found or not a point"
+data/human/santiago_human_place_names.csv,comuna,Comuna that contains the point; empty = no point or point outside the 34 comunas. A few points lie in a comuna but not in the study area (Andes part of Lo Barnechea): use in_santiago to select the places on the maps
+data/human/santiago_human_place_names.csv,in_santiago,True = point inside Gran Santiago (34 comunas); only these places are on the KDE maps
+data/human/santiago_human_place_names.csv,geocoding_status,"point = geocoded; outside = outside by decision (e.g. the Andes); pending = metro lines, no single point; exclude = not a place; not found"
+data/human/santiago_human_place_names.csv,context_check,"Reason, if the location was decided or corrected by reading the name in its sentences; empty = automatic result kept"
+data/llm/santiago_llm_named_entities.csv,model,"LLM: gpt-5.5, claude-opus-4-8, gemini-3.5-flash, Mistral-Large-3, sonar-reasoning-pro"
+data/llm/santiago_llm_named_entities.csv,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+data/llm/santiago_llm_named_entities.csv,temperature,Temperature sent to the API; default = not sent
+data/llm/santiago_llm_named_entities.csv,reasoning_effort,Reasoning effort sent to the API; default = not sent
+data/llm/santiago_llm_named_entities.csv,repetition,Number of the independent generation (1-5) of the same configuration and perspective
+data/llm/santiago_llm_named_entities.csv,named_entity,Normalised named entity
+data/llm/santiago_llm_named_entities.csv,mentions,Number of mentions of this name in this text
+data/llm/santiago_llm_place_names.csv,model,"LLM: gpt-5.5, claude-opus-4-8, gemini-3.5-flash, Mistral-Large-3, sonar-reasoning-pro"
+data/llm/santiago_llm_place_names.csv,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+data/llm/santiago_llm_place_names.csv,temperature,Temperature sent to the API; default = not sent
+data/llm/santiago_llm_place_names.csv,reasoning_effort,Reasoning effort sent to the API; default = not sent
+data/llm/santiago_llm_place_names.csv,repetition,Number of the independent generation (1-5) of the same configuration and perspective
+data/llm/santiago_llm_place_names.csv,place_name,Normalised place name (spelling variants merged; the city itself and generic words removed)
+data/llm/santiago_llm_place_names.csv,mentions,Number of mentions of this name in this text
+data/llm/santiago_llm_place_names.csv,latitude,"WGS 84, decimal degrees; empty = not found or not a point"
+data/llm/santiago_llm_place_names.csv,longitude,"WGS 84, decimal degrees; empty = not found or not a point"
+data/llm/santiago_llm_place_names.csv,comuna,Comuna that contains the point; empty = no point or point outside the 34 comunas. A few points lie in a comuna but not in the study area (Andes part of Lo Barnechea): use in_santiago to select the places on the maps
+data/llm/santiago_llm_place_names.csv,in_santiago,True = point inside Gran Santiago (34 comunas); only these places are on the KDE maps
+data/llm/santiago_llm_place_names.csv,geocoding_status,"point = geocoded; outside = outside by decision (e.g. the Andes); pending = metro lines, no single point; exclude = not a place; not found"
+data/llm/santiago_llm_place_names.csv,context_check,"Reason, if the location was decided or corrected by reading the name in its sentences; empty = automatic result kept"
+data/llm/santiago_llm_token_usage_per_configuration.csv,model,"LLM: gpt-5.5, claude-opus-4-8, gemini-3.5-flash, Mistral-Large-3, sonar-reasoning-pro"
+data/llm/santiago_llm_token_usage_per_configuration.csv,temperature,Temperature sent to the API; default = not sent
+data/llm/santiago_llm_token_usage_per_configuration.csv,reasoning_effort,Reasoning effort sent to the API; default = not sent
+data/llm/santiago_llm_token_usage_per_configuration.csv,max_output_tokens,"Token limit of the request (API parameter maxTokens). Applies to output_tokens only (answer + reasoning), not to input_tokens or total_tokens"
+data/llm/santiago_llm_token_usage_per_configuration.csv,n_texts,Number of texts of the configuration (16 perspectives x 5 repetitions)
+data/llm/santiago_llm_token_usage_per_configuration.csv,input_tokens,"Prompt tokens as reported by the API (per request, or sum of the configuration)"
+data/llm/santiago_llm_token_usage_per_configuration.csv,output_tokens,"Output tokens including reasoning tokens as reported by the API (per request, or sum of the configuration)"
+data/llm/santiago_llm_token_usage_per_configuration.csv,total_tokens,"input_tokens + output_tokens; can be higher than max_output_tokens, because the limit does not include the input"
+data/llm/santiago_llm_token_usage_per_configuration.csv,mean_output_tokens_per_text,output_tokens / n_texts
+data/llm/santiago_llm_token_usage_per_request.csv,model,"LLM: gpt-5.5, claude-opus-4-8, gemini-3.5-flash, Mistral-Large-3, sonar-reasoning-pro"
+data/llm/santiago_llm_token_usage_per_request.csv,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+data/llm/santiago_llm_token_usage_per_request.csv,temperature,Temperature sent to the API; default = not sent
+data/llm/santiago_llm_token_usage_per_request.csv,reasoning_effort,Reasoning effort sent to the API; default = not sent
+data/llm/santiago_llm_token_usage_per_request.csv,repetition,Number of the independent generation (1-5) of the same configuration and perspective
+data/llm/santiago_llm_token_usage_per_request.csv,max_output_tokens,"Token limit of the request (API parameter maxTokens). Applies to output_tokens only (answer + reasoning), not to input_tokens or total_tokens"
+data/llm/santiago_llm_token_usage_per_request.csv,input_tokens,"Prompt tokens as reported by the API (per request, or sum of the configuration)"
+data/llm/santiago_llm_token_usage_per_request.csv,output_tokens,"Output tokens including reasoning tokens as reported by the API (per request, or sum of the configuration)"
+data/llm/santiago_llm_token_usage_per_request.csv,total_tokens,"input_tokens + output_tokens; can be higher than max_output_tokens, because the limit does not include the input"
+results/semantic_signature/human/jaccard_human_all_cells.csv,kind,place names or named entities
+results/semantic_signature/human/jaccard_human_all_cells.csv,source_1,First human source of the pair
+results/semantic_signature/human/jaccard_human_all_cells.csv,source_2,Second human source of the pair
+results/semantic_signature/human/jaccard_human_all_cells.csv,jaccard,Jaccard index; empty = no human text
+results/semantic_signature/human/jaccard_human_all_cells.csv,status,"overlap / no_overlap (both sets filled, nothing shared) / llm_empty, human_empty, one_empty (Jaccard 0 because one set is empty) / both_empty / no_human_text"
+results/semantic_signature/human/jaccard_human_all_cells.csv,n_1,Number of names of source_1
+results/semantic_signature/human/jaccard_human_all_cells.csv,n_2,Number of names of source_2
+results/semantic_signature/human/jaccard_human_all_cells.csv,n_shared,Number of shared names
+results/semantic_signature/human/jaccard_human_all_cells.csv,shared_names,"The shared names, separated by '; '"
+results/semantic_signature/human/jaccard_human_set_sizes.csv,source,"Human source: Wikipedia, Wikitravel, Wikivoyage, Britannica, chile.travel, Reddit"
+results/semantic_signature/human/jaccard_human_set_sizes.csv,n_places,Number of place names of the source
+results/semantic_signature/human/jaccard_human_set_sizes.csv,n_ne,Number of named entities of the source
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,setting,"Model configuration, short label (see codes_and_labels.csv)"
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,jaccard_places,Jaccard index of the place names; empty = not defined (both sets empty in every pair)
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,jaccard_ne,Jaccard index of the named entities; empty = not defined (both sets empty in every pair)
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,pairs_overlap_places,Number of the 10 repetition pairs with status overlap (place names)
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,pairs_no_overlap_places,Number of the 10 repetition pairs with status no_overlap (place names)
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,pairs_one_empty_places,Number of the 10 repetition pairs with status one_empty (place names)
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,pairs_both_empty_places,Number of the 10 repetition pairs with status both_empty (place names)
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,pairs_overlap_ne,Number of the 10 repetition pairs with status overlap (named entities)
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,pairs_no_overlap_ne,Number of the 10 repetition pairs with status no_overlap (named entities)
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,pairs_one_empty_ne,Number of the 10 repetition pairs with status one_empty (named entities)
+results/semantic_signature/llm/cross_perspective_jaccard_index/csv/jaccard_<configuration>.csv,pairs_both_empty_ne,Number of the 10 repetition pairs with status both_empty (named entities)
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,setting,"Model configuration, short label (see codes_and_labels.csv)"
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,rep_1,First repetition of the pair
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,rep_2,Second repetition of the pair
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,jaccard_places,Jaccard index of the place names; empty = not defined (both sets empty in every pair)
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,jaccard_ne,Jaccard index of the named entities; empty = not defined (both sets empty in every pair)
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,n_places_1,Number of place names in repetition rep_1
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,n_places_2,Number of place names in repetition rep_2
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,n_ne_1,Number of named entities in repetition rep_1
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,n_ne_2,Number of named entities in repetition rep_2
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,status_places,"overlap / no_overlap (both sets filled, nothing shared, Jaccard 0) / one_empty (Jaccard 0) / both_empty (not defined)"
+results/semantic_signature/llm/cross_perspective_jaccard_index/jaccard_all_repetition_pairs.csv,status_ne,"As status_places, for named entities"
+results/semantic_signature/llm_human/jaccard_index/jaccard_all_cells.csv,kind,place names or named entities
+results/semantic_signature/llm_human/jaccard_index/jaccard_all_cells.csv,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+results/semantic_signature/llm_human/jaccard_index/jaccard_all_cells.csv,setting,"Model configuration, short label (see codes_and_labels.csv)"
+results/semantic_signature/llm_human/jaccard_index/jaccard_all_cells.csv,human_source,Human source; 'Reddit (same persona)' = only the threads of the same perspective
+results/semantic_signature/llm_human/jaccard_index/jaccard_all_cells.csv,jaccard,Jaccard index; empty = no human text
+results/semantic_signature/llm_human/jaccard_index/jaccard_all_cells.csv,status,"overlap / no_overlap (both sets filled, nothing shared) / llm_empty, human_empty, one_empty (Jaccard 0 because one set is empty) / both_empty / no_human_text"
+results/semantic_signature/llm_human/jaccard_index/jaccard_all_cells.csv,n_llm,Number of names in the 5 LLM texts (union)
+results/semantic_signature/llm_human/jaccard_index/jaccard_all_cells.csv,n_human,Number of names in the human source (union)
+results/semantic_signature/llm_human/jaccard_index/jaccard_all_cells.csv,n_shared,Number of shared names
+results/semantic_signature/llm_human/jaccard_index/jaccard_all_cells.csv,shared_names,"The shared names, separated by '; '"
+results/spatial_signature/kde_map_summary.csv,map_file,"Path of the map below results/spatial_signature/; empty = no map, because no place lies in Gran Santiago"
+results/spatial_signature/kde_map_summary.csv,type,"codes_and_labels.csv: perspective or configuration; kde_map_summary.csv: llm, human or reddit"
+results/spatial_signature/kde_map_summary.csv,model,"LLM: gpt-5.5, claude-opus-4-8, gemini-3.5-flash, Mistral-Large-3, sonar-reasoning-pro"
+results/spatial_signature/kde_map_summary.csv,temperature,Temperature sent to the API; default = not sent
+results/spatial_signature/kde_map_summary.csv,reasoning_effort,Reasoning effort sent to the API; default = not sent
+results/spatial_signature/kde_map_summary.csv,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+results/spatial_signature/kde_map_summary.csv,human_source,Human source; 'Reddit (same persona)' = only the threads of the same perspective
+results/spatial_signature/kde_map_summary.csv,thread_id,Reddit thread: reddit_<perspective>_<number>; the same number as in the matrices ('Reddit: Tourist 1'); empty = not Reddit
+results/spatial_signature/kde_map_summary.csv,places_on_map,Number of different places on the map
+results/spatial_signature/kde_map_summary.csv,mentions_on_map,Number of mentions on the map (weights of the KDE)
+results/spatial_signature/kde_map_summary.csv,mentions_not_on_map,Mentions of places outside Gran Santiago or without coordinates
+results/spatial_signature/kde_map_summary.csv,top_5_places,Most mentioned places on the map (mentions)
+data/human/santiago_human_descriptions.xlsx,source,"Human source: Wikipedia, Wikitravel, Wikivoyage, Britannica, chile.travel, Reddit"
+data/human/santiago_human_descriptions.xlsx,thread_id,Reddit thread: reddit_<perspective>_<number>; the same number as in the matrices ('Reddit: Tourist 1'); empty = not Reddit
+data/human/santiago_human_descriptions.xlsx,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+data/human/santiago_human_descriptions.xlsx,link,URL of the source; empty for Reddit (removed)
+data/human/santiago_human_descriptions.xlsx,retrieved,Date of retrieval (websites); empty for Reddit (removed)
+data/human/santiago_human_descriptions.xlsx,license,Licence or status of the text
+data/human/santiago_human_descriptions.xlsx,description,"The text (LLM: generated text; human: source text, or a note where to find it)"
+data/human/santiago_human_descriptions.xlsx,description_file,File with the full original text below data/human/ (websites: cleaned version under the same name in descriptions_cleaned/)
+data/human/santiago_human_descriptions.xlsx,characters_cleaned,Length of the cleaned text that was analysed
+data/human/santiago_human_descriptions.xlsx,place_names,"Place names found by GPT-5.5, unique, as written in the text, separated by '; '"
+data/human/santiago_human_descriptions.xlsx,named_entities,"Other named entities found by GPT-5.5, unique, as written in the text, separated by '; '"
+data/human/santiago_reddit_threads.xlsx,thread_id,Reddit thread: reddit_<perspective>_<number>; the same number as in the matrices ('Reddit: Tourist 1'); empty = not Reddit
+data/human/santiago_reddit_threads.xlsx,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+data/human/santiago_reddit_threads.xlsx,subreddit,Subreddit of the thread
+data/human/santiago_reddit_threads.xlsx,original_language,Language of the original post
+data/human/santiago_reddit_threads.xlsx,title_original,"Title, original wording"
+data/human/santiago_reddit_threads.xlsx,text_original,"Post, original wording"
+data/human/santiago_reddit_threads.xlsx,top_comments_original,"Top 5 comments, original wording, separated by '---'"
+data/human/santiago_reddit_threads.xlsx,title_en,Title in English (machine translation if the original is Spanish)
+data/human/santiago_reddit_threads.xlsx,text_en,Post in English (machine translation if the original is Spanish)
+data/human/santiago_reddit_threads.xlsx,top_comments_en,"Top 5 comments in English (machine translation if the original is Spanish), separated by '---'"
+data/llm/santiago_llm_descriptions.xlsx,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+data/llm/santiago_llm_descriptions.xlsx,temperature,Temperature sent to the API; default = not sent
+data/llm/santiago_llm_descriptions.xlsx,reasoning_effort,Reasoning effort sent to the API; default = not sent
+data/llm/santiago_llm_descriptions.xlsx,repetition,Number of the independent generation (1-5) of the same configuration and perspective
+data/llm/santiago_llm_descriptions.xlsx,description,"The text (LLM: generated text; human: source text, or a note where to find it)"
+data/llm/santiago_llm_descriptions.xlsx,place_names,"Place names found by GPT-5.5, unique, as written in the text, separated by '; '"
+data/llm/santiago_llm_descriptions.xlsx,named_entities,"Other named entities found by GPT-5.5, unique, as written in the text, separated by '; '"
+data/llm/santiago_llm_descriptions_cleaned.xlsx,perspective,"Perspective: exact wording of the prompt in data/ and kde_map_summary.csv, short label in semantic_signature/ (see codes_and_labels.csv); empty = human text without a perspective"
+data/llm/santiago_llm_descriptions_cleaned.xlsx,temperature,Temperature sent to the API; default = not sent
+data/llm/santiago_llm_descriptions_cleaned.xlsx,reasoning_effort,Reasoning effort sent to the API; default = not sent
+data/llm/santiago_llm_descriptions_cleaned.xlsx,repetition,Number of the independent generation (1-5) of the same configuration and perspective
+data/llm/santiago_llm_descriptions_cleaned.xlsx,description,"The text (LLM: generated text; human: source text, or a note where to find it)"
+data/llm/santiago_llm_descriptions_cleaned.xlsx,place_names,"Place names found by GPT-5.5, unique, as written in the text, separated by '; '"
+data/llm/santiago_llm_descriptions_cleaned.xlsx,named_entities,"Other named entities found by GPT-5.5, unique, as written in the text, separated by '; '"
+results/semantic_signature/llm/cross_perspective_cosine_similarity/csv/cosine_<configuration>.csv,(matrix),"perspective x perspective, mean cosine similarity"
+results/semantic_signature/llm/cross_configuration_cosine_similarity/csv/cosine_<perspective>.csv,(matrix),"configuration x configuration, mean cosine similarity"
+results/semantic_signature/human/csv/jaccard_human_<place_names|named_entities>.csv,(matrix),"human source x human source, Jaccard index; every Reddit thread is a separate row"
+results/semantic_signature/llm_human/jaccard_index/<place_names|named_entities>/csv/jaccard_<...>_<perspective>.csv,(matrix),"configuration x human source, Jaccard index; empty = no human text"
+results/semantic_signature/llm_human/cosine_similarity/csv/cosine_<perspective>.csv,(matrix),"configuration x human source, mean cosine similarity; empty = no human text"
+results/semantic_signature/human_human/csv/cosine_human_human.csv,(matrix),"human source x human source, mean cosine similarity; diagonal = pairs of different texts, empty = only one text"

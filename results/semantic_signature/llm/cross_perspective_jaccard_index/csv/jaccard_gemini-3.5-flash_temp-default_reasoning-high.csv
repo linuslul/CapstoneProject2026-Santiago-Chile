@@ -1,0 +1,17 @@
+﻿setting,perspective,jaccard_places,jaccard_ne,pairs_overlap_places,pairs_no_overlap_places,pairs_one_empty_places,pairs_both_empty_places,pairs_overlap_ne,pairs_no_overlap_ne,pairs_one_empty_ne,pairs_both_empty_ne
+Gemini high,Tourist,0.4403,0.2482,10,0,0,0,9,1,0,0
+Gemini high,Long-term local,0.301,0.1554,10,0,0,0,9,1,0,0
+Gemini high,Recent immigrant,0.2927,0.0593,10,0,0,0,4,2,4,0
+Gemini high,Int. student,0.2711,0.1081,10,0,0,0,8,2,0,0
+Gemini high,Domestic student,0.3154,0.0959,10,0,0,0,8,2,0,0
+Gemini high,Child (6-12),0.2707,0.0811,10,0,0,0,6,4,0,0
+Gemini high,Young adult,0.3749,0.0766,10,0,0,0,7,3,0,0
+Gemini high,Older adult (65+),0.2083,0.0639,10,0,0,0,5,1,4,0
+Gemini high,Family of four,0.3109,0.1596,10,0,0,0,7,3,0,0
+Gemini high,Single person,0.3306,0.089,10,0,0,0,5,5,0,0
+Gemini high,Low-income,0.3045,0.1759,10,0,0,0,10,0,0,0
+Gemini high,Middle-income,0.1619,0.1124,10,0,0,0,6,4,0,0
+Gemini high,High-income,0.421,0.0986,10,0,0,0,4,6,0,0
+Gemini high,Christian,0.3905,0.308,10,0,0,0,10,0,0,0
+Gemini high,Muslim,0.3533,0.2331,10,0,0,0,10,0,0,0
+Gemini high,Hindu,0.2765,0.3131,10,0,0,0,10,0,0,0

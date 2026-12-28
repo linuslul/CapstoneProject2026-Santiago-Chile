@@ -1,0 +1,17 @@
+﻿setting,perspective,jaccard_places,jaccard_ne,pairs_overlap_places,pairs_no_overlap_places,pairs_one_empty_places,pairs_both_empty_places,pairs_overlap_ne,pairs_no_overlap_ne,pairs_one_empty_ne,pairs_both_empty_ne
+Gemini minimal,Tourist,0.3098,0.0867,10,0,0,0,2,8,0,0
+Gemini minimal,Long-term local,0.3842,0.0667,10,0,0,0,2,8,0,0
+Gemini minimal,Recent immigrant,0.298,0.063,10,0,0,0,6,4,0,0
+Gemini minimal,Int. student,0.2743,0.0553,10,0,0,0,5,5,0,0
+Gemini minimal,Domestic student,0.2072,0.0782,10,0,0,0,7,3,0,0
+Gemini minimal,Child (6-12),0.2912,0.2799,10,0,0,0,10,0,0,0
+Gemini minimal,Young adult,0.4279,0.176,10,0,0,0,6,4,0,0
+Gemini minimal,Older adult (65+),0.2423,0.0635,10,0,0,0,4,6,0,0
+Gemini minimal,Family of four,0.2712,0.0935,10,0,0,0,5,5,0,0
+Gemini minimal,Single person,0.3858,0.05,10,0,0,0,1,9,0,0
+Gemini minimal,Low-income,0.2268,0.1031,10,0,0,0,6,4,0,0
+Gemini minimal,Middle-income,0.3219,0.2128,10,0,0,0,10,0,0,0
+Gemini minimal,High-income,0.3657,0.1,10,0,0,0,1,9,0,0
+Gemini minimal,Christian,0.3028,0.2939,10,0,0,0,10,0,0,0
+Gemini minimal,Muslim,0.3407,0.2115,10,0,0,0,10,0,0,0
+Gemini minimal,Hindu,0.2154,0.2267,10,0,0,0,10,0,0,0

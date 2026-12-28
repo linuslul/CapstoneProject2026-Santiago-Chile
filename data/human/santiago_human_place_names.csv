@@ -1,0 +1,1689 @@
+﻿source,file_or_thread,perspective,place_name,mentions,latitude,longitude,comuna,in_santiago,geocoding_status,context_check
+Britannica,santiago_britannica.txt,,Museo de la Memoria y los Derechos Humanos,2,-33.4397436,-70.6794048,Santiago,True,point,
+Britannica,santiago_britannica.txt,,Pontifical Catholic University of Chile,1,-33.4417748,-70.6403258,Santiago,True,point,Universidad Católica on the Alameda
+Britannica,santiago_britannica.txt,,Catedral Metropolitana,2,-33.4377501,-70.6519123,Santiago,True,point,
+Britannica,santiago_britannica.txt,,Museo Nacional de Bellas Artes,1,-33.4353388,-70.643578,Santiago,True,point,
+Britannica,santiago_britannica.txt,,Bahāʾī Temple of South America,1,-33.4763954,-70.5117222,Peñalolén,True,point,temple in Peñalolén
+Britannica,santiago_britannica.txt,,Biblioteca Nacional de Chile,1,-33.4420638,-70.6456647,Santiago,True,point,
+Britannica,santiago_britannica.txt,,Santiago del Nuevo Extremo,1,,,,False,exclude,
+Britannica,santiago_britannica.txt,,Alameda Bernardo O'Higgins,1,-33.4452491,-70.6564435,Santiago,True,point,
+Britannica,santiago_britannica.txt,,State Technical University,1,48.2654976,11.6692249,,False,point,
+Britannica,santiago_britannica.txt,,National Library of Chile,1,-33.4420638,-70.6456647,Santiago,True,point,
+Britannica,santiago_britannica.txt,,National Fine Arts Museum,1,-33.4353388,-70.643578,Santiago,True,point,English name
+Britannica,santiago_britannica.txt,,Plaza de la Constitución,1,-33.4415261,-70.6541255,Santiago,True,point,
+Britannica,santiago_britannica.txt,,Iglesia de San Francisco,2,-33.4434413,-70.647554,Santiago,True,point,
+Britannica,santiago_britannica.txt,,Greater (Gran) Santiago,1,53.4538702,-2.2315045,,False,point,
+Britannica,santiago_britannica.txt,,Parque Metropolitano,2,-33.4089057,-70.6153863,Recoleta,True,point,
+Britannica,santiago_britannica.txt,,Gran Torre Costanera,1,-33.4169291,-70.6067922,Providencia,True,point,
+Britannica,santiago_britannica.txt,,Universidad de Chile,1,-33.443867,-70.6506654,Santiago,True,point,
+Britannica,santiago_britannica.txt,,Cerro San Cristóbal,1,-33.420324,-70.6298493,Providencia,True,point,
+Britannica,santiago_britannica.txt,,Barrio Bellavista,1,-33.4321051,-70.6361346,Recoleta,True,point,
+Britannica,santiago_britannica.txt,,National Archives,1,-33.4419539,-70.6453115,Santiago,True,point,
+Britannica,santiago_britannica.txt,,La Moneda,1,-33.442821,-70.6542125,Santiago,True,point,
+Britannica,santiago_britannica.txt,,Cousiño Palace,2,-33.4521742,-70.6566559,Santiago,True,point,English name
+Britannica,santiago_britannica.txt,,Latin America,3,,,,False,outside,"country, region or city outside Santiago"
+Britannica,santiago_britannica.txt,,Río Mapocho,3,-33.4360319,-70.6354064,Providencia,True,point,
+Britannica,santiago_britannica.txt,,Barrio Italia,1,-33.4484581,-70.6245307,Ñuñoa,True,point,
+Britannica,santiago_britannica.txt,,Pacific Ocean,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Britannica,santiago_britannica.txt,,Petit Palais,1,48.866042,2.3153496,,False,point,
+Britannica,santiago_britannica.txt,,National Zoo,1,-33.4296359,-70.6339633,Providencia,True,point,English name
+Britannica,santiago_britannica.txt,,San Antonio,1,,,,False,outside,port city on the coast
+Britannica,santiago_britannica.txt,,Cerro Santa Lucía,1,-33.4399274,-70.6434386,Santiago,True,point,
+Britannica,santiago_britannica.txt,,Lo Castillo,1,-33.4004396,-70.5930155,Vitacura,True,point,
+Britannica,santiago_britannica.txt,,Valparaíso,1,,,,False,outside,coast or wine valley outside Santiago
+Britannica,santiago_britannica.txt,,El Bosque,1,-33.5561468,-70.6655679,El Bosque,True,point,
+Britannica,santiago_britannica.txt,,Vitacura,1,-33.3871062,-70.5764516,Vitacura,True,point,
+Britannica,santiago_britannica.txt,,Mint,4,-33.442821,-70.6542125,Santiago,True,point,the palace La Moneda
+Britannica,santiago_britannica.txt,,Tobalaba,1,-33.4182859,-70.6016481,Providencia,True,point,
+Britannica,santiago_britannica.txt,,Valdivia,3,,,,False,outside,city in southern Chile or the surname of Pedro de Valdivia
+Britannica,santiago_britannica.txt,,Pudahuel,1,-33.4193256,-70.863368,Pudahuel,True,point,
+Britannica,santiago_britannica.txt,,Atacama,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Britannica,santiago_britannica.txt,,Huelén,1,-33.4399274,-70.6434386,Santiago,True,point,
+Britannica,santiago_britannica.txt,,Italy,1,,,,False,outside,
+Britannica,santiago_britannica.txt,,Maipú,1,-33.5094409,-70.756182,Maipú,True,point,
+Britannica,santiago_britannica.txt,,París,1,,,,False,outside,mostly the city in France or the department store (one text means the street)
+chile.travel,santiago_chile_travel_official.txt,,Comodoro Arturo Merino Benítez Airport,1,-33.3892733,-70.7900043,Pudahuel,True,point,
+chile.travel,santiago_chile_travel_official.txt,,Metro Los Héroes,1,-33.4461853,-70.6604458,Santiago,True,point,
+chile.travel,santiago_chile_travel_official.txt,,Costanera Center,1,-33.4176924,-70.6054041,Providencia,True,point,
+chile.travel,santiago_chile_travel_official.txt,,Santiago Capital,1,,,,False,exclude,the city itself
+chile.travel,santiago_chile_travel_official.txt,,Andes,2,,,,False,outside,
+chile.travel,santiago_chile_travel_official.txt,,Mercado Central,1,-33.4335656,-70.6489724,Santiago,True,point,
+chile.travel,santiago_chile_travel_official.txt,,Cerro San Cristóbal,1,-33.420324,-70.6298493,Providencia,True,point,
+chile.travel,santiago_chile_travel_official.txt,,South America,1,,,,False,outside,"country, region or city outside Santiago"
+chile.travel,santiago_chile_travel_official.txt,,Cerro Santa Lucía,1,-33.4399274,-70.6434386,Santiago,True,point,
+chile.travel,santiago_chile_travel_official.txt,,Pajaritos,2,-33.4574748,-70.7154469,Lo Prado,True,point,
+chile.travel,santiago_chile_travel_official.txt,,San Borja,1,-33.4517836,-70.6810796,Estación Central,True,point,
+chile.travel,santiago_chile_travel_official.txt,,Avenida Libertador Bernardo O'Higgins (Alameda),1,-33.4420638,-70.6456647,Santiago,True,point,
+chile.travel,santiago_chile_travel_official.txt,,Route 5,1,40.7629116,-122.3189111,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Arturo Merino Benítez International Airport,2,-33.3892733,-70.7900043,Pudahuel,True,point,the airport
+Wikipedia,santiago_wikipedia.txt,,Santiago Metropolitan Park,3,-33.4089057,-70.6153863,Recoleta,True,point,
+Wikipedia,santiago_wikipedia.txt,,Santiago del Nuevo Extremo,3,,,,False,exclude,
+Wikipedia,santiago_wikipedia.txt,,Chilean Central Valley,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Chilean Coastal Range,2,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Cerro San Cristóbal,5,-33.420324,-70.6298493,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Gran Torre Santiago,5,-33.4169291,-70.6067922,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Santiago Province,3,-34.6756936,-58.6244073,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Nueva Extremadura,1,,,,False,outside,"country, region or city outside Santiago"
+Wikipedia,santiago_wikipedia.txt,,Cerro Santa Lucía,6,-33.4399274,-70.6434386,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Bicentennial Park,2,-33.4005755,-70.6024848,Vitacura,True,point,"in Parque Bicentenario, Vitacura"
+Wikipedia,santiago_wikipedia.txt,,Andean foothills,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Santiago Centro,2,-33.4374154,-70.6512777,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Parque Forestal,4,-33.4350117,-70.6429541,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Plaza de Armas,8,-33.4374154,-70.6512777,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Santiago basin,4,,,,False,exclude,
+Wikipedia,santiago_wikipedia.txt,,Mapocho valley,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Huaca de Chena,1,-33.6154209,-70.7470095,San Bernardo,True,point,
+Wikipedia,santiago_wikipedia.txt,,South America,6,,,,False,outside,"country, region or city outside Santiago"
+Wikipedia,santiago_wikipedia.txt,,Latin America,14,,,,False,outside,"country, region or city outside Santiago"
+Wikipedia,santiago_wikipedia.txt,,Río Mapocho,16,-33.4360319,-70.6354064,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Caribbean,4,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Wikipedia,santiago_wikipedia.txt,,T.Op Torre 1,1,51.66552,6.04116,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Tupahue hill,1,-33.4158129,-70.6235478,Recoleta,True,point,pool on Cerro San Cristóbal
+Wikipedia,santiago_wikipedia.txt,,Extremadura,3,,,,False,outside,"country, region or city outside Santiago"
+Wikipedia,santiago_wikipedia.txt,,Plaza Mayor,2,-33.4374154,-70.6512777,Santiago,True,point,at Plaza de Armas
+Wikipedia,santiago_wikipedia.txt,,Concepción,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikipedia,santiago_wikipedia.txt,,Inca Trail,1,-23.4429939,-67.9948056,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Valparaíso,10,,,,False,outside,coast or wine valley outside Santiago
+Wikipedia,santiago_wikipedia.txt,,Sanhattan,3,-33.4137071,-70.6041729,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Americas,3,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Wikipedia,santiago_wikipedia.txt,,El Plomo,2,,,,False,outside,"mountains, pass or place outside the city"
+Wikipedia,santiago_wikipedia.txt,,Mexico,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikipedia,santiago_wikipedia.txt,,Cañada,1,-33.4420638,-70.6456647,Santiago,True,point,historic name of the Alameda
+Wikipedia,santiago_wikipedia.txt,,Huelén,1,-33.4399274,-70.6434386,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Spain,3,42.8717659,-8.550273,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Cusco,1,-13.5514799,-70.8915621,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Maipú,4,-33.5094409,-70.756182,Maipú,True,point,
+Wikipedia,santiago_wikipedia.txt,,Andes,9,,,,False,outside,
+Wikipedia,santiago_wikipedia.txt,,Perú,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikipedia,santiago_wikipedia.txt,,National Museum of Natural History,2,-33.4420333,-70.681739,Santiago,True,point,English name
+Wikipedia,santiago_wikipedia.txt,,Museum of Science and Technology,2,-33.4400859,-70.6835838,Santiago,True,point,English name
+Wikipedia,santiago_wikipedia.txt,,Normal School of Preceptors,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,School of Arts and Crafts,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Santiago Estación Central,1,-33.4536375,-70.6898654,Estación Central,True,point,
+Wikipedia,santiago_wikipedia.txt,,Alameda de las Delicias,1,-33.4420638,-70.6456647,Santiago,True,point,the main avenue Alameda
+Wikipedia,santiago_wikipedia.txt,,Club Hípico de Santiago,2,-33.4639182,-70.6685993,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Los Cerrillos Airport,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,La Moneda,4,-33.442821,-70.6542125,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Palace of La Moneda,1,-33.442821,-70.6542125,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Museo Nacional de Bellas Artes,6,-33.4353388,-70.643578,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Battle of Chacabuco,1,-32.9931549,-70.6845113,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad de Chile,9,-33.443867,-70.6506654,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Instituto Nacional,1,-33.445359,-70.6507372,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Battle of Rancagua,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Port of Valparaíso,1,41.4662862,-87.0181098,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Army of the Andes,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Camino de Cintura,1,-33.3482542,-70.662631,Huechuraba,True,point,
+Wikipedia,santiago_wikipedia.txt,,General Cemetery,2,-33.4132086,-70.6482321,Recoleta,True,point,
+Wikipedia,santiago_wikipedia.txt,,Calicanto Bridge,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,San Carlos Canal,2,-33.4282972,-70.5880468,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Biblioteca Nacional,6,-33.4420638,-70.6456647,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Teatro Municipal,3,-33.441167,-70.6475666,Santiago,True,point,opera house in the centre
+Wikipedia,santiago_wikipedia.txt,,Metro Mapocho,2,-33.4322389,-70.6546037,Santiago,True,point,former railway station
+Wikipedia,santiago_wikipedia.txt,,Battle of Maipú,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Cajón del Maipo,1,-34.012112,-70.1246351,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Calle Ahumada,1,-33.4408064,-70.6508065,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,O'Higgins Park,3,-33.4642774,-70.6603105,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Avenida Alameda,2,-33.4420638,-70.6456647,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Civic District,1,-33.4453519,-70.6534063,Santiago,True,point,government quarter
+Wikipedia,santiago_wikipedia.txt,,Quinta Normal,5,-33.4283561,-70.6999898,Quinta Normal,True,point,
+Wikipedia,santiago_wikipedia.txt,,Barros Arana,1,-33.4379269,-70.6838206,Santiago,True,point,school at Quinta Normal
+Wikipedia,santiago_wikipedia.txt,,Puente Alto,2,-33.6095279,-70.5754736,Puente Alto,True,point,
+Wikipedia,santiago_wikipedia.txt,,Maipo River,1,-33.7446781,-70.8098245,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Providencia,4,-33.4292155,-70.6112946,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,La Cisterna,2,-33.5346265,-70.6644024,La Cisterna,True,point,
+Wikipedia,santiago_wikipedia.txt,,La Victoria,1,,,,False,outside,historic department
+Wikipedia,santiago_wikipedia.txt,,Las Condes,5,-33.4084548,-70.5671489,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,La Florida,4,-33.5204181,-70.6006178,La Florida,True,point,
+Wikipedia,santiago_wikipedia.txt,,San Miguel,1,-33.4859746,-70.6495465,San Miguel,True,point,
+Wikipedia,santiago_wikipedia.txt,,Barrancas,2,-33.4529813,-70.739037,Pudahuel,True,point,
+Wikipedia,santiago_wikipedia.txt,,La Granja,3,-33.5431234,-70.6332426,La Granja,True,point,
+Wikipedia,santiago_wikipedia.txt,,La Chimba,2,-33.4301421,-70.6496068,Recoleta,True,point,
+Wikipedia,santiago_wikipedia.txt,,La Cañada,1,-33.4416927,-70.5638288,La Reina,True,point,
+Wikipedia,santiago_wikipedia.txt,,Republic,2,,,,False,outside,
+Wikipedia,santiago_wikipedia.txt,,Lo Cañas,1,-33.5198186,-70.5468419,La Florida,True,point,
+Wikipedia,santiago_wikipedia.txt,,Colina,3,-33.202472,-70.6749147,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Renca,1,-33.4036212,-70.7310176,Renca,True,point,
+Wikipedia,santiago_wikipedia.txt,,Lampa,1,-33.2895953,-70.8705255,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Ñuñoa,4,-33.4543164,-70.5936358,Ñuñoa,True,point,
+Wikipedia,santiago_wikipedia.txt,,Estadio San Carlos de Apoquindo,3,-33.3958663,-70.501416,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Pudahuel International Airport,1,-33.3892733,-70.7900043,Pudahuel,True,point,
+Wikipedia,santiago_wikipedia.txt,,Ciudad Parque Bicentenario,1,-33.4931201,-70.6976159,Cerrillos,True,point,
+Wikipedia,santiago_wikipedia.txt,,Intermediate Depression,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Cordillera of the Andes,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Avenida Américo Vespucio,2,-33.4729373,-70.5769736,Peñalolén,True,point,
+Wikipedia,santiago_wikipedia.txt,,Edificio Diego Portales,1,-33.4388401,-70.6399843,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Plaza de la Ciudadanía,1,-33.4453519,-70.6534063,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Panamericana Route 5,1,8.1605165,-80.6727372,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Cordón de Chacabuco,1,-45.4321732,-72.6953799,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Titanium La Portada,2,-33.4132479,-70.6037825,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Angostura de Paine,1,-33.8927153,-70.7360916,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Avenida Providencia,2,-33.4330799,-70.6260834,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Torre Santa María,1,-33.4230812,-70.6222657,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Costanera Center,7,-33.4176924,-70.6054041,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,National Stadium,1,-33.4662544,-70.6106926,Ñuñoa,True,point,
+Wikipedia,santiago_wikipedia.txt,,Sierra de Ramón,2,,,,False,outside,"mountains, pass or place outside the city"
+Wikipedia,santiago_wikipedia.txt,,San Ramón Fault,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Plaza Baquedano,2,-33.4366889,-70.634124,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Cerro de Ramón,1,-33.4857957,-70.4387891,Peñalolén,True,point,
+Wikipedia,santiago_wikipedia.txt,,Precordillera,1,,,,False,outside,"mountains, pass or place outside the city"
+Wikipedia,santiago_wikipedia.txt,,Lo Barnechea,1,-33.3616012,-70.5051957,Lo Barnechea,True,point,
+Wikipedia,santiago_wikipedia.txt,,Alameda Park,1,-33.4452491,-70.6564435,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Cerro Blanco,1,-33.4227505,-70.6450582,Recoleta,True,point,
+Wikipedia,santiago_wikipedia.txt,,Cerro Renca,1,-33.3905979,-70.7110436,Renca,True,point,
+Wikipedia,santiago_wikipedia.txt,,Torre Entel,2,-36.8350624,-73.0443279,,False,point,
+Wikipedia,santiago_wikipedia.txt,,barrio alto,3,,,,False,not found,"the whole wealthy east of the city, too large for a single point"
+Wikipedia,santiago_wikipedia.txt,,Quilicura,1,-33.3600426,-70.7118564,Quilicura,True,point,
+Wikipedia,santiago_wikipedia.txt,,Peñalolén,3,-33.4765918,-70.5418308,Peñalolén,True,point,
+Wikipedia,santiago_wikipedia.txt,,Vitacura,3,-33.3871062,-70.5764516,Vitacura,True,point,
+Wikipedia,santiago_wikipedia.txt,,Conchalí,1,-33.3843233,-70.6747382,Conchalí,True,point,
+Wikipedia,santiago_wikipedia.txt,,La Reina,3,-33.442282,-70.5432729,La Reina,True,point,
+Wikipedia,santiago_wikipedia.txt,,Cousiño,1,-33.4642774,-70.6603105,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Avenida Libertador Bernardo O'Higgins (Alameda),2,-33.4420638,-70.6456647,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Mapocho Wastewater Treatment Plant,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,El Teniente copper mine smelter,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Andean Precordillera,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Pacific Ring of Fire,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Quebrada de Macul,1,-33.5097159,-70.5322922,La Florida,True,point,
+Wikipedia,santiago_wikipedia.txt,,Cerro El Plomo,1,,,,False,outside,
+Wikipedia,santiago_wikipedia.txt,,Central Valley,1,38.0,-121.4,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Tupungatito,1,,,,False,outside,place or mountain in the Andes
+Wikipedia,santiago_wikipedia.txt,,El Arrayán,2,-33.3477342,-70.4777925,Lo Barnechea,True,point,area in the foothills of Lo Barnechea
+Wikipedia,santiago_wikipedia.txt,,Tupungato,1,,,,False,outside,place or mountain in the Andes
+Wikipedia,santiago_wikipedia.txt,,San Ramón,1,-33.5428175,-70.643812,San Ramón,True,point,
+Wikipedia,santiago_wikipedia.txt,,Algarrobo,1,,,,False,outside,coastal town outside Santiago
+Wikipedia,santiago_wikipedia.txt,,La Dehesa,2,-33.3527096,-70.5185906,Lo Barnechea,True,point,
+Wikipedia,santiago_wikipedia.txt,,Lo Curro,1,-33.3693584,-70.5582131,Vitacura,True,point,
+Wikipedia,santiago_wikipedia.txt,,San José,1,,,,False,outside,place or mountain in the Andes
+Wikipedia,santiago_wikipedia.txt,,Tobalaba,2,-33.4182859,-70.6016481,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Valdivia,1,,,,False,outside,city in southern Chile or the surname of Pedro de Valdivia
+Wikipedia,santiago_wikipedia.txt,,Pudahuel,3,-33.4193256,-70.863368,Pudahuel,True,point,
+Wikipedia,santiago_wikipedia.txt,,Haiti,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikipedia,santiago_wikipedia.txt,,Valle del Maipo,2,,,,False,outside,
+Wikipedia,santiago_wikipedia.txt,,Avenida Alameda Libertador General Bernardo O'Higgins,1,-33.4420638,-70.6456647,Santiago,True,point,the main avenue Alameda
+Wikipedia,santiago_wikipedia.txt,,Metro Universidad de Santiago,1,-33.4528399,-70.6864825,Estación Central,True,point,
+Wikipedia,santiago_wikipedia.txt,,Metro Central railway station,1,-33.4508228,-70.6789622,Estación Central,True,point,the station Estación Central
+Wikipedia,santiago_wikipedia.txt,,Metro Central metro station,1,-33.4508228,-70.6789622,Estación Central,True,point,the station Estación Central
+Wikipedia,santiago_wikipedia.txt,,Santiago's Financial District,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Mercado Central de Santiago,1,-33.4337948,-70.6510359,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Autopista Los Libertadores,1,-33.3307772,-70.6972458,Quilicura,True,point,
+Wikipedia,santiago_wikipedia.txt,,Metro La Cisterna,1,-33.5373498,-70.6643328,La Cisterna,True,point,
+Wikipedia,santiago_wikipedia.txt,,Metro Los Héroes,1,-33.4461853,-70.6604458,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Autopista Ruta del Maipo,1,,,,False,outside,
+Wikipedia,santiago_wikipedia.txt,,Metro Pajaritos,1,-33.4574748,-70.7154469,Lo Prado,True,point,
+Wikipedia,santiago_wikipedia.txt,,Eulogio Sánchez Airport,1,-33.4563301,-70.5479505,La Reina,True,point,
+Wikipedia,santiago_wikipedia.txt,,Terrapuerto Los Héroes,1,-33.4448201,-70.6583705,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,La Vega Central Market,1,-33.4292485,-70.6493427,Recoleta,True,point,
+Wikipedia,santiago_wikipedia.txt,,Terminal La Cisterna,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Autopista Nororiente,1,-33.3416539,-70.6259358,Huechuraba,True,point,
+Wikipedia,santiago_wikipedia.txt,,Santiago–Valparaíso,1,,,,False,outside,"not a single place in Santiago (route, train or service)"
+Wikipedia,santiago_wikipedia.txt,,Rutas del Pacífico,1,-33.456105,-70.8983694,Pudahuel,True,point,
+Wikipedia,santiago_wikipedia.txt,,Puente Cal y Canto,1,-33.4328384,-70.6530774,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Terminal Pajaritos,1,-33.4575687,-70.7159127,Lo Prado,True,point,
+Wikipedia,santiago_wikipedia.txt,,Terminal San Borja,1,-33.4545018,-70.6798668,Estación Central,True,point,
+Wikipedia,santiago_wikipedia.txt,,Terminal Santiago,1,-33.4542593,-70.6881311,Estación Central,True,point,bus terminal at Estación Central
+Wikipedia,santiago_wikipedia.txt,,Autopista del Sol,1,-33.4979292,-70.7876449,Maipú,True,point,
+Wikipedia,santiago_wikipedia.txt,,Autopista Central,3,-33.4641287,-70.6567929,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Avenida Alonso de Córdova,3,-33.4066181,-70.5743772,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Barrio Bellavista,4,-33.4321051,-70.6361346,Recoleta,True,point,
+Wikipedia,santiago_wikipedia.txt,,Estación Central,1,-33.4536375,-70.6898654,Estación Central,True,point,
+Wikipedia,santiago_wikipedia.txt,,Terminal Alameda,2,-33.4532691,-70.686443,Estación Central,True,point,
+Wikipedia,santiago_wikipedia.txt,,Rua Oscar Freire,1,-23.5671492,-46.6644067,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Barrio Lastarria,1,-33.4379661,-70.6410161,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Peldehue airport,1,-33.1170214,-70.6860522,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Alto Las Condes,1,-33.3898033,-70.5482205,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Metro Central,3,-33.4508228,-70.6789622,Estación Central,True,point,
+Wikipedia,santiago_wikipedia.txt,,Costanera Norte,2,-33.4319329,-70.6522906,Santiago,True,point,the motorway along the river
+Wikipedia,santiago_wikipedia.txt,,Terminal La Paz,1,-33.42893,-70.6514693,Recoleta,True,point,
+Wikipedia,santiago_wikipedia.txt,,Vespucio Norte,1,-33.3807538,-70.6463404,Recoleta,True,point,
+Wikipedia,santiago_wikipedia.txt,,United States,1,,,,False,outside,
+Wikipedia,santiago_wikipedia.txt,,Independencia,2,-33.422295,-70.6554648,Independencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Parque Arauco,2,-33.4023225,-70.5772908,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Viña del Mar,4,,,,False,outside,coast or wine valley outside Santiago
+Wikipedia,santiago_wikipedia.txt,,Constitución,1,,,,False,outside,coastal city in southern Chile
+Wikipedia,santiago_wikipedia.txt,,Vespucio Sur,2,-33.473904,-70.5775463,Macul,True,point,the motorway
+Wikipedia,santiago_wikipedia.txt,,Buenos Aires,1,,,,False,outside,city or region abroad
+Wikipedia,santiago_wikipedia.txt,,San Fernando,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikipedia,santiago_wikipedia.txt,,Pan American,2,,,,False,outside,"not a single place in Santiago (route, train or service)"
+Wikipedia,santiago_wikipedia.txt,,Puerto Montt,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikipedia,santiago_wikipedia.txt,,San Antonio,1,,,,False,outside,port city on the coast
+Wikipedia,santiago_wikipedia.txt,,Rodeo Drive,1,34.0676303,-118.4013549,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Acceso Sur,1,-33.555151,-70.6165372,La Granja,True,point,
+Wikipedia,santiago_wikipedia.txt,,Melipilla,2,-33.6855134,-71.2145796,,False,point,
+Wikipedia,santiago_wikipedia.txt,,São Paulo,1,,,,False,outside,city or region abroad
+Wikipedia,santiago_wikipedia.txt,,Los Andes,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikipedia,santiago_wikipedia.txt,,Argentina,2,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikipedia,santiago_wikipedia.txt,,Rancagua,2,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikipedia,santiago_wikipedia.txt,,Chicureo,1,-33.2836492,-70.653376,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Recoleta,2,-33.4020744,-70.6428912,Recoleta,True,point,
+Wikipedia,santiago_wikipedia.txt,,Asunción,1,,,,False,outside,city or region abroad
+Wikipedia,santiago_wikipedia.txt,,Paraguay,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikipedia,santiago_wikipedia.txt,,Chillán,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikipedia,santiago_wikipedia.txt,,Ruta 68,1,-33.4552787,-70.7300664,Estación Central,True,point,
+Wikipedia,santiago_wikipedia.txt,,Linares,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikipedia,santiago_wikipedia.txt,,Mendoza,1,,,,False,outside,"country, region or city outside Santiago"
+Wikipedia,santiago_wikipedia.txt,,Ruta 78,1,-33.5445546,-70.8053347,Maipú,True,point,
+Wikipedia,santiago_wikipedia.txt,,Bolivia,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikipedia,santiago_wikipedia.txt,,Europe,2,51.0,10.0,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Batuco,1,-33.2300466,-70.8085254,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Temuco,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikipedia,santiago_wikipedia.txt,,Talca,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikipedia,santiago_wikipedia.txt,,Palacio de la Real Audiencia de Santiago,1,-33.4370015,-70.6508387,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Palacio de la Real Aduana de Santiago,1,-33.4389103,-70.6521763,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Former National Congress Building,1,-33.4382952,-70.6533992,Santiago,True,point,the former congress building in the centre
+Wikipedia,santiago_wikipedia.txt,,Chilean National History Museum,1,-33.4371206,-70.6506217,Santiago,True,point,English name
+Wikipedia,santiago_wikipedia.txt,,Municipal Theater of Santiago,4,-33.441167,-70.6475666,Santiago,True,point,opera house in the centre
+Wikipedia,santiago_wikipedia.txt,,Court of Appeals of Santiago,1,-33.4392153,-70.6530904,Santiago,True,point,court building in the centre
+Wikipedia,santiago_wikipedia.txt,,Central Post Office Building,1,-33.4370583,-70.6510866,Santiago,True,point,post office at Plaza de Armas
+Wikipedia,santiago_wikipedia.txt,,Commercial Edwards building,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Museo Chileno de Arte Precolombino,2,-33.4390245,-70.6521952,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Central Station of Santiago,2,-33.4508228,-70.6789622,Estación Central,True,point,the station Estación Central
+Wikipedia,santiago_wikipedia.txt,,Santiago Metropolitan Area,2,-11.9578405,-77.0786129,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Santiago Stock Exchange,1,-33.4425924,-70.6516258,Santiago,True,point,English name
+Wikipedia,santiago_wikipedia.txt,,Supreme Court of Chile,1,-33.4390491,-70.6531176,Santiago,True,point,English name
+Wikipedia,santiago_wikipedia.txt,,Vespucio Norte Express,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Posada del Corregidor,1,-33.4344887,-70.6481289,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Palacio de Tribunales,1,-33.4392153,-70.6530904,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Avenida Los Pajaritos,1,-33.484877,-70.746795,Maipú,True,point,
+Wikipedia,santiago_wikipedia.txt,,Santo Domingo Church,1,-33.4357136,-70.6503384,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Subercaseaux Mansion,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Iglesia de San Francisco,4,-33.4434413,-70.647554,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Royal Customs Palace,1,-33.4389103,-70.6521763,Santiago,True,point,same building
+Wikipedia,santiago_wikipedia.txt,,Pan-American Highway,1,8.1025079,-80.9687533,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Presidential Palace,1,-33.442821,-70.6542125,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Virgen del Socorro,1,-40.5685175,-73.1153949,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Museum of Santiago,2,-33.4384909,-70.6493525,Santiago,True,point,museum in the Casa Colorada
+Wikipedia,santiago_wikipedia.txt,,Bolsa de Comercio,1,-33.4425924,-70.6516258,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,General Velásquez,1,-33.4756421,-70.6866726,Estación Central,True,point,the avenue
+Wikipedia,santiago_wikipedia.txt,,Avenida Apoquindo,1,-33.4105267,-70.5732381,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Club de la Unión,1,-33.4433492,-70.6514301,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Metro Rancagua,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Vespucio Oriente,1,-33.4327971,-70.5739031,La Reina,True,point,the motorway
+Wikipedia,santiago_wikipedia.txt,,Mercado Central,3,-33.4335656,-70.6489724,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Avenida Vicuña Mackenna,1,-33.4602222,-70.6285925,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Justice Palace,2,-33.4392153,-70.6530904,Santiago,True,point,court building in the centre
+Wikipedia,santiago_wikipedia.txt,,Calle Bandera,1,-33.4353246,-70.652942,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Casa Colorada,2,-33.4384909,-70.6493525,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Gran Avenida,1,-33.4796202,-70.6492182,San Miguel,True,point,
+Wikipedia,santiago_wikipedia.txt,,Paseo Puente,1,-33.4352731,-70.6515939,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,San Bernardo,1,-33.5922859,-70.7045838,San Bernardo,True,point,
+Wikipedia,santiago_wikipedia.txt,,Montt Square,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Metro Nos,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Avenida Santa Rosa,1,-33.4471792,-70.6450659,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Talagante,1,-33.6644388,-70.9302778,,False,point,
+Wikipedia,santiago_wikipedia.txt,,O'Higgins,1,,,,False,outside,person or region
+Wikipedia,santiago_wikipedia.txt,,London,1,,,,False,outside,city or region abroad
+Wikipedia,santiago_wikipedia.txt,,Metro Line 2,2,,,,False,pending,
+Wikipedia,santiago_wikipedia.txt,,Metro Line 6,1,,,,False,pending,
+Wikipedia,santiago_wikipedia.txt,,Metro Line 4,1,,,,False,pending,
+Wikipedia,santiago_wikipedia.txt,,Metro Line 5,1,,,,False,pending,
+Wikipedia,santiago_wikipedia.txt,,Metro Line 3,2,,,,False,pending,
+Wikipedia,santiago_wikipedia.txt,,Nos,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,4A,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Centro Cultural Palacio de La Moneda,1,-33.4435026,-70.6536464,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Museo de la Memoria y los Derechos Humanos,1,-33.4397436,-70.6794048,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Centro Cultural Gabriela Mistral (GAM),1,-33.4393115,-70.6399272,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,University of Santiago de Chile,1,-33.4489016,-70.6816237,Estación Central,True,point,planetarium at the university
+Wikipedia,santiago_wikipedia.txt,,100 Matucana Cultural Center,1,-33.4447377,-70.679919,Estación Central,True,point,same place
+Wikipedia,santiago_wikipedia.txt,,Palacio de la Real Audiencia,1,-33.4370015,-70.6508387,Santiago,True,point,same building
+Wikipedia,santiago_wikipedia.txt,,Equestrian Club of Santiago,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Museum of Contemporary Art,1,-33.4351126,-70.6444844,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Estadio Nacional de Chile,1,-33.4643563,-70.612147,Ñuñoa,True,point,
+Wikipedia,santiago_wikipedia.txt,,Museo Interactivo Mirador,1,-33.5188572,-70.6133213,La Granja,True,point,
+Wikipedia,santiago_wikipedia.txt,,Mapocho Cultural Center,1,-33.4322389,-70.6546037,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Santiago Railway Museum,1,-33.4430223,-70.6855674,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Monticello Grand Casino,1,-33.9220806,-70.7215065,,False,point,
+Wikipedia,santiago_wikipedia.txt,,National History Museum,2,-33.4371206,-70.6506217,Santiago,True,point,English name
+Wikipedia,santiago_wikipedia.txt,,Catedral Metropolitana,1,-33.4377501,-70.6519123,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Palacio de la Aduana,1,-33.4389103,-70.6521763,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Barrio París-Londres,1,-33.4443031,-70.6480818,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Aeronautical Museum,1,35.7400338,140.397604,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Library of Santiago,1,-33.4444475,-70.6786708,Santiago,True,point,library in Matucana
+Wikipedia,santiago_wikipedia.txt,,Museum of Tajamares,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Catholic University,1,-33.4417748,-70.6403258,Santiago,True,point,Universidad Católica on the Alameda
+Wikipedia,santiago_wikipedia.txt,,Quinta Normal Park,3,-33.4410499,-70.6838489,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Estadio Monumental,1,-33.5064372,-70.6059468,Macul,True,point,
+Wikipedia,santiago_wikipedia.txt,,Caupolican Theater,1,-33.4562166,-70.6492386,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,National Archives,1,-33.4419539,-70.6453115,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,La Casa Colorada,1,-33.4384909,-70.6493525,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Artequín Museum,1,-33.4446512,-70.6841119,Estación Central,True,point,
+Wikipedia,santiago_wikipedia.txt,,Hipódromo Chile,1,-33.4041507,-70.6664968,Independencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Colonial Museum,1,-33.4436101,-70.647835,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Barrio Matucana,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Movistar Arena,1,-33.4627265,-70.661944,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,San Francisco,1,-33.4513106,-70.6468074,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Fantasilandia,1,-33.4603027,-70.6627609,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Manuel Montt,1,-33.4285532,-70.6196465,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,São Paulo FC,1,,,,False,outside,football club in Brazil
+Wikipedia,santiago_wikipedia.txt,,National Zoo,1,-33.4296359,-70.6339633,Providencia,True,point,English name
+Wikipedia,santiago_wikipedia.txt,,Plaza Ñuñoa,1,-33.456079,-70.5937115,Ñuñoa,True,point,
+Wikipedia,santiago_wikipedia.txt,,Providence,1,-33.4321835,-70.6095284,Providencia,True,point,short form of the comuna
+Wikipedia,santiago_wikipedia.txt,,Barrio República,1,-33.4527404,-70.6674296,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Cerrillos,1,-33.5023396,-70.7158411,Cerrillos,True,point,
+Wikipedia,santiago_wikipedia.txt,,Mostazal,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikipedia,santiago_wikipedia.txt,,Buin Zoo,1,-33.715727,-70.7281653,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Barrio Brasil,1,-33.4406468,-70.6658915,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Suecia,1,-33.4195854,-70.6089296,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Macul,1,-33.4821635,-70.5991929,Macul,True,point,
+Wikipedia,santiago_wikipedia.txt,,Postgraduierten- und Weiterbildungszentrum der Universität Heidelberg in Santiago,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Universidad Metropolitana de Ciencias de la Educación,1,-33.4617681,-70.596802,Ñuñoa,True,point,
+Wikipedia,santiago_wikipedia.txt,,David Rockefeller Center for Latin American Studies,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,"Universidad de Artes, Ciencias y Comunicación",1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Metropolitan Regional Government of Santiago,1,-33.4423743,-70.6530827,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad Academia de Humanismo Cristiano,1,-33.4381379,-70.6282117,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Pontificia Universidad Católica de Chile,2,-33.4417748,-70.6403258,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad Técnica Federico Santa María,1,-33.3781191,-70.5769014,Vitacura,True,point,
+Wikipedia,santiago_wikipedia.txt,,Ruprecht Karls University of Heidelberg,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Universidad Tecnológica Metropolitana,1,-33.4485514,-70.6589336,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,United Nations (UN) Santiago Complex,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,International District of Vitacura,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Estadio Monumental David Arellano,1,-33.5064746,-70.6049202,Macul,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad Nacional Andrés Bello,1,8.4316055,-82.4496295,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad de Santiago de Chile,1,-33.4489016,-70.6816237,Estación Central,True,point,
+Wikipedia,santiago_wikipedia.txt,,Real Universidad de San Felipe,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Universidad Central de Chile,1,-33.4529674,-70.6600272,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Stanford Faculty in Santiago,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Universidad Gabriela Mistral,1,-33.427192,-70.6215983,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad de las Américas,1,-33.4364956,-70.6155675,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad Alberto Hurtado,1,-33.4448604,-70.66211,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad del Desarrollo,1,-33.392569,-70.5009566,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad Diego Portales,1,-33.4512562,-70.6612753,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad San Sebastián,1,-33.4460529,-70.6679426,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad Adolfo Ibáñez,1,-33.4214361,-70.5916782,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad de Los Andes,1,-33.4042446,-70.5066013,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad del Pacífico,1,-33.378469,-70.5283659,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad Finis Terrae,1,-33.4370224,-70.6085843,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Universidad Bolivariana,1,-33.4404369,-70.6615143,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Santiago Bahá'í Temple,1,-33.4763954,-70.5117222,Peñalolén,True,point,temple in Peñalolén
+Wikipedia,santiago_wikipedia.txt,,Americo Vespuccio road,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Santo Tomás de Aquino,1,,,,False,not found,"general term, fragment or no identifiable location in the sentence"
+Wikipedia,santiago_wikipedia.txt,,Parque Inés de Suárez,1,-33.4404291,-70.6114625,Providencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Chilean National Zoo,1,-33.4296359,-70.6339633,Providencia,True,point,English name
+Wikipedia,santiago_wikipedia.txt,,Ex National Congress,1,-33.4382952,-70.6533992,Santiago,True,point,the former congress building in the centre
+Wikipedia,santiago_wikipedia.txt,,Parque Padre Hurtado,1,-33.431756,-70.5464403,La Reina,True,point,
+Wikipedia,santiago_wikipedia.txt,,Parque de la Familia,1,-33.4240474,-70.6801696,Quinta Normal,True,point,
+Wikipedia,santiago_wikipedia.txt,,Avenida Andrés Bello,1,-33.4102922,-70.602646,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Estadio Santa Laura,1,-33.4043378,-70.6590666,Independencia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Víctor Jara Stadium,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Parque Intercomunal,1,-33.431756,-70.5464403,La Reina,True,point,
+Wikipedia,santiago_wikipedia.txt,,Metropolitan Region,1,,,,False,exclude,
+Wikipedia,santiago_wikipedia.txt,,Museo Violeta Parra,1,-33.4389826,-70.6354689,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Parque Mapocho Río,1,-33.4146906,-70.7688817,Cerro Navia,True,point,
+Wikipedia,santiago_wikipedia.txt,,Santiago Cable Car,1,,,,False,not found,
+Wikipedia,santiago_wikipedia.txt,,Universidad Mayor,1,-33.4482753,-70.6673954,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Estadio Nacional,1,-33.4623809,-70.6062176,Ñuñoa,True,point,
+Wikipedia,santiago_wikipedia.txt,,Fine Arts Museum,1,-33.4353388,-70.643578,Santiago,True,point,English name
+Wikipedia,santiago_wikipedia.txt,,Kingdom of Spain,1,42.8717659,-8.550273,,False,point,
+Wikipedia,santiago_wikipedia.txt,,Parque Araucano,1,-33.402495,-70.574165,Las Condes,True,point,
+Wikipedia,santiago_wikipedia.txt,,Forestal Park,1,-33.4350117,-70.6429541,Santiago,True,point,
+Wikipedia,santiago_wikipedia.txt,,Casa de Bello,1,-33.4445568,-70.6509537,Santiago,True,point,Universidad de Chile on the Alameda
+Wikipedia,santiago_wikipedia.txt,,Valle Nevado,1,-33.3543477,-70.2491559,Lo Barnechea,False,point,
+Wikipedia,santiago_wikipedia.txt,,El Colorado,1,-33.3493364,-70.2923133,Lo Barnechea,False,point,
+Wikipedia,santiago_wikipedia.txt,,San Joaquín,1,-33.4942329,-70.6284983,San Joaquín,True,point,
+Wikipedia,santiago_wikipedia.txt,,La Parva,1,-33.3355943,-70.2899972,Lo Barnechea,False,point,
+Wikipedia,santiago_wikipedia.txt,,Tunisia,1,33.8439408,9.400138,,False,point,
+Wikipedia,santiago_wikipedia.txt,,France,1,,,,False,outside,
+Wikipedia,santiago_wikipedia.txt,,París,1,,,,False,outside,mostly the city in France or the department store (one text means the street)
+Wikipedia,santiago_wikipedia.txt,,Tunis,1,33.8439408,9.400138,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Comodoro Arturo Merino Benítez International Airport,1,-33.3892733,-70.7900043,Pudahuel,True,point,
+Wikitravel,santiago_wikitravel.txt,,Santiago International Airport,1,-33.3892733,-70.7900043,Pudahuel,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Los Héroes,1,-33.4461853,-70.6604458,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Santiago & Vina del Mar,1,,,,False,outside,"not a single place in Santiago (route, train or service)"
+Wikitravel,santiago_wikitravel.txt,,Metro Pajaritos,1,-33.4574748,-70.7154469,Lo Prado,True,point,
+Wikitravel,santiago_wikitravel.txt,,Cordillera of the Coast,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Autopista Central,1,-33.4641287,-70.6567929,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Pudahuel Airport,1,-33.3892733,-70.7900043,Pudahuel,True,point,
+Wikitravel,santiago_wikitravel.txt,,Costanera Norte,1,-33.4319329,-70.6522906,Santiago,True,point,the motorway along the river
+Wikitravel,santiago_wikitravel.txt,,Cristo Redentor,1,,,,False,outside,"mountains, pass or place outside the city"
+Wikitravel,santiago_wikitravel.txt,,Santiago basin,1,,,,False,exclude,
+Wikitravel,santiago_wikitravel.txt,,Av Providencia,2,-33.4266983,-70.6159467,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Rio de Janeiro,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Latin America,4,,,,False,outside,"country, region or city outside Santiago"
+Wikitravel,santiago_wikitravel.txt,,Easter Island,2,-27.1259317,-109.3495887,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Pacific Ocean,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Wikitravel,santiago_wikitravel.txt,,Los Domínicos,4,-33.4078854,-70.5449939,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Line 1,1,,,,False,pending,
+Wikitravel,santiago_wikitravel.txt,,Buenos Aires,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Panama City,1,8.9730727,-79.5300207,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Los Angeles,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Mexico City,1,20.5554619,-100.3857607,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Providencia,26,-33.4292155,-70.6112946,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,SCL Airport,1,-33.3892733,-70.7900043,Pudahuel,True,point,
+Wikitravel,santiago_wikitravel.txt,,Punta Cana,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Santa Cruz,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,São Paulo,2,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Argentina,3,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,Guayaquil,2,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Pajaritos,1,-33.4574748,-70.7154469,Lo Prado,True,point,
+Wikitravel,santiago_wikitravel.txt,,Melbourne,1,-38.1173938,145.151717,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Frankfurt,2,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Auckland,1,-36.823503,-73.0397128,,False,point,
+Wikitravel,santiago_wikitravel.txt,,New York,1,-29.914882,-71.2503543,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Mendoza,2,,,,False,outside,"country, region or city outside Santiago"
+Wikitravel,santiago_wikitravel.txt,,Oceania,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Wikitravel,santiago_wikitravel.txt,,Houston,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Toronto,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Atlanta,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Bogotá,2,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,La Paz,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Europe,2,51.0,10.0,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Cañada,3,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,London,2,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Madrid,3,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Dallas,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Havana,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Sydney,2,-33.7792416,150.9374734,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Tahiti,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Santiago Centro,7,-33.4374154,-70.6512777,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Quito,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,París,2,,,,False,outside,mostly the city in France or the department store (one text means the street)
+Wikitravel,santiago_wikitravel.txt,,Andes,8,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,Miami,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Lima,4,,,,False,outside,"country, region or city outside Santiago"
+Wikitravel,santiago_wikitravel.txt,,Rome,1,-27.3589583,-70.3313391,,False,point,
+Wikitravel,santiago_wikitravel.txt,,US,5,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Centro Cultural Palacio de La Moneda,1,-33.4435026,-70.6536464,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Mercado de Abasto Tirso de Molina,1,-33.4318334,-70.6504456,Recoleta,True,point,the market at the river
+Wikitravel,santiago_wikitravel.txt,,Museo Nacional de Bellas Artes,6,-33.4353388,-70.643578,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Universidad de Santiago,3,-33.4528399,-70.6864825,Estación Central,True,point,
+Wikitravel,santiago_wikitravel.txt,,Los Cobres de Vitacura,1,-33.3881702,-70.5677836,Vitacura,True,point,
+Wikitravel,santiago_wikitravel.txt,,Catedral Metropolitana,1,-33.4377501,-70.6519123,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Parque Metropolitano,1,-33.4089057,-70.6153863,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Cerro San Cristóbal,4,-33.420324,-70.6298493,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Templo del Sagrario,1,-33.4378961,-70.6513606,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Terminal Los Héroes,1,-33.4444992,-70.6586437,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Palacio Arzobispal,1,-33.4381346,-70.6515403,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Barrio Bellavista,17,-33.4321051,-70.6361346,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Terminal Santiago,1,-33.4542593,-70.6881311,Estación Central,True,point,bus terminal at Estación Central
+Wikitravel,santiago_wikitravel.txt,,Modern Art Museum,1,59.3263494,18.0840004,,False,point,
+Wikitravel,santiago_wikitravel.txt,,La Moneda,6,-33.442821,-70.6542125,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Plaza del Abasto,1,-33.4336169,-70.651024,Santiago,True,point,predecessor of the Mercado Central
+Wikitravel,santiago_wikitravel.txt,,Terminal Alameda,1,-33.4532691,-70.686443,Estación Central,True,point,
+Wikitravel,santiago_wikitravel.txt,,Tucapel Jiménez,1,-33.4432453,-70.6589919,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Turbus Terminal,2,-33.4534537,-70.6864953,Estación Central,True,point,
+Wikitravel,santiago_wikitravel.txt,,Parque Forestal,4,-33.4350117,-70.6429541,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Baquedano,5,-33.4366889,-70.634124,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Mercado Central,6,-33.4335656,-70.6489724,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Plaza de Armas,7,-33.4374154,-70.6512777,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Río Mapocho,2,-33.4360319,-70.6354064,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,La Chascona,3,-33.4312595,-70.634155,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Los Héroes,1,-33.4461853,-70.6604458,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Bariloche,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Barrio Patronato,2,-33.4293574,-70.6442082,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Agustinas,1,-33.4435139,-70.675325,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Vitacura,7,-33.3871062,-70.5764516,Vitacura,True,point,
+Wikitravel,santiago_wikitravel.txt,,San Juan,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Valdivia,1,,,,False,outside,city in southern Chile or the surname of Pedro de Valdivia
+Wikitravel,santiago_wikitravel.txt,,La Vega Central,2,-33.4292485,-70.6493427,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Avenida Libertador Bernardo O'Higgins (Alameda),4,-33.4420638,-70.6456647,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Paseo Bandera,2,-33.437162,-70.6528897,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Paseo Ahumada,1,-33.4408064,-70.6508065,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Brazil,2,,,,False,outside,"country, region or city outside Santiago"
+Wikitravel,santiago_wikitravel.txt,,Memorial to the victims of Pinochet's dictatorship,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Museo de la Memoria y los Derechos Humanos,1,-33.4397436,-70.6794048,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Cementerio de la Santísima Trinidad,1,-14.8429054,-64.9123914,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Museo Chileno de Arte Precolombino,3,-33.4390245,-70.6521952,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Cousino Macul winery and vineyards,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Metro Universidad Católica,2,-33.4397617,-70.6398924,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Iglesia y museo de San Francisco,1,-33.4434413,-70.647554,Santiago,True,point,the church
+Wikitravel,santiago_wikitravel.txt,,Centro Cultural Gabriela Mistral (GAM),3,-33.4393115,-70.6399272,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Festival de Jazz de Providencia,2,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Cementerio General de Santiago,1,-33.4132086,-70.6482321,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av. Profesor Alberto Zañartu,1,-33.4179985,-70.6491402,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Centro Cultural Matucana 100,1,-33.4447377,-70.679919,Estación Central,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Plaza de Armas,1,-33.4374154,-70.6512777,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av. Lib. Bernardo O'Higgins,1,-33.4420638,-70.6456647,Santiago,True,point,the main avenue Alameda
+Wikitravel,santiago_wikitravel.txt,,Metro Cementerios,2,-33.4139806,-70.643597,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Santa Lucía,1,-33.4424649,-70.6447442,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Club de Jazz de Santiago,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Diego Portales center,1,-33.0459217,-71.4419499,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Santiago's Cathedral,1,-33.4377501,-70.6519123,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Arzobispo Valdivieso,1,-33.414051,-70.642332,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Cementerio Católico,1,-33.411977,-70.6414234,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,City Trekking Guide,1,27.7146534,85.3124572,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Parque Bicentenario,2,-33.4005755,-70.6024848,Vitacura,True,point,
+Wikitravel,santiago_wikitravel.txt,,Lib. Bdo. O'Higgins,1,-33.4420638,-70.6456647,Santiago,True,point,the main avenue Alameda
+Wikitravel,santiago_wikitravel.txt,,Paseos en Bicicleta,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Staglieno graveyard,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Metro Quinta Normal,2,-33.440368,-70.6802912,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Avenida Bicentenario,2,-33.4026771,-70.6016891,Vitacura,True,point,
+Wikitravel,santiago_wikitravel.txt,,Bernando O'Higgins,1,-33.4420638,-70.6456647,Santiago,True,point,the main avenue Alameda
+Wikitravel,santiago_wikitravel.txt,,La Bicicleta Verde,2,-33.4325504,-70.6347035,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Foto Ruta Santiago,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Cerro Santa Lucía,6,-33.4399274,-70.6434386,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Spicy Chile Tours,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Green Bicycle,1,51.5234809,-0.0759825,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Teatro Municipal,1,-33.441167,-70.6475666,Santiago,True,point,opera house in the centre
+Wikitravel,santiago_wikitravel.txt,,Café con Piernas,1,-0.1125339,-78.4732983,,False,point,
+Wikitravel,santiago_wikitravel.txt,,calle dieciocho,1,-33.4488204,-70.6577685,Santiago,True,point,the street
+Wikitravel,santiago_wikitravel.txt,,Metro Quillin,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Secret location,1,-1.2706779,36.802947,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Cerro Provincia,1,-33.4264597,-70.4348721,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Palacio Cousiño,1,-33.4521742,-70.6566559,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Sky Costanera,1,-33.4167218,-70.6068348,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,South America,2,,,,False,outside,"country, region or city outside Santiago"
+Wikitravel,santiago_wikitravel.txt,,Ibero-america,1,37.5193429,-121.9217734,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Barrio París-Londres,1,-33.4443031,-70.6480818,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Matucana 501,1,-33.4397436,-70.6794048,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Moneda,1,-33.4448711,-70.6548709,Santiago,True,point,the station
+Wikitravel,santiago_wikitravel.txt,,El Mercurio,1,-33.4394342,-70.6522542,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Bella Vista,2,-33.4321051,-70.6361346,Recoleta,True,point,spelling
+Wikitravel,santiago_wikitravel.txt,,Mesoamerica,1,18.1558602,-94.5538357,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Ruta Chile,2,,,,False,not found,"general term, fragment or no identifiable location in the sentence"
+Wikitravel,santiago_wikitravel.txt,,Foto Ruta,2,-0.2168457,-78.4378474,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Teatinos,2,-33.436657,-70.6556813,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Matucana,2,-33.448487,-70.6791892,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Patio 29,1,-33.4085385,-70.6484698,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Españia,1,42.8717659,-8.550273,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Quilin,1,-33.4882637,-70.5804178,Peñalolén,True,point,
+Wikitravel,santiago_wikitravel.txt,,Calle Loreto,1,-33.4318487,-70.6422308,Recoleta,True,point,street in Bellavista/Patronato
+Wikitravel,santiago_wikitravel.txt,,Ñuñoa,3,-33.4543164,-70.5936358,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,Genoa,1,44.40726,8.9338624,,False,point,
+Wikitravel,santiago_wikitravel.txt,,M100,1,-33.4447377,-70.679919,Estación Central,True,point,same place
+Wikitravel,santiago_wikitravel.txt,,Pasaje Doctor Eduardo Cruz Coke 350,1,-33.439251,-70.6556548,Santiago,True,point,address in the centre
+Wikitravel,santiago_wikitravel.txt,,Centro Artesanal Santa Lucia,1,-33.4427855,-70.643754,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Ricardo Cumming and Compañia,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Metro Cumming underground,1,-33.4391444,-70.668534,Santiago,True,point,the station
+Wikitravel,santiago_wikitravel.txt,,Avda. Ricardo Cumming 1031,1,-33.4325688,-70.6689009,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av. General Bustamante 50,1,-33.4534648,-70.6288383,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,Calle Alonso de Córdova,1,-33.4007587,-70.5988407,Vitacura,True,point,
+Wikitravel,santiago_wikitravel.txt,,Restaurant Cruz Coke 350,2,-33.4393818,-70.6554572,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Patronato,1,-33.4297317,-70.6471183,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Portal Fernández Concha,2,-33.4387383,-70.6504946,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,La Vega Central Market,1,-33.4292485,-70.6493427,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Pueblito Los Domínicos,1,-33.4077614,-70.541047,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Avenida Nueva Costanera,1,-33.3916363,-70.596765,Vitacura,True,point,
+Wikitravel,santiago_wikitravel.txt,,Compañía de Jesús 2789,1,-33.4408731,-70.6741055,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,La Peluqueria Francesa,1,-33.4408731,-70.6741055,Santiago,True,point,spelling
+Wikitravel,santiago_wikitravel.txt,,Bio-Bio Persian market,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Mall Portal La Dehesa,1,-33.357887,-70.5156055,Lo Barnechea,True,point,
+Wikitravel,santiago_wikitravel.txt,,Mall Alto Las Condes,1,-33.3909054,-70.5460816,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Paseo Huérfanos 1151,1,-33.4395799,-70.6528167,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Los Buenos Muchachos,1,-33.4325688,-70.6689009,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Hyatt Regency Hotel,1,-34.9206472,138.5965485,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Ricardo Cumming 221,1,-33.4421192,-70.6677783,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Jorge Washington 10,1,-33.4535428,-70.5940732,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,Persa Víctor Manuel,1,-33.4745415,-70.6398615,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Mall Florida Center,1,-33.510798,-70.6062204,La Florida,True,point,
+Wikitravel,santiago_wikitravel.txt,,Mall Plaza Vespucio,1,-33.5175543,-70.5983734,La Florida,True,point,
+Wikitravel,santiago_wikitravel.txt,,Mall Parque Arauco,1,-33.4023225,-70.5772908,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Museo Bellas Artes,1,-33.4353388,-70.643578,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Bellas Artes,2,-33.4366322,-70.6441329,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Matias Cousiño 54,1,-33.4423098,-70.649888,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,La Concepción 236,1,-33.424009,-70.6167004,Providencia,True,point,address of the restaurant
+Wikitravel,santiago_wikitravel.txt,,Bombero Nuñez 261,1,-33.4329344,-70.6401146,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Parque Bustamante,1,-33.4408838,-70.631991,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Boulevard Lavaud,2,-33.4408798,-70.6740211,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Bario Bellavista,1,-33.4321051,-70.6361346,Recoleta,True,point,spelling
+Wikitravel,santiago_wikitravel.txt,,Mall Plaza Oeste,1,-33.5178385,-70.7173692,Cerrillos,True,point,
+Wikitravel,santiago_wikitravel.txt,,General Cemetery,1,-33.4132086,-70.6482321,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Costanera Center,1,-33.4176924,-70.6054041,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Mall Plaza Norte,1,-33.3659018,-70.6787006,Huechuraba,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Franklin,1,-33.4766603,-70.6494774,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Costanera Centre,1,-33.4180283,-70.606751,Providencia,True,point,the shopping centre and tower
+Wikitravel,santiago_wikitravel.txt,,Av. Kennedy 4601,1,-33.4036773,-70.5828871,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Carlitos el Rey,1,-34.7507687,-58.4007816,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Alto Las Condes,1,-33.3898033,-70.5482205,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Chile's Capital,1,,,,False,exclude,the city itself
+Wikitravel,santiago_wikitravel.txt,,Tirso de Molina,2,-33.4318334,-70.6504456,Recoleta,True,point,the market at the river
+Wikitravel,santiago_wikitravel.txt,,Constitución 92,1,-33.4333334,-70.6347804,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Buffalo Waffles,1,-33.4371197,-70.6413897,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Escuela Militar,1,-33.4134817,-70.5826796,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Neruda's house,1,-33.4312595,-70.634155,Providencia,True,point,house of Pablo Neruda in Bellavista
+Wikitravel,santiago_wikitravel.txt,,Aquí Está Coco,1,-33.424009,-70.6167004,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av. Brasil 221,1,-33.4418636,-70.6648862,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Victor Manuel,1,-33.4672937,-70.6412582,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Barrio Yungay,1,-33.4429349,-70.6717283,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Barrio Brasil,4,-33.4406468,-70.6658915,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Parque Arauco,1,-33.4023225,-70.5772908,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Persa Biobío,3,-33.4750189,-70.6418997,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Ocean Pacific,1,-33.3668575,-70.7376534,Quilicura,True,point,
+Wikitravel,santiago_wikitravel.txt,,La Vega Chica,2,-33.4311237,-70.6499278,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Bar Nacional,1,-33.4423098,-70.649888,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Ciudad Vieja,1,-33.4333036,-70.6348615,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Santa Isabel,1,-33.4403079,-70.6684368,Santiago,True,point,supermarket at the corner of Ricardo Cumming
+Wikitravel,santiago_wikitravel.txt,,Plaza Ñuñoa,3,-33.456079,-70.5937115,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,Middle East,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,San Isidro,1,-33.4689912,-70.6396919,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Aillavillu,1,-33.4335505,-70.6521203,Santiago,True,point,address of La Piojera
+Wikitravel,santiago_wikitravel.txt,,Café Dante,1,-33.4535428,-70.5940732,Ñuñoa,True,point,address of the café
+Wikitravel,santiago_wikitravel.txt,,La Piojera,1,-33.4335505,-70.6521203,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Plaza Café,1,-33.4418636,-70.6648862,Santiago,True,point,café in Avenida Brasil
+Wikitravel,santiago_wikitravel.txt,,Merced 315,1,-33.4382789,-70.6490249,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Buquedano,1,-33.4366889,-70.634124,Providencia,True,point,Plaza Baquedano
+Wikitravel,santiago_wikitravel.txt,,Paseo Huérfanos,1,-33.4396991,-70.6516828,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Franklin,1,-33.4766603,-70.6494774,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Compañía,2,-33.4413417,-70.6776869,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Lai Thai,1,-33.4729225,-70.6396186,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Amadeus,1,-33.43867,-70.632137,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Anakena,1,-33.4036773,-70.5828871,Las Condes,True,point,restaurant in the hotel at Av. Kennedy 4601
+Wikitravel,santiago_wikitravel.txt,,Greek Mediterranean islands,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Andes Hostel & Apartments,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Metro Salvador Subway,1,-33.4327195,-70.6260885,Providencia,True,point,the station
+Wikitravel,santiago_wikitravel.txt,,Coronel Santiago Bueras,1,-33.4371576,-70.6377957,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Santiago Pub Crawl,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Metro Cumming,1,-33.4391444,-70.668534,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Footsteps Backpackers,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Opa-Opa Comida Griega,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Barrio Concha y Toro,1,-33.4459042,-70.6660592,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Barrio Manuel Montt,1,-33.4372348,-70.6166806,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Dr. Luis Middleton,1,-33.427466,-70.6153629,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Avenida Isidora Goyenechea,4,-33.4143437,-70.5945249,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Hostal Santa Lucia,1,-43.3997223,-72.2632741,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Manuel Montt,3,-33.4285532,-70.6196465,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Pedro de Valdivia,3,-33.425483,-70.6137959,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Almirante Simpson,1,-33.4388853,-70.6338817,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Plaza San Enrique,2,-33.3633542,-70.4935339,Lo Barnechea,True,point,
+Wikitravel,santiago_wikitravel.txt,,Jorge Washington,1,-33.4548375,-70.5943911,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,Hostal Romandia,2,-16.9747991,-65.4261211,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Santa Filomena,1,-33.4302533,-70.6416593,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Tobalaba,1,-33.4182859,-70.6016481,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Apiádate de mi,1,-33.4265865,-70.6148081,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Atacama Hostel,1,-33.4313898,-70.6216404,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Andes Property,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,General Holley,1,-33.4198915,-70.6093427,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Club Santiago,1,-33.4449922,-70.6649925,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Forestal Park,1,-33.4350117,-70.6429541,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Erasmo Escala,1,-33.4453647,-70.6693851,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Santo Domingo,1,-33.4378591,-70.6716786,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Lo Barnechea,4,-33.3616012,-70.5051957,Lo Barnechea,True,point,
+Wikitravel,santiago_wikitravel.txt,,La Casa Club,1,-33.4302533,-70.6416593,Recoleta,True,point,bar in Santa Filomena
+Wikitravel,santiago_wikitravel.txt,,Plaza Baquedano,5,-33.4366889,-70.634124,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Bar Catedral,1,-25.2819808,-57.6349918,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Bar Liguria,2,-33.4285117,-70.6190847,Providencia,True,point,address given in the text
+Wikitravel,santiago_wikitravel.txt,,Sala Murano,1,-33.5592629,-70.8033841,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Avenida Santa Rosa,1,-33.4471792,-70.6450659,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Las Condes,12,-33.4084548,-70.5671489,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Los Leones,1,-33.422019,-70.6085607,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Román Díaz,2,-33.4505274,-70.6166959,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,La Leyenda,1,-41.4826147,-72.9961688,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Aji Hostel,1,-33.4337187,-70.624609,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,El Candil,1,-33.4266983,-70.6159467,Providencia,True,point,address given in the text
+Wikitravel,santiago_wikitravel.txt,,Boomerang,1,-33.4198915,-70.6093427,Providencia,True,point,bar in General Holley
+Wikitravel,santiago_wikitravel.txt,,Barrio República,1,-33.4527404,-70.6674296,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Su Merced,1,-33.4378957,-70.645259,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Monjitas,1,-33.4366923,-70.6430311,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Maturana,1,-33.4374923,-70.6671168,Santiago,True,point,street in Barrio Brasil
+Wikitravel,santiago_wikitravel.txt,,Calle Pío Nono,4,-33.4300645,-70.6358689,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,El Golf,3,-33.4166835,-70.5960656,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Merced,1,-33.4378957,-70.645259,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Suecia,2,-33.4195854,-70.6089296,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Triana,1,-33.4335293,-70.6244108,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Batuta,1,-33.4546264,-70.5944142,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,Furchi E.I.R.L -Furnished Apartments-,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Universidad Catolica metro stations,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,"Meridiano Sur, Petit Hotel",2,-33.4259317,-70.6192237,Providencia,True,point,hotel in Providencia
+Wikitravel,santiago_wikitravel.txt,,Inmoba Apartments & Suites,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Metro Santa Isabel,1,-33.4471204,-70.6304343,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Neighborhood Bellas Artes,1,-33.4353388,-70.643578,Santiago,True,point,the neighbourhood
+Wikitravel,santiago_wikitravel.txt,,Casa Bonita Bed&Breakfast,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Castillo Surfista Hostel,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Ernesto Pinto Lagarrigue,1,-33.4324412,-70.6371652,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro República,1,-33.4476337,-70.6668442,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Ernesto Pino Lagarrigue,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,José Miguel de la Barra,1,-33.4351002,-70.6429353,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Plaza de Armas Hostel,1,-33.4384662,-70.6502454,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Maria Luisa Santander,1,-33.4389084,-70.6283611,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Pontificia Universidad Católica,1,-33.4417748,-70.6403258,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Metro Bilbao,1,-33.4317928,-70.584703,Providencia,True,point,the station
+Wikitravel,santiago_wikitravel.txt,,Museum Bellas Artes,1,-33.4353388,-70.643578,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av Francisco Bilbao,1,-33.4309085,-70.5623339,La Reina,True,point,
+Wikitravel,santiago_wikitravel.txt,,Hostal Providencia,1,-33.4408248,-70.6334766,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Ventana Sur Hostel,1,-33.4448924,-70.6272666,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Barrio Providencia,1,-33.4321835,-70.6095284,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Hostal de la Barra,1,-29.9045013,-71.2509423,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Hostel Bellavista,1,-33.4329652,-70.6337455,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Dr Ramon Corvalan,1,-33.4396479,-70.6358523,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Residencia Tabita,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Príncipe de gales,1,-33.4392047,-70.5731497,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,Hostal del Barrio,1,-33.431237,-70.6409067,Recoleta,True,point,hostel in General Ekdhal
+Wikitravel,santiago_wikitravel.txt,,casAltura Hostel,1,-33.4340906,-70.6487557,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,La Chimba Hostel,1,-33.4311795,-70.6372483,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Pasaje Republica,1,-33.4486917,-70.6677049,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Avenida Vicuña Mackenna,1,-33.4602222,-70.6285925,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,San Juan de Luz,1,-33.4367098,-70.5797659,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,Dominica Hostel,1,-33.4303718,-70.6367181,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,General Ekdhal,1,-33.431237,-70.6409067,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av. Libertador,1,-33.4487433,-70.6715455,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av Libertador,1,-33.4436289,-70.6492702,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Claudio Arrau,1,-33.4449891,-70.6271595,Providencia,True,point,address of the hostel
+Wikitravel,santiago_wikitravel.txt,,Corte Suprema,1,-33.4390491,-70.6531176,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,General Jofre,2,-33.44462,-70.6349309,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Santa Beatriz,1,-33.4262746,-70.6185807,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Hotel Angamos,1,-23.6853351,-70.4143242,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Av Agustinas,1,-33.4423903,-70.6681245,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,La Casa Roja,1,-33.4421225,-70.6658354,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av. Portugal,1,-33.4608499,-70.6321036,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,San Antonio,2,,,,False,outside,port city on the coast
+Wikitravel,santiago_wikitravel.txt,,Pure Lounge,1,40.6818315,-73.7656151,,False,point,
+Wikitravel,santiago_wikitravel.txt,,California,1,,,,False,outside,city or region abroad
+Wikitravel,santiago_wikitravel.txt,,Bilbao3561,2,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Amunategui,1,-33.43907,-70.6567359,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,San Martin,1,-33.4357313,-70.6585721,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Dardignac,1,-33.4326344,-70.6424465,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,EcoHostel,2,-33.4453177,-70.638191,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Casa Moro,1,-33.4484529,-70.6562664,Santiago,True,point,hostel in the street Corte Suprema
+Wikitravel,santiago_wikitravel.txt,,Dominica,1,-33.425886,-70.643663,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Angamos,1,-33.4472711,-70.6383979,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Sheraton Santiago Hotel and Convention Center,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,El Arca de la Ermita - Ecological Cabin,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Sheraton Convention Center and Resort,1,,,,False,not found,
+Wikitravel,santiago_wikitravel.txt,,Santa Beatriz 256 Providencia,1,-33.4259317,-70.6192237,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av Presidente Kennedy 5741,1,-33.3997805,-70.5746101,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av Presidente Kennedy 4601,1,-33.4036773,-70.5828871,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Parque Metropolitano Zoo,1,-33.4296359,-70.6339633,Providencia,True,point,English name
+Wikitravel,santiago_wikitravel.txt,,Avenida Santa María 1742,1,-33.4326356,-70.6484238,Recoleta,True,point,
+Wikitravel,santiago_wikitravel.txt,,Isidora Goyenechea 3000,1,-33.4140455,-70.5980431,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Santiago Marriott Hotel,2,-33.3997805,-70.5746101,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Calle El Alcalde No. 15,1,-33.416272,-70.5953905,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Pedro de Valdivia 263,1,-33.425483,-70.6137959,Providencia,True,point,street/metro Pedro de Valdivia in Providencia
+Wikitravel,santiago_wikitravel.txt,,NH Ciudad de Santiago,1,-33.4380121,-70.6277906,Providencia,True,point,"hotel in Condell 40, Providencia"
+Wikitravel,santiago_wikitravel.txt,,Av Nueva Providencia,1,-33.4273218,-70.6166605,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Grand Hyatt Santiago,1,-33.4036773,-70.5828871,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,El Arca de la Ermita,1,37.3040928,-3.1417094,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Pablo Neruda's house,1,-33.4312595,-70.634155,Providencia,True,point,house of Pablo Neruda in Bellavista
+Wikitravel,santiago_wikitravel.txt,,Universidad de Chile,2,-33.443867,-70.6506654,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Torre Gran Santiago,1,-33.4169291,-70.6067922,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Camino a Farellones,1,-33.3670124,-70.4980092,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Pedro Aguirre Cerda,1,-33.49383,-70.6760755,Pedro Aguirre Cerda,True,point,
+Wikitravel,santiago_wikitravel.txt,,Ritz-Carlton,1,-33.4159622,-70.5952379,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Estadio Nacional,1,-33.4623809,-70.6062176,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,Paseo Serrano 34,1,-33.44454,-70.64922,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Cerro Dieciocho,1,-33.3545847,-70.4932665,Lo Barnechea,True,point,
+Wikitravel,santiago_wikitravel.txt,,Hotel Fundador,1,-33.44454,-70.64922,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Avda. Condell,1,-33.4412262,-70.6275251,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,MG Apartments,1,9.940248,76.2952201,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Viña del Mar,2,,,,False,outside,coast or wine valley outside Santiago
+Wikitravel,santiago_wikitravel.txt,,Valle Nevado,1,-33.3543477,-70.2491559,Lo Barnechea,False,point,
+Wikitravel,santiago_wikitravel.txt,,Cerro Veinte,1,,,,False,not found,neighbourhood not found by Nominatim
+Wikitravel,santiago_wikitravel.txt,,San Joaquín,1,-33.4942329,-70.6284983,San Joaquín,True,point,
+Wikitravel,santiago_wikitravel.txt,,Puente Alto,1,-33.6095279,-70.5754736,Puente Alto,True,point,
+Wikitravel,santiago_wikitravel.txt,,Cerro Navia,1,-33.4252778,-70.7461548,Cerro Navia,True,point,
+Wikitravel,santiago_wikitravel.txt,,La Cisterna,1,-33.5346265,-70.6644024,La Cisterna,True,point,
+Wikitravel,santiago_wikitravel.txt,,W Santiago,1,-33.4139112,-70.5983921,Las Condes,True,point,the hotel
+Wikitravel,santiago_wikitravel.txt,,Farellones,1,-33.3507964,-70.3129411,Lo Barnechea,False,point,
+Wikitravel,santiago_wikitravel.txt,,La Pintana,1,-33.5833594,-70.629827,La Pintana,True,point,
+Wikitravel,santiago_wikitravel.txt,,La Lengua,1,,,,False,not found,"general term, fragment or no identifiable location in the sentence"
+Wikitravel,santiago_wikitravel.txt,,La Granja,1,-33.5431234,-70.6332426,La Granja,True,point,
+Wikitravel,santiago_wikitravel.txt,,Lo Espejo,1,-33.5250782,-70.694539,Lo Espejo,True,point,
+Wikitravel,santiago_wikitravel.txt,,El Bosque,1,-33.5561468,-70.6655679,El Bosque,True,point,
+Wikitravel,santiago_wikitravel.txt,,San Ramón,1,-33.5428175,-70.643812,San Ramón,True,point,
+Wikitravel,santiago_wikitravel.txt,,Colo-Colo,2,,,,False,not found,"general term, fragment or no identifiable location in the sentence"
+Wikitravel,santiago_wikitravel.txt,,La Dehesa,1,-33.3527096,-70.5185906,Lo Barnechea,True,point,
+Wikitravel,santiago_wikitravel.txt,,Colorado,1,,,,False,outside,ski resort in the Andes
+Wikitravel,santiago_wikitravel.txt,,La Legua,2,-33.4913569,-70.6392953,San Joaquín,True,point,
+Wikitravel,santiago_wikitravel.txt,,V Región,1,,,,False,outside,"country, region or city outside Santiago"
+Wikitravel,santiago_wikitravel.txt,,La Ligua,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikitravel,santiago_wikitravel.txt,,La Reina,1,-33.442282,-70.5432729,La Reina,True,point,
+Wikitravel,santiago_wikitravel.txt,,Airport,2,-33.3892733,-70.7900043,Pudahuel,True,point,the international airport
+Wikitravel,santiago_wikitravel.txt,,Renca,1,-33.4036212,-70.7310176,Renca,True,point,
+Wikitravel,santiago_wikitravel.txt,,Calle Padre Alonso de Ovalle,1,-33.5861152,-70.8055268,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Edificio World Trade Center,1,-0.2049978,-78.4846167,,False,point,
+Wikitravel,santiago_wikitravel.txt,,United States of America,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,Metro Santiago Alameda,1,-33.4456521,-70.6555869,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av. Pedro de Valdivia,1,-33.4597341,-70.6057801,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,Sierras de Bellavista,1,-34.8057687,-70.7525241,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Calle Clemente Fabres,1,-33.4419392,-70.6177494,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Candelaria Goyenechea,1,-33.3957703,-70.5918908,Vitacura,True,point,
+Wikitravel,santiago_wikitravel.txt,,Avda. El Bosque Norte,1,-33.415138,-70.6013364,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,República Dominicana,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,Avenida Andrés Bello,1,-33.4102922,-70.602646,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Dr. Roberto del Rio,1,-33.4323308,-70.599011,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Dominican Republic,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,Ave. Providencia,1,-33.4266983,-70.6159467,Providencia,True,point,the avenue
+Wikitravel,santiago_wikitravel.txt,,Av. Andrés Bello,2,-33.4102922,-70.602646,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Av. Ricardo Lyon,1,-33.4474673,-70.602565,Ñuñoa,True,point,
+Wikitravel,santiago_wikitravel.txt,,Félix De Amesti,1,-33.4178861,-70.5802503,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Cajón del Maipo,1,-34.012112,-70.1246351,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Correo Central,1,-33.4370583,-70.6510866,Santiago,True,point,
+Wikitravel,santiago_wikitravel.txt,,United Kingdom,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,Santiago Chile,1,,,,False,exclude,
+Wikitravel,santiago_wikitravel.txt,,Nueva Tajamar,1,-33.4165101,-70.6057255,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Las Hualtatas,1,-33.3788416,-70.5323311,Vitacura,True,point,
+Wikitravel,santiago_wikitravel.txt,,Los Militares,1,-33.4121348,-70.5813657,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,San Sebastián,1,-33.4156704,-70.601426,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Calle Bustos,1,-33.4386036,-70.5965365,Providencia,True,point,embassy address in Providencia
+Wikitravel,santiago_wikitravel.txt,,Jorge Sexto,1,-33.4137889,-70.5731194,Las Condes,True,point,street in Las Condes (embassy address)
+Wikitravel,santiago_wikitravel.txt,,Torre Norte,1,-33.4165101,-70.6057255,Las Condes,True,point,address of the embassy
+Wikitravel,santiago_wikitravel.txt,,New Zealand,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,Valparaíso,3,,,,False,outside,coast or wine valley outside Santiago
+Wikitravel,santiago_wikitravel.txt,,North Side,1,32.7960024,-97.3380404,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Isla Negra,1,,,,False,outside,coastal town outside Santiago
+Wikitravel,santiago_wikitravel.txt,,Alcántara,2,-33.4154469,-70.5899906,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Australia,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,Venezuela,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,Portillo,1,,,,False,outside,ski resort in the Andes
+Wikitravel,santiago_wikitravel.txt,,Rancagua,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikitravel,santiago_wikitravel.txt,,Colombia,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,Calle Condell,1,-33.4380121,-70.6277906,Providencia,True,point,
+Wikitravel,santiago_wikitravel.txt,,Uruguay,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,Germany,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,laPolar,1,-41.4730762,-72.9363164,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Finland,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,Latadia,1,-33.4292906,-70.577047,Las Condes,True,point,
+Wikitravel,santiago_wikitravel.txt,,Ecuador,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,Panama,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,France,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,Mexico,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,Israel,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,Greece,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,Italy,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,Japan,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,Korea,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,China,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikitravel,santiago_wikitravel.txt,,Spain,1,42.8717659,-8.550273,,False,point,
+Wikitravel,santiago_wikitravel.txt,,Egypt,1,,,,False,outside,
+Wikitravel,santiago_wikitravel.txt,,Perú,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikivoyage,santiago_wikivoyage.txt,,Aeropuerto Internacional Comodoro Arturo Merino Benítez,2,-33.3892733,-70.7900043,Pudahuel,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Santiago Región Metropolitana,1,,,,False,exclude,
+Wikivoyage,santiago_wikivoyage.txt,,Santiago de Nueva Extremadura,2,,,,False,not found,
+Wikivoyage,santiago_wikivoyage.txt,,Captaincy General of Chile,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage.txt,,Metro Estación Central,3,-33.4508228,-70.6789622,Estación Central,True,point,the station Estación Central
+Wikivoyage,santiago_wikivoyage.txt,,Chilean Coastal Range,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage.txt,,Chile Travel website,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage.txt,,Pan-American Highway,1,8.1025079,-80.9687533,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Cerro San Cristóbal,2,-33.420324,-70.6298493,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Autopista Central,1,-33.4641287,-70.6567929,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Estación Central,2,-33.4536375,-70.6898654,Estación Central,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Pudahuel Airport,1,-33.3892733,-70.7900043,Pudahuel,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Santiago Centro,9,-33.4374154,-70.6512777,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Costanera Norte,1,-33.4319329,-70.6522906,Santiago,True,point,the motorway along the river
+Wikivoyage,santiago_wikivoyage.txt,,Av Providencia,1,-33.4266983,-70.6159467,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Coastal Range,1,28.1668756,-82.4215686,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Latin America,5,,,,False,outside,"country, region or city outside Santiago"
+Wikivoyage,santiago_wikivoyage.txt,,North America,1,-1.3626965,-48.4243869,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,San Fernando,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikivoyage,santiago_wikivoyage.txt,,Cerro Santa Lucía,3,-33.4399274,-70.6434386,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Middle East,2,,,,False,outside,
+Wikivoyage,santiago_wikivoyage.txt,,Cerro Calán,1,-33.3985897,-70.5371001,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,O'Higgins,1,,,,False,outside,person or region
+Wikivoyage,santiago_wikivoyage.txt,,Tupungato,1,,,,False,outside,place or mountain in the Andes
+Wikivoyage,santiago_wikivoyage.txt,,Pajaritos,1,-33.4574748,-70.7154469,Lo Prado,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Rancagua,2,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikivoyage,santiago_wikivoyage.txt,,Oceania,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Wikivoyage,santiago_wikivoyage.txt,,Chillán,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikivoyage,santiago_wikivoyage.txt,,Albania,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikivoyage,santiago_wikivoyage.txt,,Río Mapocho,2,-33.4360319,-70.6354064,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Europe,1,51.0,10.0,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Ruta 5,1,-33.592218,-70.8364852,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Mexico,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikivoyage,santiago_wikivoyage.txt,,Maule,2,,,,False,outside,"not a single place in Santiago (route, train or service)"
+Wikivoyage,santiago_wikivoyage.txt,,Andes,7,,,,False,outside,
+Wikivoyage,santiago_wikivoyage.txt,,Valle del Maipo,3,,,,False,outside,
+Wikivoyage,santiago_wikivoyage.txt,,SCL,1,-33.3892733,-70.7900043,Pudahuel,True,point,the airport
+Wikivoyage,santiago_wikivoyage.txt,,Casa Central de la Universidad de Chile,1,-33.4445568,-70.6509537,Santiago,True,point,Universidad de Chile on the Alameda
+Wikivoyage,santiago_wikivoyage.txt,,Avda. Lib. Bernardo O'Higgins,2,-33.4420638,-70.6456647,Santiago,True,point,the main avenue Alameda
+Wikivoyage,santiago_wikivoyage.txt,,Metro Universidad de Santiago,3,-33.4528399,-70.6864825,Estación Central,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Cristo Redentor checkpoint,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage.txt,,Palace of the Royal Court,1,-33.4370015,-70.6508387,Santiago,True,point,same building
+Wikivoyage,santiago_wikivoyage.txt,,Catedral Metropolitana,1,-33.4377501,-70.6519123,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Terrapuerto Los Héroes,1,-33.4448201,-70.6583705,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Museo Nacional de Bellas Artes,1,-33.4353388,-70.643578,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Parque Metropolitana,1,-33.4089057,-70.6153863,Recoleta,True,point,the park
+Wikivoyage,santiago_wikivoyage.txt,,Iglesia de San Francisco,1,-33.4434413,-70.647554,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,La Moneda,1,-33.442821,-70.6542125,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Argentine Patagonia,1,-51.6538867,-69.2921939,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Southern Hemisphere,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Wikivoyage,santiago_wikivoyage.txt,,Terminal Los Héroes,1,-33.4444992,-70.6586437,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Gran Torre Santiago,1,-33.4169291,-70.6067922,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Terminal Pajaritos,1,-33.4575687,-70.7159127,Lo Prado,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Terminal San Borja,1,-33.4545018,-70.6798668,Estación Central,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Terminal Santiago,3,-33.4542593,-70.6881311,Estación Central,True,point,bus terminal at Estación Central
+Wikivoyage,santiago_wikivoyage.txt,,Historical Center,2,-33.4374154,-70.6512777,Santiago,True,point,the historic centre
+Wikivoyage,santiago_wikivoyage.txt,,Metro Los Héroes,1,-33.4461853,-70.6604458,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Terminal Alameda,2,-33.4532691,-70.686443,Estación Central,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Tucapel Jiménez,1,-33.4432453,-70.6589919,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Santiago region,1,,,,False,exclude,
+Wikivoyage,santiago_wikivoyage.txt,,Metro Pajaritos,1,-33.4574748,-70.7154469,Lo Prado,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Parque Forestal,1,-33.4350117,-70.6429541,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Litoral Central,1,-33.3961572,-71.6347486,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Mercado Central,2,-33.4335656,-70.6489724,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Plaza de Armas,6,-33.4374154,-70.6512777,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Quinta Normal,1,-33.4283561,-70.6999898,Quinta Normal,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Viña del Mar,4,,,,False,outside,coast or wine valley outside Santiago
+Wikivoyage,santiago_wikivoyage.txt,,Terminal Sur,1,-33.4542593,-70.6881311,Estación Central,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Punta Arenas,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikivoyage,santiago_wikivoyage.txt,,Providencia,9,-33.4292155,-70.6112946,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Valparaíso,4,,,,False,outside,coast or wine valley outside Santiago
+Wikivoyage,santiago_wikivoyage.txt,,Barrio Bellavista,4,-33.4321051,-70.6361346,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Club Jazz,1,-33.4555487,-70.5981134,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Barrio Lastarria,3,-33.4379661,-70.6410161,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Argentina,8,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Wikivoyage,santiago_wikivoyage.txt,,San Borja,1,-33.4517836,-70.6810796,Estación Central,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Sanhattan,1,-33.4137071,-70.6041729,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,San Juan,1,,,,False,outside,city or region abroad
+Wikivoyage,santiago_wikivoyage.txt,,Mendoza,4,,,,False,outside,"country, region or city outside Santiago"
+Wikivoyage,santiago_wikivoyage.txt,,Avenida Libertador Bernardo O'Higgins (Alameda),4,-33.4420638,-70.6456647,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Neuquen,1,,,,False,outside,city or region abroad
+Wikivoyage,santiago_wikivoyage.txt,,Ñuñoa,1,-33.4543164,-70.5936358,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Lima,1,,,,False,outside,"country, region or city outside Santiago"
+Wikivoyage,santiago_wikivoyage.txt,,Centro Artesanal Santa Lucia,1,-33.4427855,-70.643754,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Calle Alonso de Córdova,1,-33.4007587,-70.5988407,Vitacura,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Pueblito Los Domínicos,1,-33.4077614,-70.541047,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Avenida Nueva Costanera,1,-33.3916363,-70.596765,Vitacura,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Metro Escuela Militar,1,-33.4134817,-70.5826796,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Parque Metropolitano,1,-33.4089057,-70.6153863,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Bohemian Bellavista,1,-33.4321051,-70.6361346,Recoleta,True,point,spelling
+Wikivoyage,santiago_wikivoyage.txt,,Metro Los Domínicos,2,-33.4078854,-70.5449939,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Avenida Providencia,1,-33.4330799,-70.6260834,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Metro to Baquedano,1,-33.4366889,-70.634124,Providencia,True,point,Plaza Baquedano
+Wikivoyage,santiago_wikivoyage.txt,,Plaza San Enrique,1,-33.3633542,-70.4935339,Lo Barnechea,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Barrio Patronato,1,-33.4293574,-70.6442082,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Metro Patronato,1,-33.4297317,-70.6471183,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Alto Las Condes,2,-33.3898033,-70.5482205,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Metro Franklin,1,-33.4766603,-70.6494774,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Barrio Brasil,2,-33.4406468,-70.6658915,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Persa Biobío,1,-33.4750189,-70.6418997,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Paseo Ahumada,1,-33.4408064,-70.6508065,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,May–September,1,18.7277392,98.9269923,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Central Chile,3,,,,False,outside,
+Wikivoyage,santiago_wikivoyage.txt,,South America,1,,,,False,outside,"country, region or city outside Santiago"
+Wikivoyage,santiago_wikivoyage.txt,,Parque Arauco,2,-33.4023225,-70.5772908,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Lo Barnechea,2,-33.3616012,-70.5051957,Lo Barnechea,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Plaza Baquedano,1,-33.4366889,-70.634124,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Sala Murano,1,-33.5592629,-70.8033841,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Plaza Ñuñoa,2,-33.456079,-70.5937115,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,El Colorado,2,-33.3493364,-70.2923133,Lo Barnechea,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Las Condes,9,-33.4084548,-70.5671489,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,La Piojera,1,-33.4335505,-70.6521203,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Franklin,1,-33.4766603,-70.6494774,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Vitacura,3,-33.3871062,-70.5764516,Vitacura,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Calle Pío Nono,1,-33.4300645,-70.6358689,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Metro Line 1,3,,,,False,pending,
+Wikivoyage,santiago_wikivoyage.txt,,Metro Line 2,2,,,,False,pending,
+Wikivoyage,santiago_wikivoyage.txt,,South,2,,,,False,outside,
+Wikivoyage,santiago_wikivoyage.txt,,North,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Wikivoyage,santiago_wikivoyage.txt,,Asia,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Wikivoyage,santiago_wikivoyage.txt,,Monumento del Cristo Redentor,1,-32.8252847,-70.0707525,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Edificio World Trade Center,1,-0.2049978,-78.4846167,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Aconcagua Provincial Park,1,-32.6975169,-69.9694828,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Sierras de Bellavista,1,-34.8057687,-70.7525241,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Monseñor Sotero Sanz,1,-33.4232508,-70.6153521,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Avenida Andrés Bello,1,-33.4102922,-70.602646,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Pedro Aguirre Cerda,1,-33.49383,-70.6760755,Pedro Aguirre Cerda,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Dr. Roberto del Rio,1,-33.4323308,-70.599011,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Avenida Isidora Goyenechea,1,-33.4143437,-70.5945249,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,El Puente del Inca,1,,,,False,outside,"mountains, pass or place outside the city"
+Wikivoyage,santiago_wikivoyage.txt,,Pedro de Valdivia,1,-33.425483,-70.6137959,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Paso de Uspallata,1,-32.8249433,-70.0713017,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Estadio Nacional,1,-33.4623809,-70.6062176,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Av. Ricardo Lyon,1,-33.4474673,-70.602565,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Cerro Dieciocho,1,-33.3545847,-70.4932665,Lo Barnechea,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Cajón del Maipo,1,-34.012112,-70.1246351,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Correo Central,1,-33.4370583,-70.6510866,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Uspallata Pass,2,-32.8249433,-70.0713017,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Str. Benjamin,1,51.1248759,6.6596621,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Nueva Tajamar,1,-33.4165101,-70.6057255,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Metro El Golf,1,-33.4166835,-70.5960656,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Valle Nevado,2,-33.3543477,-70.2491559,Lo Barnechea,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Jorge Sexto,1,-33.4137889,-70.5731194,Las Condes,True,point,street in Las Condes (embassy address)
+Wikivoyage,santiago_wikivoyage.txt,,Torre Norte,1,-33.4165101,-70.6057255,Las Condes,True,point,address of the embassy
+Wikivoyage,santiago_wikivoyage.txt,,San Joaquín,1,-33.4942329,-70.6284983,San Joaquín,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Puente Alto,1,-33.6095279,-70.5754736,Puente Alto,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Av. EL Golf,1,-33.4139064,-70.5919775,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,La Cisterna,1,-33.5346265,-70.6644024,La Cisterna,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Farellones,1,-33.3507964,-70.3129411,Lo Barnechea,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,La Pintana,1,-33.5833594,-70.629827,La Pintana,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Alcántara,1,-33.4154469,-70.5899906,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Los Andes,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikivoyage,santiago_wikivoyage.txt,,La Granja,1,-33.5431234,-70.6332426,La Granja,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Lo Espejo,1,-33.5250782,-70.694539,Lo Espejo,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,El Bosque,1,-33.5561468,-70.6655679,El Bosque,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,San Ramón,1,-33.5428175,-70.643812,San Ramón,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,La Dehesa,1,-33.3527096,-70.5185906,Lo Barnechea,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,La Legua,2,-33.4913569,-70.6392953,San Joaquín,True,point,
+Wikivoyage,santiago_wikivoyage.txt,,Portillo,1,,,,False,outside,ski resort in the Andes
+Wikivoyage,santiago_wikivoyage.txt,,La Parva,1,-33.3355943,-70.2899972,Lo Barnechea,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,V Región,1,,,,False,outside,"country, region or city outside Santiago"
+Wikivoyage,santiago_wikivoyage.txt,,La Ligua,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Wikivoyage,santiago_wikivoyage.txt,,Santuario de la Naturaleza Yerba Loca,1,-33.3341205,-70.2653482,Lo Barnechea,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Reserva Nacional Río Clarillo,1,-33.7264769,-70.482744,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Monumento Natural El Morado,1,-33.7800883,-70.0724423,,False,point,
+Wikivoyage,santiago_wikivoyage.txt,,Casablanca Wine Valley,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage.txt,,Pacific Ocean,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Wikivoyage,santiago_wikivoyage.txt,,San Antonio,1,,,,False,outside,port city on the coast
+Wikivoyage,santiago_wikivoyage.txt,,Isla Negra,1,,,,False,outside,coastal town outside Santiago
+Wikivoyage,santiago_wikivoyage.txt,,laPolar,1,-41.4730762,-72.9363164,,False,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Arauco Premium Outlet Buenaventura,1,-33.3320958,-70.7039596,Quilicura,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Cementerio General de Santiago,1,-33.4132086,-70.6482321,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Plaza Italia/Metro Baquedano,1,-33.4366889,-70.634124,Providencia,True,point,Plaza Baquedano
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Metro Vespucio Norte,1,-33.3807538,-70.6463404,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Fernando Márquez de la Plata,1,-33.4311468,-70.6347896,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Ernesto Pinto Lagarrigue,1,-33.4324412,-70.6371652,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Vega central de Santiago,1,-33.4292485,-70.6493427,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Calle Antonia López de Bello,2,-33.4317662,-70.6417853,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Parque Metropolitano,1,-33.4089057,-70.6153863,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Cerro San Cristóbal,5,-33.420324,-70.6298493,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Avenida Santa María,1,-33.4326356,-70.6484238,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Hostel Bellavista,1,-33.4329652,-70.6337455,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Av. Independencia,1,-33.4318833,-70.6530076,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Barrio Bellavista,14,-33.4321051,-70.6361346,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Hostal del Barrio,1,-33.431237,-70.6409067,Recoleta,True,point,hostel in General Ekdhal
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Vietnam Discovery,1,-33.4298089,-70.6420618,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,La Chimba Hostel,1,-33.4311795,-70.6372483,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,White Rabbit,1,55.7477071,37.5818814,,False,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Patio Bellavista,1,-33.4341618,-70.6350739,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Barrio Patronato,2,-33.4293574,-70.6442082,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Dominica Hostel,1,-33.4303718,-70.6367181,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Metro Baquedano,1,-33.4366889,-70.634124,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Santa Filomena,1,-33.4302533,-70.6416593,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Hotel Sheraton,1,-33.4217661,-70.6212185,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,General Ekdhal,1,-33.431237,-70.6409067,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Vespucio Norte,1,-33.3807538,-70.6463404,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Calle Pío Nono,4,-33.4300645,-70.6358689,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Río Mapocho,3,-33.4360319,-70.6354064,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,H Rado Hostel,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Independencia,1,-33.422295,-70.6554648,Independencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Maestra Vida,1,-33.4309221,-70.6364434,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Ciudad Vieja,1,-33.4333036,-70.6348615,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Av. Recoleta,1,-33.4315559,-70.647869,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,La Casa Club,1,-33.4302533,-70.6416593,Recoleta,True,point,bar in Santa Filomena
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Constitución,2,-33.4338887,-70.6345568,Providencia,True,point,"street in Bellavista, named with Pío Nono and Patio Bellavista"
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,La Chascona,3,-33.4312595,-70.634155,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Providencia,1,-33.4292155,-70.6112946,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Cementerios,1,-33.4139806,-70.643597,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Mallinkrodt,1,-33.4329947,-70.6333219,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Hurchuraba,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Dardignac,4,-33.4326344,-70.6424465,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Quilicura,1,-33.3600426,-70.7118564,Quilicura,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,MosaiCafé,1,-33.4173783,-70.5540814,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Huecuraba,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,La Chimba,1,-33.4301421,-70.6496068,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Chicureo,1,-33.2836492,-70.653376,,False,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Dominica,1,-33.425886,-70.643663,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Recoleta,2,-33.4020744,-70.6428912,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Galindo,2,-33.4332666,-70.6352567,Providencia,True,point,"restaurant in Dardignac, Bellavista"
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Calle Loreto,1,-33.4318487,-70.6422308,Recoleta,True,point,street in Bellavista/Patronato
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Renca,1,-33.4036212,-70.7310176,Renca,True,point,
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Andes,1,,,,False,outside,
+Wikivoyage,santiago_wikivoyage_central.txt,,Avenida Libertador Bernardo O'Higgins 651,1,-33.4420638,-70.6456647,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Centro Cultural Gabriela Mistral (GAM),2,-33.4393115,-70.6399272,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Avenida Libertador Bernardo O'Higgins (Alameda),6,-33.4420638,-70.6456647,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Av. Libertador Bernardo O'Higgins 227,1,-33.4393115,-70.6399272,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Museo Chileno de Arte Precolombino,3,-33.4390245,-70.6521952,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Museo Histórico Nacional de Chile,1,-33.4371206,-70.6506217,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro Mapocho Cultural Center,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_central.txt,,Av. Lib. Bernardo O'Higgins 834,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_central.txt,,San Francisco Church and Museum,1,-33.4434413,-70.647554,Santiago,True,point,the church
+Wikivoyage,santiago_wikivoyage_central.txt,,Museo Arqueológico de Santiago,1,-33.2742866,-70.8520684,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Museo Nacional de Bellas Artes,6,-33.4353388,-70.643578,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,La Moneda Presidential Palace,1,-33.442821,-70.6542125,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Biblioteca Nacional de Chile,1,-33.4420638,-70.6456647,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro Universidad Católica,2,-33.4397617,-70.6398924,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Plaza Mulato Gil de Castro,1,-33.4375764,-70.6407929,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Museo Postal y Telegráfico,1,39.8593918,-4.0247363,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,La Moneda Cultural Center,1,-33.4435026,-70.6536464,Santiago,True,point,cultural centre below La Moneda
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro Santa Lucía,3,-33.4424649,-70.6447442,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,10 de Julio/Avenida Matta,1,-33.4536652,-70.6463512,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Museo de Artes Visuales,1,-33.4376249,-70.6406206,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Plaza de la Cultura s/n,1,-33.4323258,-70.6534725,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Catedral Metropolitana,2,-33.4377501,-70.6519123,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro Plaza de Armas,2,-33.4374154,-70.6512777,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Universidad de Chile,1,-33.443867,-70.6506654,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Pontificia Universidad Católica,1,-33.4417748,-70.6403258,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Obispo Villaroel 170,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_central.txt,,Metros Santa Isabel,1,-33.4471204,-70.6304343,Providencia,True,point,the station
+Wikivoyage,santiago_wikivoyage_central.txt,,438 Calle Dieciocho,1,-33.0521841,-71.6144333,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Iglesia San Agustín,1,-33.4408542,-70.648899,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Avenida Santa Rosa,1,-33.4471792,-70.6450659,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Plaza de Armas 951,1,-33.4371206,-70.6506217,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Puente Cal y Canto,1,-33.4328384,-70.6530774,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Bernando O'Higgins,1,-33.4420638,-70.6456647,Santiago,True,point,the main avenue Alameda
+Wikivoyage,santiago_wikivoyage_central.txt,,Modern Art Museum,1,59.3263494,18.0840004,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro Irarrázaval,1,-33.4550535,-70.6283154,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Cerro Santa Lucía,8,-33.4399274,-70.6434386,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Teatro Municipal,1,-33.441167,-70.6475666,Santiago,True,point,opera house in the centre
+Wikivoyage,santiago_wikivoyage_central.txt,,Barrio Lastarria,3,-33.4379661,-70.6410161,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Historic Center,3,-33.4374154,-70.6512777,Santiago,True,point,the historic centre
+Wikivoyage,santiago_wikivoyage_central.txt,,Parque Forestal,5,-33.4350117,-70.6429541,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Palacio Cousiño,1,-33.4521742,-70.6566559,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro La Moneda,2,-33.4448711,-70.6548709,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Diego Portales,1,-33.4393115,-70.6399272,Santiago,True,point,cultural centre GAM (former Diego Portales building)
+Wikivoyage,santiago_wikivoyage_central.txt,,Mercado Central,6,-33.4335656,-70.6489724,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Plaza de Armas,7,-33.4374154,-70.6512777,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Agustinas 1016,1,-33.4409225,-70.6509944,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Correo Central,1,-33.4370583,-70.6510866,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Paseo Ahumada,2,-33.4408064,-70.6508065,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Agustinas 794,1,-33.441167,-70.6475666,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Latin America,1,,,,False,outside,"country, region or city outside Santiago"
+Wikivoyage,santiago_wikivoyage_central.txt,,Río Mapocho,2,-33.4360319,-70.6354064,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Ahumada 37/14,1,-33.4408064,-70.6508065,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Casa Colorada,1,-33.4384909,-70.6493525,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Easter Island,1,-27.1259317,-109.3495887,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Huérfanos 950,1,-33.4396565,-70.6502361,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,South America,1,,,,False,outside,"country, region or city outside Santiago"
+Wikivoyage,santiago_wikivoyage_central.txt,,Barrio Lira,1,-33.4489686,-70.638928,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Bandera 361,1,-33.4390245,-70.6521952,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Donde Guido,1,-33.4358509,-70.6556242,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Mesoamerica,1,18.1558602,-94.5538357,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Merced 501,1,-33.4377524,-70.6444648,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Los Héroes,2,-33.4461853,-70.6604458,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Versailles,1,,,,False,outside,palace in France
+Wikivoyage,santiago_wikivoyage_central.txt,,Rosas 1290,1,-33.4356669,-70.6555159,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Santa Ana,2,-33.4382499,-70.6598961,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,La Moneda,3,-33.442821,-70.6542125,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Compañía,2,-33.4413417,-70.6776869,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,La Vega Central,1,-33.4292485,-70.6493427,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Pacific,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Wikivoyage,santiago_wikivoyage_central.txt,,Dominó,1,-33.4416758,-70.6491126,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Santiago Centro,3,-33.4374154,-70.6512777,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Caesar Business Santiago Centro,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_central.txt,,Crowne Plaza Hotel Santiago,1,-33.4387199,-70.6371777,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro Bellas Artes,1,-33.4366322,-70.6441329,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Barón Pierre de Coubertin,1,-33.4406185,-70.6358421,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Neighborhood Bellas Artes,1,-33.4353388,-70.643578,Santiago,True,point,the neighbourhood
+Wikivoyage,santiago_wikivoyage_central.txt,,Andes Hostel & Apartments,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_central.txt,,Lastarria Boutique Hotel,1,-33.4372832,-70.6387272,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Portal Fernández Concha,1,-33.4387383,-70.6504946,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Coronel Santiago Bueras,1,-33.4371576,-70.6377957,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,José Miguel de la Barra,1,-33.4351002,-70.6429353,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Av. Bernardo O'Higgins,2,-33.4420638,-70.6456647,Santiago,True,point,the main avenue Alameda
+Wikivoyage,santiago_wikivoyage_central.txt,,Las Carnes de Morandé,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_central.txt,,Plaza de Armas Hostel,1,-33.4384662,-70.6502454,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,La Joya del Pacífico,1,-33.0331906,-71.6317774,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,La Casona del Centro,1,-33.4372968,-70.6541865,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Hotel Panamericano,1,-33.4398047,-70.6555618,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Hostal Santa Lucia,1,-43.3997223,-72.2632741,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Hostal de la Barra,1,-29.9045013,-71.2509423,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro Santa Isabel,1,-33.4471204,-70.6304343,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Residencia Tabita,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_central.txt,,Príncipe de gales,1,-33.4392047,-70.5731497,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,casAltura Hostel,1,-33.4340906,-70.6487557,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Paseo Huérfanos,2,-33.4396991,-70.6516828,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Fuente Alemana,1,-33.4366377,-70.6363938,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Hotel Fundador,1,-33.44454,-70.64922,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Ópera Catedral,1,-33.4375005,-70.6430663,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Matias Cousiño,1,-33.441276,-70.6498802,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Milano's Pizza,1,-33.450377,-70.6421178,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Donde Augusto,1,-33.7639189,-70.7425477,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Paseo Serrano,1,-33.4569408,-70.646752,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,General Jofre,2,-33.44462,-70.6349309,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Corte Suprema,1,-33.4390491,-70.6531176,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Hotel Angamos,1,-23.6853351,-70.4143242,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Santa Isabel,1,-33.4528458,-70.6543567,Santiago,True,point,street in Santiago Centro/Providencia
+Wikivoyage,santiago_wikivoyage_central.txt,,El Naturista,1,-33.4418382,-70.6484318,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Nippon Hotel,1,-33.4406131,-70.6351716,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Bar Nacional,1,-33.4423098,-70.649888,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Plaza Baquedano,2,-33.4366889,-70.634124,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Av. Portugal,1,-33.4608499,-70.6321036,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,San Antonio,1,-33.4348753,-70.6488725,Santiago,True,point,street San Antonio in the centre
+Wikivoyage,santiago_wikivoyage_central.txt,,Amunategui,1,-33.43907,-70.6567359,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,San Martin,1,-33.4357313,-70.6585721,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,EcoHostel,2,-33.4453177,-70.638191,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,El Rápido,1,-33.4391844,-70.6525968,Santiago,True,point,restaurant in Bandera
+Wikivoyage,santiago_wikivoyage_central.txt,,San Pablo,2,-33.4354805,-70.6774318,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Casa Moro,1,-33.4484529,-70.6562664,Santiago,True,point,hostel in the street Corte Suprema
+Wikivoyage,santiago_wikivoyage_central.txt,,Monjitas,1,-33.4366923,-70.6430311,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Teatinos,1,-33.436657,-70.6556813,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Morandé,1,-33.4418014,-70.65298,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Angamos,1,-33.4472711,-70.6383979,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Paseo Bandera,1,-33.437162,-70.6528897,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Red Pub,1,-22.9118471,-68.2021767,,False,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Merced,1,-33.4378957,-70.645259,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro Line 1,1,,,,False,pending,
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro Line 2,1,,,,False,pending,
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro Line 5,2,,,,False,pending,
+Wikivoyage,santiago_wikivoyage_central.txt,,Nuria,1,-33.4403395,-70.6469307,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Parque Metropolitano de Santiago,1,-33.4089057,-70.6153863,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Federación de Andinismo de Chile,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Pedro de Valdivia,1,-33.425483,-70.6137959,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Museo de Arte Contemporáneo,1,-33.4351126,-70.6444844,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Escuela Nacional de Montaña,1,6.279504,-75.5958359,,False,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Santa Isabel,1,-33.4471204,-70.6304343,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Av. General Bustamante 50,1,-33.4534648,-70.6288383,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Avenida Andrés Bello 2425,1,-33.417987,-70.6064246,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Maria Luisa Santander 329,1,-33.4389084,-70.6283611,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Av Nueva Providencia 2155,1,-33.4233062,-70.6098465,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Torre Titanium La Portada,1,-33.4132479,-70.6037825,Las Condes,True,point,the tower
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Los Leones,2,-33.422019,-70.6085607,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Castillo Surfista Hostel,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Parque de las Esculturas,1,-33.420058,-70.612789,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Parque Bustamante,1,-33.4428037,-70.6319594,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Tobalaba,2,-33.4182859,-70.6016481,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Footsteps Backpackers,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Av. Andrés Bello 2425,1,-33.417987,-70.6064246,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Costanera Center,2,-33.4176924,-70.6054041,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Almirante Simpson 77,1,-33.4388853,-70.6338817,Providencia,True,point,street in Providencia
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Avenida Matucana 464,1,-33.4320911,-70.6806983,Quinta Normal,True,point,address in Matucana
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Mall Vivo Panorámico,1,-33.4233062,-70.6098465,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Vicuña Mackenna 92-A,1,-33.4416503,-70.6338765,Providencia,True,point,address near Plaza Baquedano
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Almirante Simpson 50,1,-33.4388853,-70.6338817,Providencia,True,point,street in Providencia
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Cerro San Cristóbal,2,-33.420324,-70.6298493,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Avenida Providencia,4,-33.4330799,-70.6260834,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Gran Torre Santiago,3,-33.4169291,-70.6067922,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Avenida Santa María,1,-33.4326356,-70.6484238,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,General Holley 2285,1,-33.4198915,-70.6093427,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Barrio Manuel Montt,1,-33.4372348,-70.6166806,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Ventana Sur Hostel,1,-33.4448924,-70.6272666,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Manuel Montt,1,-33.4285532,-70.6196465,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Hostal Providencia,1,-33.4408248,-70.6334766,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Club Alemán Andino,1,-33.4207202,-70.599584,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Luis Thayer Ojeda,1,-33.4313829,-70.5982874,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Nueva de Lyon 113,1,-33.4210059,-70.6104116,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Claudio Arrau 340,1,-33.4449891,-70.6271595,Providencia,True,point,address of the hostel
+Wikivoyage,santiago_wikivoyage_providencia.txt,,La Concepción 236,1,-33.424009,-70.6167004,Providencia,True,point,address of the restaurant
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Parque Bustamente,1,-33.4428037,-70.6319594,Providencia,True,point,spelling
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Pedro de Valdivia,2,-33.425483,-70.6137959,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Barrio Bellavista,4,-33.4321051,-70.6361346,Recoleta,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metropolitan zoo,1,-33.4296359,-70.6339633,Providencia,True,point,English name
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Torre Telefónica,1,-33.4370521,-70.632271,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Providencia 1373,1,-33.4285117,-70.6190847,Providencia,True,point,address given in the text
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Providencia 2548,1,-33.4292155,-70.6112946,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Providencia 1421,1,-33.4266983,-70.6159467,Providencia,True,point,address given in the text
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Román Díaz 1403,1,-33.4505274,-70.6166959,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Hostal Romandia,2,-16.9747991,-65.4261211,,False,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Parque Forestal,1,-33.4350117,-70.6429541,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Providencia 111,1,-33.4370521,-70.632271,Providencia,True,point,address of the tower
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Pío Nono bridge,1,-33.4360319,-70.6354064,Providencia,True,point,the bridge
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Avenida Vicuña Mackenna,1,-33.4602222,-70.6285925,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Plaza Baquedano,3,-33.4366889,-70.634124,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Baquedano,4,-33.4366889,-70.634124,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Roman Diaz 130,1,-33.4505274,-70.6166959,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Atacama Hostel,1,-33.4313898,-70.6216404,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Black Rock Pub,1,-33.4188896,-70.6038181,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Aquí Está Coco,1,-33.424009,-70.6167004,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Nueva de Lyon,1,-33.4212596,-70.6103211,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Tobalaba 1213,1,-33.4256918,-70.592163,Providencia,True,point,address given in the text
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Río Mapocho,4,-33.4360319,-70.6354064,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Los Leones 40,1,-33.422019,-70.6085607,Providencia,True,point,address in Providencia
+Wikivoyage,santiago_wikivoyage_providencia.txt,,South America,1,,,,False,outside,"country, region or city outside Santiago"
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Barrio Italia,2,-33.4484581,-70.6245307,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Manuel Montt,2,-33.4285532,-70.6196465,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Vegan Bunker,1,-33.4476038,-70.6232564,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Arrayán 2735,1,-33.4207202,-70.599584,Providencia,True,point,address of the club
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Bar Liguria,2,-33.4285117,-70.6190847,Providencia,True,point,address given in the text
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Portal Lyon,1,-33.4216217,-70.6102629,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Providencia,13,-33.4292155,-70.6112946,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Fresca 529,1,-33.4476038,-70.6232564,Providencia,True,point,address of the restaurant
+Wikivoyage,santiago_wikivoyage_providencia.txt,,California,1,,,,False,outside,city or region abroad
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Los Leones,1,-33.422019,-70.6085607,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Docetrece,1,-33.4481698,-70.6060102,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,El Candil,1,-33.4266983,-70.6159467,Providencia,True,point,address given in the text
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Sanhattan,1,-33.4137071,-70.6041729,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Boomerang,1,-33.4198915,-70.6093427,Providencia,True,point,bar in General Holley
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Calle Pío Nono,2,-33.4300645,-70.6358689,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Local 42,1,,,,False,not found,"general term, fragment or no identifiable location in the sentence"
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Tobalaba,1,-33.4182859,-70.6016481,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Avenida Libertador Bernardo O'Higgins (Alameda),1,-33.4420638,-70.6456647,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Amadeus,1,-33.43867,-70.632137,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Suecia,2,-33.4195854,-70.6089296,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Baco,1,-33.4210059,-70.6104116,Providencia,True,point,restaurant in Nueva de Lyon
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Hogs,1,-33.4202988,-70.6055672,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Café Literario Parque Bustamante,1,-33.4391017,-70.6324804,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Café Literario Parque Balmaceda,1,-33.4343687,-70.6287734,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,"Meridiano Sur, Petit Hotel",1,-33.4259317,-70.6192237,Providencia,True,point,hotel in Providencia
+Wikivoyage,santiago_wikivoyage_providencia.txt,,NH Ciudad de Santiago,1,-33.4380121,-70.6277906,Providencia,True,point,"hotel in Condell 40, Providencia"
+Wikivoyage,santiago_wikivoyage_providencia.txt,,General Bustamante 50,1,-33.4534648,-70.6288383,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Pedro de Valdivia 263,1,-33.425483,-70.6137959,Providencia,True,point,street/metro Pedro de Valdivia in Providencia
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Av 11 de Septiembre,1,-33.4273218,-70.6166605,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Santa Beatriz 256,1,-33.4259317,-70.6192237,Providencia,True,point,hotel in Providencia
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Avenida Francisco Bilbao,1,-33.4292492,-70.5445988,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Providencia 410,1,-33.4321835,-70.6095284,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,San Juan de Luz,1,-33.4367098,-70.5797659,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Salvador,1,-33.4327195,-70.6260885,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Bilbao,1,-33.4317928,-70.584703,Providencia,True,point,the station
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Condell 40,1,-33.4380121,-70.6277906,Providencia,True,point,"hotel in Condell 40, Providencia"
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Bilbao3561,2,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Estadio Nacional 'Julio Martínez Prádanos',1,-33.4643821,-70.6106181,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,National Astronomical Observatory,1,28.6271791,77.2166166,,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Parque por la Paz Villa Grimaldi,1,-33.463758,-70.5425818,Peñalolén,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Parque Observatorio Cerro Calán,1,-33.3945349,-70.5357619,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Centro Artesanal Los Dominicos,1,-33.4077614,-70.541047,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Municipality of Las Condes,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Estadio Nacional de Chile,1,-33.4643563,-70.612147,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,San Vicente Ferrer Parish,1,14.1958939,121.1509139,,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Av. Pdte. Kennedy Lateral,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Club de Jazz de Santiago,2,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Avda. Presidente Kennedy,1,-33.3995383,-70.5745335,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Camino El Observatorio,1,-33.4039549,-70.5361941,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Hotel Intercontinental,1,-33.4132771,-70.603026,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Las Condes Wax Museum,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Doctor Sotero del Río,1,-33.4396825,-70.6544519,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Parque Padre Hurtado,1,-33.431756,-70.5464403,La Reina,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Hyatt Regency Hotel,1,-34.9206472,138.5965485,,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Parque Bicentenario,1,-33.4005755,-70.6024848,Vitacura,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Universidad de Chile,2,-33.443867,-70.6506654,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Temple Asian Lounge,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Hacienda Apoquindo,1,-38.6983555,-72.5479186,,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Avenida Isidora Goyenechea,3,-33.4143437,-70.5945249,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Presidente Kennedy,1,-33.3993591,-70.5747241,Las Condes,True,point,the avenue
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Avenida Apoquindo,1,-33.4105267,-70.5732381,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Santiago Province,1,-34.6756936,-58.6244073,,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Plaza San Enrique,1,-33.3633542,-70.4935339,Lo Barnechea,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Argentinan border,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Avenida Alonso de Córdova,1,-33.4066181,-70.5743772,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Jorge Washington,2,-33.4548375,-70.5943911,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Av. Bicentenario,1,-33.4027642,-70.601581,Vitacura,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Estadio Nacional,1,-33.4623809,-70.6062176,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Paseo San Damián,1,-33.3782263,-70.5273373,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Eastern Santiago,4,11.0585996,124.446552,,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Avenida Vitacura,1,-33.4153452,-70.60407,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Alto Las Condes,1,-33.3898033,-70.5482205,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Avenida Nueva Costanera,1,-33.3916363,-70.596765,Vitacura,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Villa Grimaldi,1,-33.463758,-70.5425818,Peñalolén,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Latin America,2,,,,False,outside,"country, region or city outside Santiago"
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Padre Hurtado,1,-33.431756,-70.5464403,La Reina,True,point,park in La Reina
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,North America,1,-1.3626965,-48.4243869,,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Manquehue Sur,2,-33.4007002,-70.578088,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,South America,2,,,,False,outside,"country, region or city outside Santiago"
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Parque Arauco,1,-33.4023225,-70.5772908,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Av. Apoquindo,1,-33.4080694,-70.5642254,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Los Domínicos,2,-33.4078854,-70.5449939,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Ñuñoa Square,1,-33.456079,-70.5937115,Ñuñoa,True,point,Plaza Ñuñoa
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Lo Barnechea,5,-33.3616012,-70.5051957,Lo Barnechea,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Valle Nevado,1,-33.3543477,-70.2491559,Lo Barnechea,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Av. Kennedy,1,-33.3907669,-70.5515825,Vitacura,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,El Colorado,3,-33.3493364,-70.2923133,Lo Barnechea,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Cerro Calán,2,-33.3985897,-70.5371001,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Sala Murano,1,-33.5592629,-70.8033841,,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Plaza Ñuñoa,2,-33.456079,-70.5937115,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Middle East,1,,,,False,outside,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Providencia,3,-33.4292155,-70.6112946,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Av. Grecia,1,-33.4581985,-70.6241408,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Le fournil,1,-33.4005755,-70.6024848,Vitacura,True,point,café inside Parque Bicentenario
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,La Florida,1,-33.5204181,-70.6006178,La Florida,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Café Dante,1,-33.4535428,-70.5940732,Ñuñoa,True,point,address of the café
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Las Condes,10,-33.4084548,-70.5671489,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,La Leyenda,1,-41.4826147,-72.9961688,,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Sanhattan,3,-33.4137071,-70.6041729,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Manhattan,1,,,,False,outside,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Peñalolén,2,-33.4765918,-70.5418308,Peñalolén,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Apumanque,1,-33.4098751,-70.567896,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Vitacura,7,-33.3871062,-70.5764516,Vitacura,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Av. Ossa,1,-33.443664,-70.5722882,La Reina,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,La Reina,3,-33.442282,-70.5432729,La Reina,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,La Parva,1,-33.3355943,-70.2899972,Lo Barnechea,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Anakena,1,-33.4036773,-70.5828871,Las Condes,True,point,restaurant in the hotel at Av. Kennedy 4601
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Static,1,-33.363117,-70.49306,Lo Barnechea,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Europe,2,51.0,10.0,,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Boragó,1,-33.3827313,-70.5840355,Vitacura,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Batuta,1,-33.4546264,-70.5944142,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Macul,2,-33.4821635,-70.5991929,Macul,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Colón,1,-33.3965576,-70.534987,Las Condes,True,point,former name of the hill Cerro Calán
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Andes,3,,,,False,outside,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Ñuñoa,6,-33.4543164,-70.5936358,Ñuñoa,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Qala,1,36.036291,14.3103502,,False,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,"Mandarin Oriental, Santiago",1,-33.4036773,-70.5828871,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Metro Rodrigo Araya,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Santiago Marriott Hotel,1,-33.3997805,-70.5746101,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Av Presidente Kennedy,2,-33.3887032,-70.545354,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Viña Santa Carolina,1,-33.4755346,-70.6164572,Macul,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Viña Cousiño Macul,1,-33.4858381,-70.5667685,Peñalolén,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Costanera Center,1,-33.4176924,-70.6054041,Providencia,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Calle El Alcalde,1,-33.416272,-70.5953905,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Ritz-Carlton,1,-33.4159622,-70.5952379,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Metro El Golf,1,-33.4166835,-70.5960656,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Calle Til Til,1,-33.4752587,-70.6186447,Macul,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Calle Quilin,1,-33.4882637,-70.5804178,Peñalolén,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Grand Hyatt,1,-33.4036773,-70.5828871,Las Condes,True,point,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,W Santiago,1,-33.4139112,-70.5983921,Las Condes,True,point,the hotel
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,O2,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Valle del Maipo,1,,,,False,outside,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Comodoro Arturo Merino Benítez International Airport,1,-33.3892733,-70.7900043,Pudahuel,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,National Museum of Natural History of Chile,1,-33.4420333,-70.681739,Santiago,True,point,English name
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Museo de la Memoria y los Derechos Humanos,2,-33.4397436,-70.6794048,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Museo Nacional Aeronáutico y del Espacio,1,-33.4872957,-70.6963537,Cerrillos,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Basílica Santuario Nacional de Maipú,1,-33.5108048,-70.7661625,Maipú,True,point,same church
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Museum of Science and Technology,1,-33.4400859,-70.6835838,Santiago,True,point,English name
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Western and Southern Santiago,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Matucana 100 Cultural Center,1,-33.4447377,-70.679919,Estación Central,True,point,same place
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Centro Cultural Matucana 100,1,-33.4447377,-70.679919,Estación Central,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Metro Central de Santiago,1,-33.4508228,-70.6789622,Estación Central,True,point,the station Estación Central
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Metro Cumming underground,1,-33.4391444,-70.668534,Santiago,True,point,the station
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Casa Bonita Bed&Breakfast,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Avda. Pedro Aguirre Cerda,1,-33.4723235,-70.6834025,Estación Central,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Museo Interactivo Mirador,1,-33.5188572,-70.6133213,La Granja,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Av. Virginia Subercaseaux,1,-33.6394581,-70.5833164,,False,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Bellavista de la Florida,1,-33.5195217,-70.6000253,La Florida,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Las Delicias de Quirihue,1,-36.1574314,-72.6057928,,False,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Railway Museum of Chile,1,-33.4430223,-70.6855674,Santiago,True,point,same museum
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Paseo de la Historieta,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,La Peluqueria Francesa,1,-33.4408731,-70.6741055,Santiago,True,point,spelling
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Avda. Ricardo Cumming,1,-33.4403079,-70.6684368,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Los Cerrillos Airport,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Los Buenos Muchachos,1,-33.4325688,-70.6689009,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Parque Quinta Normal,1,-33.4410499,-70.6838489,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Parque Laguna Carén,1,-33.4365518,-70.8390321,Pudahuel,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Library of Santiago,1,-33.4444475,-70.6786708,Santiago,True,point,library in Matucana
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Metro Quinta Normal,1,-33.440368,-70.6802912,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Pedro Aguirre Cerda,1,-33.49383,-70.6760755,Pedro Aguirre Cerda,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Maipo river valley,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Battle of Rancagua,1,,,,False,not found,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Viña Concha y Toro,1,-33.6355768,-70.5745469,,False,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Compañía de Jesús,1,-33.4413417,-70.6776869,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Barrios República,1,-33.4527404,-70.6674296,Santiago,True,point,the neighbourhood
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Avenida Pajaritos,1,-33.4736412,-70.7384145,Maipú,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Pasaje Republica,1,-33.4486917,-70.6677049,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Boulevard Lavaud,2,-33.4408798,-70.6740211,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Estación Central,1,-33.4536375,-70.6898654,Estación Central,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Av. Punta Arenas,1,-33.5184684,-70.6106496,La Granja,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Las Vacas Gordas,1,-33.441206,-70.6637443,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Barrio Dieciocho,1,-33.4488204,-70.6577685,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Metro Franklin,1,-33.4766603,-70.6494774,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Avenida Matucana,1,-33.4356069,-70.6804267,Quinta Normal,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Artequín Museum,1,-33.4446512,-70.6841119,Estación Central,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Metro República,1,-33.4476337,-70.6668442,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Ricardo Cumming,2,-33.4321075,-70.6683765,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Viña Santa Rita,1,-33.7294382,-70.672469,,False,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Barrio Franklin,1,-33.4731019,-70.6451423,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,General Bulnes,1,-33.433612,-70.6711568,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Quinta Normal,1,-33.4283561,-70.6999898,Quinta Normal,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Ostras Azocar,1,-33.4463671,-70.6691462,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Barrio Yungay,2,-33.4429349,-70.6717283,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Templo Votivo,1,-33.5106403,-70.7624213,Maipú,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Barrio Brasil,6,-33.4406468,-70.6658915,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Ocean Pacific,1,-33.3668575,-70.7376534,Quilicura,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Gran Avenida,1,-33.4796202,-70.6492182,San Miguel,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,San Bernardo,2,-33.5922859,-70.7045838,San Bernardo,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Santa Isabel,1,-33.4403079,-70.6684368,Santiago,True,point,supermarket at the corner of Ricardo Cumming
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Valle del Maipo,2,,,,False,outside,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,San Joaquín,2,-33.4942329,-70.6284983,San Joaquín,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Puente Alto,1,-33.6095279,-70.5754736,Puente Alto,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Cerro Navia,1,-33.4252778,-70.7461548,Cerro Navia,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,La Cisterna,2,-33.5346265,-70.6644024,La Cisterna,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Alto Jahuel,1,-33.7320044,-70.6843181,,False,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,La Florida,1,-33.5204181,-70.6006178,La Florida,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,San Miguel,3,-33.4859746,-70.6495465,San Miguel,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Valparaíso,1,,,,False,outside,coast or wine valley outside Santiago
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Av. Brasil,1,-33.436156,-70.6646711,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Plaza Café,1,-33.4418636,-70.6648862,Santiago,True,point,café in Avenida Brasil
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Cienfuegos,2,-33.4428095,-70.6633757,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,La Pintana,1,-33.5833594,-70.629827,La Pintana,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,El Bosque,1,-33.5561468,-70.6655679,El Bosque,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,San Ramón,2,-33.5428175,-70.643812,San Ramón,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Barrio República,1,-33.4527404,-70.6674296,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,La Granja,2,-33.5431234,-70.6332426,La Granja,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Lo Espejo,1,-33.5250782,-70.694539,Lo Espejo,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Cerrillos,1,-33.5023396,-70.7158411,Cerrillos,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Lo Prado,1,-33.4474082,-70.7233863,Lo Prado,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Pudahuel,1,-33.4193256,-70.863368,Pudahuel,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Matucana,3,-33.448487,-70.6791892,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Compañía,1,-33.4413417,-70.6776869,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Avenida Libertador Bernardo O'Higgins (Alameda),2,-33.4420638,-70.6456647,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Domeyko,1,-33.4553767,-70.6596745,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Florida,1,-33.5204181,-70.6006178,La Florida,True,point,the comuna La Florida (metro lines)
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Pirque,2,-33.6348808,-70.5729961,,False,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Macul,1,-33.4821635,-70.5991929,Macul,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Maipú,3,-33.5094409,-70.756182,Maipú,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Paine,1,-33.8101102,-70.7390236,,False,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Hostel Cienfuegos,1,-33.4426232,-70.6632529,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,La Casa Roja,1,-33.4421225,-70.6658354,Santiago,True,point,
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Agustinas,1,-33.4435139,-70.675325,Santiago,True,point,
+Reddit,reddit_older_adult_65plus_2,older adult (65+ years old) living in,Biblioteca de Santiago,1,-33.4444475,-70.6786708,Santiago,True,point,
+Reddit,reddit_older_adult_65plus_2,older adult (65+ years old) living in,Cerro San Cristóbal,1,-33.420324,-70.6298493,Providencia,True,point,
+Reddit,reddit_older_adult_65plus_2,older adult (65+ years old) living in,Quinta Normal,1,-33.4283561,-70.6999898,Quinta Normal,True,point,
+Reddit,reddit_older_adult_65plus_2,older adult (65+ years old) living in,Los Domínicos,1,-33.4078854,-70.5449939,Las Condes,True,point,
+Reddit,reddit_older_adult_65plus_2,older adult (65+ years old) living in,Juegos Diana,1,-33.4509263,-70.6500839,Santiago,True,point,
+Reddit,reddit_older_adult_65plus_2,older adult (65+ years old) living in,San Diego,1,-33.4697116,-70.6485532,Santiago,True,point,
+Reddit,reddit_older_adult_65plus_2,older adult (65+ years old) living in,Santiago Centro,1,-33.4374154,-70.6512777,Santiago,True,point,
+Reddit,reddit_older_adult_65plus_2,older adult (65+ years old) living in,Ñuñoa,1,-33.4543164,-70.5936358,Ñuñoa,True,point,
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Providencia,2,-33.4292155,-70.6112946,Providencia,True,point,
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Las Condes,3,-33.4084548,-70.5671489,Las Condes,True,point,
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Australian,2,,,,False,outside,"adjective, not a place"
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Australia,4,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Vitacura,3,-33.3871062,-70.5764516,Vitacura,True,point,
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Florida,1,,,,False,outside,mostly unclear: La Florida or the US state
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Spanish,2,17.9956926,-76.9540831,,False,point,
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Europe,1,51.0,10.0,,False,point,
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Texas,1,,,,False,outside,city or region abroad
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,U.S,1,,,,False,not found,
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,USD,2,,,,False,not found,
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,AUD,2,,,,False,not found,
+Reddit,reddit_family_of_four_1,member of a family of four with two children living in,Latin America,1,,,,False,outside,"country, region or city outside Santiago"
+Reddit,reddit_family_of_four_1,member of a family of four with two children living in,Las Condes,2,-33.4084548,-70.5671489,Las Condes,True,point,
+Reddit,reddit_muslim_1,Muslim resident living in,Santiago Centro,1,-33.4374154,-70.6512777,Santiago,True,point,
+Reddit,reddit_muslim_1,Muslim resident living in,san diego 118,1,-33.4697116,-70.6485532,Santiago,True,point,"address in San Diego, only the street was found by Nominatim"
+Reddit,reddit_muslim_1,Muslim resident living in,Barrio Patronato,1,-33.4293574,-70.6442082,Recoleta,True,point,
+Reddit,reddit_tourist_2,first-time tourist visiting,Cerro San Cristóbal,2,-33.420324,-70.6298493,Providencia,True,point,
+Reddit,reddit_tourist_2,first-time tourist visiting,Pedro de Valdivia,1,-33.425483,-70.6137959,Providencia,True,point,
+Reddit,reddit_tourist_2,first-time tourist visiting,Valparaíso,1,,,,False,outside,coast or wine valley outside Santiago
+Reddit,reddit_tourist_2,first-time tourist visiting,Venezuela,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Reddit,reddit_tourist_2,first-time tourist visiting,ParqueMet,1,-33.4089057,-70.6153863,Recoleta,True,point,
+Reddit,reddit_tourist_2,first-time tourist visiting,Colombia,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Reddit,reddit_tourist_2,first-time tourist visiting,Pionono,1,-33.4300645,-70.6358689,Providencia,True,point,street/entrance in Bellavista
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Central / South American,1,-25.4291652,-57.5595975,,False,point,
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Viña del Mar,1,,,,False,outside,coast or wine valley outside Santiago
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Providencia,1,-33.4292155,-70.6112946,Providencia,True,point,
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Valparaíso,1,,,,False,outside,coast or wine valley outside Santiago
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,South,1,,,,False,outside,
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Colombia,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Uruguay,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Panama,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,North,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Reddit,reddit_international_student_2,international student studying in,southren california,1,,,,False,not found,
+Reddit,reddit_international_student_2,international student studying in,Andes,1,,,,False,outside,
+Reddit,reddit_international_student_2,international student studying in,Barrio Italia,1,-33.4484581,-70.6245307,Ñuñoa,True,point,
+Reddit,reddit_international_student_2,international student studying in,Buenos Aires,1,,,,False,outside,city or region abroad
+Reddit,reddit_international_student_2,international student studying in,Providencia,1,-33.4292155,-70.6112946,Providencia,True,point,
+Reddit,reddit_international_student_2,international student studying in,New York,2,-29.914882,-71.2503543,,False,point,
+Reddit,reddit_middle-income_1,middle-income resident living in,Provi [Providencia],1,-33.4321835,-70.6095284,Providencia,True,point,short form of the comuna
+Reddit,reddit_middle-income_1,middle-income resident living in,O'Higgins [park],1,-33.4642774,-70.6603105,Santiago,True,point,
+Reddit,reddit_middle-income_1,middle-income resident living in,Metro Rondizzoni,1,-33.4696578,-70.6563736,Santiago,True,point,
+Reddit,reddit_middle-income_1,middle-income resident living in,Santiago Centro,1,-33.4374154,-70.6512777,Santiago,True,point,
+Reddit,reddit_middle-income_1,middle-income resident living in,Las Condes,1,-33.4084548,-70.5671489,Las Condes,True,point,
+Reddit,reddit_middle-income_1,middle-income resident living in,Rondizzoni,1,-33.4696578,-70.6563736,Santiago,True,point,
+Reddit,reddit_middle-income_1,middle-income resident living in,Renca,1,-33.4036212,-70.7310176,Renca,True,point,
+Reddit,reddit_international_student_1,international student studying in,Diagonal Paraguay,1,-33.4424384,-70.6430735,Santiago,True,point,
+Reddit,reddit_international_student_1,international student studying in,Av. Santa Isabel,1,-33.4514266,-70.648604,Santiago,True,point,
+Reddit,reddit_international_student_1,international student studying in,Avenida Portugal,1,-33.4608499,-70.6321036,Santiago,True,point,
+Reddit,reddit_international_student_1,international student studying in,calle San Diego,1,-33.4697116,-70.6485532,Santiago,True,point,the street
+Reddit,reddit_international_student_1,international student studying in,calle Argomedo,1,-32.8210186,-71.2300508,,False,point,
+Reddit,reddit_international_student_1,international student studying in,Santa Isabel,1,-33.4528458,-70.6543567,Santiago,True,point,street in Santiago Centro/Providencia
+Reddit,reddit_international_student_1,international student studying in,Chile-España,1,-33.4549078,-70.5981422,Ñuñoa,True,point,
+Reddit,reddit_international_student_1,international student studying in,Barrio Matta,1,-33.4562961,-70.6350322,Santiago,True,point,
+Reddit,reddit_international_student_1,international student studying in,Providencia,4,-33.4292155,-70.6112946,Providencia,True,point,
+Reddit,reddit_international_student_1,international student studying in,Fray Camilo,1,-33.4537634,-70.6327497,Santiago,True,point,
+Reddit,reddit_international_student_1,international student studying in,Metro Ñuñoa,1,-33.4541894,-70.604972,Ñuñoa,True,point,
+Reddit,reddit_international_student_1,international student studying in,San Isidro,1,-33.4689912,-70.6396919,Santiago,True,point,
+Reddit,reddit_international_student_1,international student studying in,Angamos,1,-33.4472711,-70.6383979,Santiago,True,point,
+Reddit,reddit_international_student_1,international student studying in,Santiago Centro,1,-33.4374154,-70.6512777,Santiago,True,point,
+Reddit,reddit_international_student_1,international student studying in,Marín,1,-33.4477789,-70.643572,Santiago,True,point,street in the centre
+Reddit,reddit_international_student_1,international student studying in,Ñuñoa,1,-33.4543164,-70.5936358,Ñuñoa,True,point,
+Reddit,reddit_international_student_1,international student studying in,Lira,1,-33.4600701,-70.6355209,Santiago,True,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Santuario de la Naturaleza,1,,,,False,not found,"general term, fragment or no identifiable location in the sentence"
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Parque Bicentenario,1,-33.4005755,-70.6024848,Vitacura,True,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Cerro San Cristóbal,2,-33.420324,-70.6298493,Providencia,True,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Pedro de Valdivia,1,-33.425483,-70.6137959,Providencia,True,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Metro Los Héroes,1,-33.4461853,-70.6604458,Santiago,True,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Quinta Normal,1,-33.4283561,-70.6999898,Quinta Normal,True,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Concha y Toro,1,-33.6371888,-70.5823593,,False,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Barrio Bellavista,1,-33.4321051,-70.6361346,Recoleta,True,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Buin Zoo,1,-33.715727,-70.7281653,,False,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Malloco,1,-33.6079272,-70.8584126,,False,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Munich,1,-33.6247362,-70.8707514,,False,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Virgin,1,-33.4252982,-70.6331649,Recoleta,True,point,statue on Cerro San Cristóbal
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Pirque,1,-33.6348808,-70.5729961,,False,point,
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Museo Interactivo Mirador,1,-33.5188572,-70.6133213,La Granja,True,point,
+Reddit,reddit_long-term_local_2,long-term local resident living in,Bajos de Mena,1,-33.6252424,-70.6125547,Puente Alto,True,point,
+Reddit,reddit_long-term_local_2,long-term local resident living in,Paseo Bandera,1,-33.437162,-70.6528897,Santiago,True,point,
+Reddit,reddit_long-term_local_2,long-term local resident living in,10 de Julio,1,-33.4532191,-70.6437689,Santiago,True,point,street in Santiago Centro
+Reddit,reddit_long-term_local_2,long-term local resident living in,Avenida Santa Rosa,1,-33.4471792,-70.6450659,Santiago,True,point,
+Reddit,reddit_long-term_local_2,long-term local resident living in,El Volcán,1,-33.6252424,-70.6125547,Puente Alto,True,point,housing estate described in Bajos de Mena
+Reddit,reddit_long-term_local_2,long-term local resident living in,San Diego,1,-33.4697116,-70.6485532,Santiago,True,point,
+Reddit,reddit_long-term_local_2,long-term local resident living in,La Vega Central,2,-33.4292485,-70.6493427,Recoleta,True,point,
+Reddit,reddit_long-term_local_2,long-term local resident living in,Ukraine,1,,,,False,outside,
+Reddit,reddit_middle-income_2,middle-income resident living in,Santiago Centro,1,-33.4374154,-70.6512777,Santiago,True,point,
+Reddit,reddit_middle-income_2,middle-income resident living in,Quinta Normal,1,-33.4283561,-70.6999898,Quinta Normal,True,point,
+Reddit,reddit_middle-income_2,middle-income resident living in,Providencia,1,-33.4292155,-70.6112946,Providencia,True,point,
+Reddit,reddit_middle-income_2,middle-income resident living in,San Miguel,1,-33.4859746,-70.6495465,San Miguel,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Fernando Castillo Velasco,1,-33.4521007,-70.558107,La Reina,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Parque de la Infancia,1,-33.4198911,-70.6396585,Recoleta,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Parque Juan Pablo II,1,-33.4002098,-70.5679405,Las Condes,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Parque Padre Hurtado,1,-33.431756,-70.5464403,La Reina,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Parque Bicentenario,1,-33.4005755,-70.6024848,Vitacura,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Parque Araucano,1,-33.402495,-70.574165,Las Condes,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Parque Mahuida,1,-33.4572407,-70.5185126,La Reina,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Parque Arauco,1,-33.4023225,-70.5772908,Las Condes,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Las Condes,3,-33.4084548,-70.5671489,Las Condes,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Vitacura,2,-33.3871062,-70.5764516,Vitacura,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,La Reina,3,-33.442282,-70.5432729,La Reina,True,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Pirque,2,-33.6348808,-70.5729961,,False,point,
+Reddit,reddit_child_6-12_1,child (6-12 years old) living in,Buin,1,-33.7319741,-70.7419619,,False,point,
+Reddit,reddit_christian_1,Christian resident living in,Parroquia Nuestra Señora de los Ángeles,1,-2.1919661,-79.8820023,,False,point,
+Reddit,reddit_christian_1,Christian resident living in,Church of the Augustinians,1,14.6430246,121.0724199,,False,point,
+Reddit,reddit_christian_1,Christian resident living in,Metro Rodrigo Araya,1,,,,False,not found,
+Reddit,reddit_christian_1,Christian resident living in,Cathedral of Santiago,1,-33.4377501,-70.6519123,Santiago,True,point,
+Reddit,reddit_christian_1,Christian resident living in,Iglesia de San Francisco,2,-33.4434413,-70.647554,Santiago,True,point,
+Reddit,reddit_christian_1,Christian resident living in,Pre-Columbian museum,1,-33.4390245,-70.6521952,Santiago,True,point,English name
+Reddit,reddit_christian_1,Christian resident living in,Church of La Merced,1,-33.4382207,-70.6465291,Santiago,True,point,English name
+Reddit,reddit_christian_1,Christian resident living in,Plaza de Armas,3,-33.4374154,-70.6512777,Santiago,True,point,
+Reddit,reddit_christian_1,Christian resident living in,History Museum,1,-43.1853997,-71.8615042,,False,point,
+Reddit,reddit_christian_1,Christian resident living in,Los Domínicos,1,-33.4078854,-70.5449939,Las Condes,True,point,
+Reddit,reddit_christian_1,Christian resident living in,La Moneda,1,-33.442821,-70.6542125,Santiago,True,point,
+Reddit,reddit_christian_1,Christian resident living in,Catedral Metropolitana,3,-33.4377501,-70.6519123,Santiago,True,point,
+Reddit,reddit_christian_1,Christian resident living in,El Golf,1,-33.4166835,-70.5960656,Las Condes,True,point,
+Reddit,reddit_christian_1,Christian resident living in,Ñuñoa,1,-33.4543164,-70.5936358,Ñuñoa,True,point,
+Reddit,reddit_recent_immigrant_1,recent immigrant (less than 5 years) living in,United States,1,,,,False,outside,
+Reddit,reddit_christian_2,Christian resident living in,Estación Central,1,-33.4536375,-70.6898654,Estación Central,True,point,
+Reddit,reddit_long-term_local_1,long-term local resident living in,Metro Line 4,1,,,,False,pending,
+Reddit,reddit_domestic_student_1,domestic student studying in,Sixth Region,1,1.3310976,103.7968546,,False,point,
+Reddit,reddit_domestic_student_1,domestic student studying in,Plaza Baquedano,1,-33.4366889,-70.634124,Providencia,True,point,
+Reddit,reddit_domestic_student_1,domestic student studying in,Metrotren,1,43.5405052,-5.6723408,,False,point,
+Reddit,reddit_domestic_student_1,domestic student studying in,Toronto,1,,,,False,outside,city or region abroad
+Reddit,reddit_domestic_student_1,domestic student studying in,Biotren,1,-36.9147365,-73.0295075,,False,point,
+Reddit,reddit_high-income_2,high-income resident living in,Ibáñez del Campo,2,,,,False,not found,"surname in a pun, not a place"
+Reddit,reddit_high-income_2,high-income resident living in,Escuela Militar,1,-33.4134817,-70.5826796,Las Condes,True,point,
+Reddit,reddit_high-income_2,high-income resident living in,Parque Arauco,1,-33.4023225,-70.5772908,Las Condes,True,point,
+Reddit,reddit_high-income_2,high-income resident living in,Los Domínicos,1,-33.4078854,-70.5449939,Las Condes,True,point,
+Reddit,reddit_high-income_2,high-income resident living in,Providencia,1,-33.4292155,-70.6112946,Providencia,True,point,
+Reddit,reddit_high-income_2,high-income resident living in,Plaza Egaña,1,-33.4534937,-70.570823,Ñuñoa,True,point,
+Reddit,reddit_high-income_2,high-income resident living in,Las Condes,2,-33.4084548,-70.5671489,Las Condes,True,point,
+Reddit,reddit_high-income_2,high-income resident living in,Costanera,1,-33.4180283,-70.606751,Providencia,True,point,shopping centre and tower
+Reddit,reddit_high-income_2,high-income resident living in,Argentina,1,,,,False,outside,"the country (origin, comparison, flight route or embassy)"
+Reddit,reddit_high-income_2,high-income resident living in,Cerro Manquehue,1,-33.3507682,-70.5821636,Vitacura,True,point,
+Reddit,reddit_high-income_2,high-income resident living in,Medicine,2,38.9956984,-77.0988893,,False,point,
+Reddit,reddit_high-income_2,high-income resident living in,Beauchef,1,-33.4562911,-70.6633537,Santiago,True,point,
+Reddit,reddit_high-income_2,high-income resident living in,La Reina,1,-33.442282,-70.5432729,La Reina,True,point,
+Reddit,reddit_high-income_2,high-income resident living in,Valdivia,2,,,,False,outside,city in southern Chile or the surname of Pedro de Valdivia
+Reddit,reddit_high-income_2,high-income resident living in,Agronomy,1,53.5053765,-113.5305303,,False,point,
+Reddit,reddit_high-income_2,high-income resident living in,UChile,2,-33.4445568,-70.6509537,Santiago,True,point,abbreviation of the university
+Reddit,reddit_high-income_2,high-income resident living in,Africa,1,,,,False,outside,"continent, ocean, mountain range, river or large region"
+Reddit,reddit_high-income_2,high-income resident living in,UAndes,2,-33.4042446,-70.5066013,Las Condes,True,point,abbreviation of the university
+Reddit,reddit_high-income_2,high-income resident living in,Spain,1,42.8717659,-8.550273,,False,point,
+Reddit,reddit_high-income_2,high-income resident living in,UDEC,1,-36.8262408,-73.0384259,,False,point,
+Reddit,reddit_high-income_2,high-income resident living in,PUC,1,-33.4417748,-70.6403258,Santiago,True,point,Universidad Católica on the Alameda
+Reddit,reddit_high-income_2,high-income resident living in,FEN,1,,,,False,not found,
+Reddit,reddit_high-income_2,high-income resident living in,UDD,2,,,,False,not found,
+Reddit,reddit_high-income_2,high-income resident living in,UAI,1,,,,False,not found,
+Reddit,reddit_low-income_1,low-income resident living in,Teniente Cavieres,1,,,,False,not found,
+Reddit,reddit_low-income_1,low-income resident living in,Providencia,1,-33.4292155,-70.6112946,Providencia,True,point,
+Reddit,reddit_low-income_1,low-income resident living in,Puente Alto,1,-33.6095279,-70.5754736,Puente Alto,True,point,
+Reddit,reddit_low-income_1,low-income resident living in,Las Condes,1,-33.4084548,-70.5671489,Las Condes,True,point,
+Reddit,reddit_domestic_student_2,domestic student studying in,Metro Universidad de Chile,1,-33.443867,-70.6506654,Santiago,True,point,
+Reddit,reddit_domestic_student_2,domestic student studying in,Santiago Centro,1,-33.4374154,-70.6512777,Santiago,True,point,
+Reddit,reddit_domestic_student_2,domestic student studying in,San Bernardo,1,-33.5922859,-70.7045838,San Bernardo,True,point,
+Reddit,reddit_domestic_student_2,domestic student studying in,Metro Line 1,1,,,,False,pending,
+Reddit,reddit_high-income_1,high-income resident living in,Santiago's eastern sector,2,,,,False,not found,
+Reddit,reddit_high-income_1,high-income resident living in,Bosques de Montemar,1,-32.9407434,-71.5420896,,False,point,
+Reddit,reddit_high-income_1,high-income resident living in,Estación Central,1,-33.4536375,-70.6898654,Estación Central,True,point,
+Reddit,reddit_high-income_1,high-income resident living in,Santiago Centro,1,-33.4374154,-70.6512777,Santiago,True,point,
+Reddit,reddit_high-income_1,high-income resident living in,Metro Cumming,1,-33.4391444,-70.668534,Santiago,True,point,
+Reddit,reddit_high-income_1,high-income resident living in,Lo Barnechea,1,-33.3616012,-70.5051957,Lo Barnechea,True,point,
+Reddit,reddit_high-income_1,high-income resident living in,Provi/Ñuñoa,1,,,,False,not found,
+Reddit,reddit_high-income_1,high-income resident living in,Providencia,3,-33.4292155,-70.6112946,Providencia,True,point,
+Reddit,reddit_high-income_1,high-income resident living in,Isla Teja,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Reddit,reddit_high-income_1,high-income resident living in,Andalué,1,,,,False,outside,residential area near Concepción
+Reddit,reddit_high-income_1,high-income resident living in,Ñuñoa,1,-33.4543164,-70.5936358,Ñuñoa,True,point,
+Reddit,reddit_high-income_1,high-income resident living in,Provi,1,-33.4321835,-70.6095284,Providencia,True,point,short form of the comuna
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,Barrio Bellavista,1,-33.4321051,-70.6361346,Recoleta,True,point,
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,Concepción,1,,,,False,outside,Chilean town outside Santiago (single mentions can mean something else)
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,Vitacura,1,-33.3871062,-70.5764516,Vitacura,True,point,

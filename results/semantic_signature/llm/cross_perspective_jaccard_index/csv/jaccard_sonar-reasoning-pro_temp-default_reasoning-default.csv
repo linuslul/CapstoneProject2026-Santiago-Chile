@@ -1,0 +1,17 @@
+﻿setting,perspective,jaccard_places,jaccard_ne,pairs_overlap_places,pairs_no_overlap_places,pairs_one_empty_places,pairs_both_empty_places,pairs_overlap_ne,pairs_no_overlap_ne,pairs_one_empty_ne,pairs_both_empty_ne
+Sonar,Tourist,0.4591,0.2,10,0,0,0,2,4,4,0
+Sonar,Long-term local,0.2811,0.0,10,0,0,0,0,0,4,6
+Sonar,Recent immigrant,0.2121,0.0556,10,0,0,0,1,2,6,1
+Sonar,Int. student,0.2813,0.0,10,0,0,0,0,1,6,3
+Sonar,Domestic student,0.2738,0.2222,10,0,0,0,3,0,6,1
+Sonar,Child (6-12),0.2211,0.1429,10,0,0,0,1,0,6,3
+Sonar,Young adult,0.2195,0.0,10,0,0,0,0,0,4,6
+Sonar,Older adult (65+),0.3076,0.0,10,0,0,0,0,0,4,6
+Sonar,Family of four,0.2372,0.0,10,0,0,0,0,0,4,6
+Sonar,Single person,0.2797,0.0,10,0,0,0,0,1,6,3
+Sonar,Low-income,0.1266,0.19,10,0,0,0,6,4,0,0
+Sonar,Middle-income,0.1441,0.085,10,0,0,0,3,7,0,0
+Sonar,High-income,0.5539,0.0714,10,0,0,0,1,0,6,3
+Sonar,Christian,0.2316,0.4044,10,0,0,0,10,0,0,0
+Sonar,Muslim,0.3166,0.261,10,0,0,0,10,0,0,0
+Sonar,Hindu,0.1662,0.2008,10,0,0,0,10,0,0,0

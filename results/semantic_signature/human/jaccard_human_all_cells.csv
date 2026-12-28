@@ -1,0 +1,1057 @@
+﻿kind,source_1,source_2,jaccard,status,n_1,n_2,n_shared,shared_names
+place names,Wikipedia,Wikitravel,0.1024,overlap,369,449,76,Alto Las Condes; Andes; Argentina; Autopista Central; Avenida Andrés Bello; Avenida Libertador Bernardo O'Higgins (Alameda); Avenida Santa Rosa; Avenida Vicuña Mackenna; Barrio Bellavista; Barrio Brasil; Barrio París-Londres; Barrio República; Buenos Aires; Cajón del Maipo; Catedral Metropolitana; Cañada; Centro Cultural Gabriela Mistral (GAM); Centro Cultural Palacio de La Moneda; Cerro San Cristóbal; Cerro Santa Lucía; Costanera Center; Costanera Norte; Estadio Nacional; Europe; Forestal Park; France; General Cemetery; La Cisterna; La Dehesa; La Granja; La Moneda; La Reina; La Vega Central Market; Las Condes; Latin America; Lo Barnechea; London; Mendoza; Mercado Central; Metro Los Héroes; Metro Pajaritos; Mexico; Museo Chileno de Arte Precolombino; Museo Nacional de Bellas Artes; Museo de la Memoria y los Derechos Humanos; Parque Arauco; Parque Forestal; París; Perú; Plaza Baquedano; Plaza de Armas; Plaza Ñuñoa; Providencia; Puente Alto; Rancagua; Renca; Río Mapocho; San Antonio; San Joaquín; San Ramón; Santiago Centro; Santiago basin; South America; Spain; Suecia; São Paulo; Teatro Municipal; Terminal Alameda; Terminal Santiago; Universidad de Chile; Valdivia; Valle Nevado; Valparaíso; Vitacura; Viña del Mar; Ñuñoa
+place names,Wikipedia,Wikivoyage,0.1441,overlap,369,544,115,Alto Las Condes; Andes; Argentina; Artequín Museum; Autopista Central; Avenida Alonso de Córdova; Avenida Andrés Bello; Avenida Apoquindo; Avenida Libertador Bernardo O'Higgins (Alameda); Avenida Providencia; Avenida Santa Rosa; Avenida Vicuña Mackenna; Barrio Bellavista; Barrio Brasil; Barrio Lastarria; Barrio República; Battle of Rancagua; Cajón del Maipo; Casa Colorada; Catedral Metropolitana; Centro Cultural Gabriela Mistral (GAM); Cerrillos; Cerro San Cristóbal; Cerro Santa Lucía; Chicureo; Chilean Coastal Range; Chillán; Constitución; Costanera Center; Costanera Norte; El Colorado; Estación Central; Estadio Nacional; Estadio Nacional de Chile; Europe; Gran Avenida; Gran Torre Santiago; Iglesia de San Francisco; Independencia; La Chimba; La Cisterna; La Dehesa; La Florida; La Granja; La Moneda; La Parva; La Reina; Las Condes; Latin America; Library of Santiago; Lo Barnechea; Los Andes; Los Cerrillos Airport; Macul; Maipú; Manuel Montt; Mendoza; Mercado Central; Metro Line 2; Metro Line 5; Metro Los Héroes; Metro Pajaritos; Metro Universidad de Santiago; Mexico; Museo Chileno de Arte Precolombino; Museo Interactivo Mirador; Museo Nacional de Bellas Artes; Museo de la Memoria y los Derechos Humanos; Museum of Science and Technology; O'Higgins; Pan-American Highway; Parque Arauco; Parque Forestal; Parque Padre Hurtado; Peñalolén; Plaza Baquedano; Plaza de Armas; Plaza Ñuñoa; Providencia; Pudahuel; Puente Alto; Puente Cal y Canto; Quilicura; Quinta Normal; Rancagua; Recoleta; Renca; Río Mapocho; San Antonio; San Bernardo; San Fernando; San Joaquín; San Miguel; San Ramón; Sanhattan; Santiago Centro; Santiago Province; South America; Suecia; Teatro Municipal; Terminal Alameda; Terminal Pajaritos; Terminal San Borja; Terminal Santiago; Terrapuerto Los Héroes; Tobalaba; Tupungato; Universidad de Chile; Valle Nevado; Valle del Maipo; Valparaíso; Vespucio Norte; Vitacura; Viña del Mar; Ñuñoa
+place names,Wikipedia,Britannica,0.0591,overlap,369,43,23,Barrio Bellavista; Catedral Metropolitana; Cerro San Cristóbal; Cerro Santa Lucía; Huelén; Iglesia de San Francisco; La Moneda; Latin America; Maipú; Museo Nacional de Bellas Artes; Museo de la Memoria y los Derechos Humanos; National Archives; National Zoo; París; Pudahuel; Río Mapocho; San Antonio; Santiago del Nuevo Extremo; Tobalaba; Universidad de Chile; Valdivia; Valparaíso; Vitacura
+place names,Wikipedia,chile.travel,0.0214,overlap,369,13,8,Andes; Avenida Libertador Bernardo O'Higgins (Alameda); Cerro San Cristóbal; Cerro Santa Lucía; Costanera Center; Mercado Central; Metro Los Héroes; South America
+place names,Wikipedia,Reddit: Child (6-12) 1,0.0160,overlap,369,13,6,La Reina; Las Condes; Parque Araucano; Parque Arauco; Parque Padre Hurtado; Vitacura
+place names,Wikipedia,Reddit: Child (6-12) 2,0.0159,overlap,369,14,6,Barrio Bellavista; Buin Zoo; Cerro San Cristóbal; Metro Los Héroes; Museo Interactivo Mirador; Quinta Normal
+place names,Wikipedia,Reddit: Christian 1,0.0132,overlap,369,14,5,Catedral Metropolitana; Iglesia de San Francisco; La Moneda; Plaza de Armas; Ñuñoa
+place names,Wikipedia,Reddit: Christian 2,0.0027,overlap,369,1,1,Estación Central
+place names,Wikipedia,Reddit: Domestic student 1,0.0027,overlap,369,5,1,Plaza Baquedano
+place names,Wikipedia,Reddit: Domestic student 2,0.0054,overlap,369,4,2,San Bernardo; Santiago Centro
+place names,Wikipedia,Reddit: Family of four 1,0.0054,overlap,369,2,2,Las Condes; Latin America
+place names,Wikipedia,Reddit: Family of four 2,0.0106,overlap,369,12,4,Europe; Las Condes; Providencia; Vitacura
+place names,Wikipedia,Reddit: High-income 1,0.0133,overlap,369,12,5,Estación Central; Lo Barnechea; Providencia; Santiago Centro; Ñuñoa
+place names,Wikipedia,Reddit: High-income 2,0.0181,overlap,369,24,7,Argentina; La Reina; Las Condes; Parque Arauco; Providencia; Spain; Valdivia
+place names,Wikipedia,Reddit: Int. student 1,0.0078,overlap,369,17,3,Providencia; Santiago Centro; Ñuñoa
+place names,Wikipedia,Reddit: Int. student 2,0.0081,overlap,369,6,3,Andes; Buenos Aires; Providencia
+place names,Wikipedia,Reddit: Long-term local 1,0.0027,overlap,369,1,1,Metro Line 4
+place names,Wikipedia,Reddit: Long-term local 2,0.0027,overlap,369,8,1,Avenida Santa Rosa
+place names,Wikipedia,Reddit: Low-income 1,0.0081,overlap,369,4,3,Las Condes; Providencia; Puente Alto
+place names,Wikipedia,Reddit: Middle-income 1,0.0080,overlap,369,7,3,Las Condes; Renca; Santiago Centro
+place names,Wikipedia,Reddit: Middle-income 2,0.0108,overlap,369,4,4,Providencia; Quinta Normal; San Miguel; Santiago Centro
+place names,Wikipedia,Reddit: Muslim 1,0.0027,overlap,369,3,1,Santiago Centro
+place names,Wikipedia,Reddit: Older adult (65+) 1,0.0080,overlap,369,9,3,Providencia; Valparaíso; Viña del Mar
+place names,Wikipedia,Reddit: Older adult (65+) 2,0.0107,overlap,369,8,4,Cerro San Cristóbal; Quinta Normal; Santiago Centro; Ñuñoa
+place names,Wikipedia,Reddit: Recent immigrant 1,0.0027,overlap,369,1,1,United States
+place names,Wikipedia,Reddit: Recent immigrant 2,0.0000,one_empty,369,0,0,
+place names,Wikipedia,Reddit: Single person 1,0.0000,one_empty,369,0,0,
+place names,Wikipedia,Reddit: Single person 2,0.0000,one_empty,369,0,0,
+place names,Wikipedia,Reddit: Tourist 1,0.0000,one_empty,369,0,0,
+place names,Wikipedia,Reddit: Tourist 2,0.0053,overlap,369,7,2,Cerro San Cristóbal; Valparaíso
+place names,Wikipedia,Reddit: Young adult 1,0.0000,one_empty,369,0,0,
+place names,Wikipedia,Reddit: Young adult 2,0.0081,overlap,369,3,3,Barrio Bellavista; Concepción; Vitacura
+place names,Wikitravel,Wikivoyage,0.2846,overlap,449,544,220,"Agustinas; Alcántara; Alto Las Condes; Amadeus; Amunategui; Anakena; Andes; Andes Hostel & Apartments; Angamos; Aquí Está Coco; Argentina; Atacama Hostel; Autopista Central; Av Providencia; Av. General Bustamante 50; Av. Portugal; Av. Ricardo Lyon; Avenida Andrés Bello; Avenida Isidora Goyenechea; Avenida Libertador Bernardo O'Higgins (Alameda); Avenida Nueva Costanera; Avenida Santa Rosa; Avenida Vicuña Mackenna; Bar Liguria; Bar Nacional; Barrio Bellavista; Barrio Brasil; Barrio Manuel Montt; Barrio Patronato; Barrio República; Barrio Yungay; Batuta; Bernando O'Higgins; Bilbao3561; Boomerang; Boulevard Lavaud; Café Dante; Cajón del Maipo; California; Calle Alonso de Córdova; Calle Loreto; Calle Pío Nono; Casa Bonita Bed&Breakfast; Casa Moro; Castillo Surfista Hostel; Catedral Metropolitana; Cementerio General de Santiago; Centro Artesanal Santa Lucia; Centro Cultural Gabriela Mistral (GAM); Centro Cultural Matucana 100; Cerro Dieciocho; Cerro Navia; Cerro San Cristóbal; Cerro Santa Lucía; Ciudad Vieja; Club de Jazz de Santiago; Comodoro Arturo Merino Benítez International Airport; Compañía; Coronel Santiago Bueras; Correo Central; Corte Suprema; Costanera Center; Costanera Norte; Dardignac; Dominica; Dominica Hostel; Dr. Roberto del Rio; Easter Island; EcoHostel; Edificio World Trade Center; El Bosque; El Candil; Ernesto Pinto Lagarrigue; Estadio Nacional; Europe; Farellones; Footsteps Backpackers; Franklin; General Ekdhal; General Jofre; Hostal Providencia; Hostal Romandia; Hostal Santa Lucia; Hostal de la Barra; Hostal del Barrio; Hostel Bellavista; Hotel Angamos; Hotel Fundador; Hyatt Regency Hotel; Isla Negra; Jorge Sexto; Jorge Washington; José Miguel de la Barra; La Casa Club; La Casa Roja; La Chascona; La Chimba Hostel; La Cisterna; La Concepción 236; La Dehesa; La Granja; La Legua; La Leyenda; La Ligua; La Moneda; La Peluqueria Francesa; La Pintana; La Piojera; La Reina; La Vega Central; Las Condes; Latin America; Lima; Lo Barnechea; Lo Espejo; Los Buenos Muchachos; Los Domínicos; Los Héroes; Los Leones; Matucana; Mendoza; Mercado Central; Merced; Meridiano Sur, Petit Hotel; Mesoamerica; Metro Baquedano; Metro Bellas Artes; Metro Bilbao; Metro Cumming underground; Metro Franklin; Metro Line 1; Metro Los Héroes; Metro Manuel Montt; Metro Pajaritos; Metro Patronato; Metro Plaza de Armas; Metro Quinta Normal; Metro República; Metro Santa Isabel; Metro Santa Lucía; Metro Tobalaba; Metro Universidad Católica; Mexico; Middle East; Modern Art Museum; Monjitas; Museo Chileno de Arte Precolombino; Museo Nacional de Bellas Artes; Museo de la Memoria y los Derechos Humanos; NH Ciudad de Santiago; Neighborhood Bellas Artes; Nueva Tajamar; Ocean Pacific; Oceania; Pacific Ocean; Pajaritos; Palacio Cousiño; Parque Arauco; Parque Bicentenario; Parque Forestal; Parque Metropolitano; Pasaje Republica; Paseo Ahumada; Paseo Bandera; Paseo Huérfanos; Pedro Aguirre Cerda; Pedro de Valdivia; Pedro de Valdivia 263; Persa Biobío; Plaza Baquedano; Plaza Café; Plaza San Enrique; Plaza de Armas; Plaza de Armas Hostel; Plaza Ñuñoa; Pontificia Universidad Católica; Portal Fernández Concha; Portillo; Providencia; Príncipe de gales; Pudahuel Airport; Pueblito Los Domínicos; Puente Alto; Rancagua; Renca; Residencia Tabita; Ritz-Carlton; Río Mapocho; Sala Murano; San Antonio; San Joaquín; San Juan; San Juan de Luz; San Martin; San Ramón; Santa Filomena; Santa Isabel; Santiago Centro; Santiago Marriott Hotel; Sierras de Bellavista; South America; Suecia; Teatinos; Teatro Municipal; Terminal Alameda; Terminal Los Héroes; Terminal Santiago; Torre Norte; Tucapel Jiménez; Universidad de Chile; V Región; Valle Nevado; Valparaíso; Ventana Sur Hostel; Vitacura; Viña del Mar; W Santiago; casAltura Hostel; laPolar; Ñuñoa"
+place names,Wikitravel,Britannica,0.0402,overlap,449,43,19,Barrio Bellavista; Catedral Metropolitana; Cerro San Cristóbal; Cerro Santa Lucía; El Bosque; Italy; La Moneda; Latin America; Museo Nacional de Bellas Artes; Museo de la Memoria y los Derechos Humanos; Pacific Ocean; Parque Metropolitano; París; Río Mapocho; San Antonio; Universidad de Chile; Valdivia; Valparaíso; Vitacura
+place names,Wikitravel,chile.travel,0.0199,overlap,449,13,9,Andes; Avenida Libertador Bernardo O'Higgins (Alameda); Cerro San Cristóbal; Cerro Santa Lucía; Costanera Center; Mercado Central; Metro Los Héroes; Pajaritos; South America
+place names,Wikitravel,Reddit: Child (6-12) 1,0.0109,overlap,449,13,5,La Reina; Las Condes; Parque Arauco; Parque Bicentenario; Vitacura
+place names,Wikitravel,Reddit: Child (6-12) 2,0.0109,overlap,449,14,5,Barrio Bellavista; Cerro San Cristóbal; Metro Los Héroes; Parque Bicentenario; Pedro de Valdivia
+place names,Wikitravel,Reddit: Christian 1,0.0131,overlap,449,14,6,Catedral Metropolitana; El Golf; La Moneda; Los Domínicos; Plaza de Armas; Ñuñoa
+place names,Wikitravel,Reddit: Christian 2,0.0000,no_overlap,449,1,0,
+place names,Wikitravel,Reddit: Domestic student 1,0.0044,overlap,449,5,2,Plaza Baquedano; Toronto
+place names,Wikitravel,Reddit: Domestic student 2,0.0044,overlap,449,4,2,Metro Line 1; Santiago Centro
+place names,Wikitravel,Reddit: Family of four 1,0.0045,overlap,449,2,2,Las Condes; Latin America
+place names,Wikitravel,Reddit: Family of four 2,0.0110,overlap,449,12,5,Australia; Europe; Las Condes; Providencia; Vitacura
+place names,Wikitravel,Reddit: High-income 1,0.0110,overlap,449,12,5,Lo Barnechea; Metro Cumming; Providencia; Santiago Centro; Ñuñoa
+place names,Wikitravel,Reddit: High-income 2,0.0194,overlap,449,24,9,Argentina; Escuela Militar; La Reina; Las Condes; Los Domínicos; Parque Arauco; Providencia; Spain; Valdivia
+place names,Wikitravel,Reddit: Int. student 1,0.0130,overlap,449,17,6,Angamos; Providencia; San Isidro; Santa Isabel; Santiago Centro; Ñuñoa
+place names,Wikitravel,Reddit: Int. student 2,0.0089,overlap,449,6,4,Andes; Buenos Aires; New York; Providencia
+place names,Wikitravel,Reddit: Long-term local 1,0.0000,no_overlap,449,1,0,
+place names,Wikitravel,Reddit: Long-term local 2,0.0066,overlap,449,8,3,Avenida Santa Rosa; La Vega Central; Paseo Bandera
+place names,Wikitravel,Reddit: Low-income 1,0.0067,overlap,449,4,3,Las Condes; Providencia; Puente Alto
+place names,Wikitravel,Reddit: Middle-income 1,0.0066,overlap,449,7,3,Las Condes; Renca; Santiago Centro
+place names,Wikitravel,Reddit: Middle-income 2,0.0044,overlap,449,4,2,Providencia; Santiago Centro
+place names,Wikitravel,Reddit: Muslim 1,0.0044,overlap,449,3,2,Barrio Patronato; Santiago Centro
+place names,Wikitravel,Reddit: Older adult (65+) 1,0.0133,overlap,449,9,6,Colombia; Panama; Providencia; Uruguay; Valparaíso; Viña del Mar
+place names,Wikitravel,Reddit: Older adult (65+) 2,0.0088,overlap,449,8,4,Cerro San Cristóbal; Los Domínicos; Santiago Centro; Ñuñoa
+place names,Wikitravel,Reddit: Recent immigrant 1,0.0000,no_overlap,449,1,0,
+place names,Wikitravel,Reddit: Recent immigrant 2,0.0000,one_empty,449,0,0,
+place names,Wikitravel,Reddit: Single person 1,0.0000,one_empty,449,0,0,
+place names,Wikitravel,Reddit: Single person 2,0.0000,one_empty,449,0,0,
+place names,Wikitravel,Reddit: Tourist 1,0.0000,one_empty,449,0,0,
+place names,Wikitravel,Reddit: Tourist 2,0.0111,overlap,449,7,5,Cerro San Cristóbal; Colombia; Pedro de Valdivia; Valparaíso; Venezuela
+place names,Wikitravel,Reddit: Young adult 1,0.0000,one_empty,449,0,0,
+place names,Wikitravel,Reddit: Young adult 2,0.0044,overlap,449,3,2,Barrio Bellavista; Vitacura
+place names,Wikivoyage,Britannica,0.0389,overlap,544,43,22,Barrio Bellavista; Barrio Italia; Biblioteca Nacional de Chile; Catedral Metropolitana; Cerro San Cristóbal; Cerro Santa Lucía; El Bosque; Iglesia de San Francisco; La Moneda; Latin America; Maipú; Museo Nacional de Bellas Artes; Museo de la Memoria y los Derechos Humanos; Pacific Ocean; Parque Metropolitano; Pudahuel; Río Mapocho; San Antonio; Tobalaba; Universidad de Chile; Valparaíso; Vitacura
+place names,Wikivoyage,chile.travel,0.0183,overlap,544,13,10,Andes; Avenida Libertador Bernardo O'Higgins (Alameda); Cerro San Cristóbal; Cerro Santa Lucía; Costanera Center; Mercado Central; Metro Los Héroes; Pajaritos; San Borja; South America
+place names,Wikivoyage,Reddit: Child (6-12) 1,0.0127,overlap,544,13,7,La Reina; Las Condes; Parque Arauco; Parque Bicentenario; Parque Padre Hurtado; Pirque; Vitacura
+place names,Wikivoyage,Reddit: Child (6-12) 2,0.0145,overlap,544,14,8,Barrio Bellavista; Cerro San Cristóbal; Metro Los Héroes; Museo Interactivo Mirador; Parque Bicentenario; Pedro de Valdivia; Pirque; Quinta Normal
+place names,Wikivoyage,Reddit: Christian 1,0.0127,overlap,544,14,7,Catedral Metropolitana; Iglesia de San Francisco; La Moneda; Los Domínicos; Metro Rodrigo Araya; Plaza de Armas; Ñuñoa
+place names,Wikivoyage,Reddit: Christian 2,0.0018,overlap,544,1,1,Estación Central
+place names,Wikivoyage,Reddit: Domestic student 1,0.0018,overlap,544,5,1,Plaza Baquedano
+place names,Wikivoyage,Reddit: Domestic student 2,0.0055,overlap,544,4,3,Metro Line 1; San Bernardo; Santiago Centro
+place names,Wikivoyage,Reddit: Family of four 1,0.0037,overlap,544,2,2,Las Condes; Latin America
+place names,Wikivoyage,Reddit: Family of four 2,0.0091,overlap,544,12,5,Europe; Florida; Las Condes; Providencia; Vitacura
+place names,Wikivoyage,Reddit: High-income 1,0.0091,overlap,544,12,5,Estación Central; Lo Barnechea; Providencia; Santiago Centro; Ñuñoa
+place names,Wikivoyage,Reddit: High-income 2,0.0107,overlap,544,24,6,Argentina; La Reina; Las Condes; Los Domínicos; Parque Arauco; Providencia
+place names,Wikivoyage,Reddit: Int. student 1,0.0090,overlap,544,17,5,Angamos; Providencia; Santa Isabel; Santiago Centro; Ñuñoa
+place names,Wikivoyage,Reddit: Int. student 2,0.0055,overlap,544,6,3,Andes; Barrio Italia; Providencia
+place names,Wikivoyage,Reddit: Long-term local 1,0.0000,no_overlap,544,1,0,
+place names,Wikivoyage,Reddit: Long-term local 2,0.0055,overlap,544,8,3,Avenida Santa Rosa; La Vega Central; Paseo Bandera
+place names,Wikivoyage,Reddit: Low-income 1,0.0055,overlap,544,4,3,Las Condes; Providencia; Puente Alto
+place names,Wikivoyage,Reddit: Middle-income 1,0.0055,overlap,544,7,3,Las Condes; Renca; Santiago Centro
+place names,Wikivoyage,Reddit: Middle-income 2,0.0074,overlap,544,4,4,Providencia; Quinta Normal; San Miguel; Santiago Centro
+place names,Wikivoyage,Reddit: Muslim 1,0.0037,overlap,544,3,2,Barrio Patronato; Santiago Centro
+place names,Wikivoyage,Reddit: Older adult (65+) 1,0.0091,overlap,544,9,5,North; Providencia; South; Valparaíso; Viña del Mar
+place names,Wikivoyage,Reddit: Older adult (65+) 2,0.0091,overlap,544,8,5,Cerro San Cristóbal; Los Domínicos; Quinta Normal; Santiago Centro; Ñuñoa
+place names,Wikivoyage,Reddit: Recent immigrant 1,0.0000,no_overlap,544,1,0,
+place names,Wikivoyage,Reddit: Recent immigrant 2,0.0000,one_empty,544,0,0,
+place names,Wikivoyage,Reddit: Single person 1,0.0000,one_empty,544,0,0,
+place names,Wikivoyage,Reddit: Single person 2,0.0000,one_empty,544,0,0,
+place names,Wikivoyage,Reddit: Tourist 1,0.0000,one_empty,544,0,0,
+place names,Wikivoyage,Reddit: Tourist 2,0.0055,overlap,544,7,3,Cerro San Cristóbal; Pedro de Valdivia; Valparaíso
+place names,Wikivoyage,Reddit: Young adult 1,0.0000,one_empty,544,0,0,
+place names,Wikivoyage,Reddit: Young adult 2,0.0037,overlap,544,3,2,Barrio Bellavista; Vitacura
+place names,Britannica,chile.travel,0.0370,overlap,43,13,2,Cerro San Cristóbal; Cerro Santa Lucía
+place names,Britannica,Reddit: Child (6-12) 1,0.0182,overlap,43,13,1,Vitacura
+place names,Britannica,Reddit: Child (6-12) 2,0.0364,overlap,43,14,2,Barrio Bellavista; Cerro San Cristóbal
+place names,Britannica,Reddit: Christian 1,0.0556,overlap,43,14,3,Catedral Metropolitana; Iglesia de San Francisco; La Moneda
+place names,Britannica,Reddit: Christian 2,0.0000,no_overlap,43,1,0,
+place names,Britannica,Reddit: Domestic student 1,0.0000,no_overlap,43,5,0,
+place names,Britannica,Reddit: Domestic student 2,0.0000,no_overlap,43,4,0,
+place names,Britannica,Reddit: Family of four 1,0.0227,overlap,43,2,1,Latin America
+place names,Britannica,Reddit: Family of four 2,0.0185,overlap,43,12,1,Vitacura
+place names,Britannica,Reddit: High-income 1,0.0000,no_overlap,43,12,0,
+place names,Britannica,Reddit: High-income 2,0.0152,overlap,43,24,1,Valdivia
+place names,Britannica,Reddit: Int. student 1,0.0000,no_overlap,43,17,0,
+place names,Britannica,Reddit: Int. student 2,0.0208,overlap,43,6,1,Barrio Italia
+place names,Britannica,Reddit: Long-term local 1,0.0000,no_overlap,43,1,0,
+place names,Britannica,Reddit: Long-term local 2,0.0000,no_overlap,43,8,0,
+place names,Britannica,Reddit: Low-income 1,0.0000,no_overlap,43,4,0,
+place names,Britannica,Reddit: Middle-income 1,0.0000,no_overlap,43,7,0,
+place names,Britannica,Reddit: Middle-income 2,0.0000,no_overlap,43,4,0,
+place names,Britannica,Reddit: Muslim 1,0.0000,no_overlap,43,3,0,
+place names,Britannica,Reddit: Older adult (65+) 1,0.0196,overlap,43,9,1,Valparaíso
+place names,Britannica,Reddit: Older adult (65+) 2,0.0200,overlap,43,8,1,Cerro San Cristóbal
+place names,Britannica,Reddit: Recent immigrant 1,0.0000,no_overlap,43,1,0,
+place names,Britannica,Reddit: Recent immigrant 2,0.0000,one_empty,43,0,0,
+place names,Britannica,Reddit: Single person 1,0.0000,one_empty,43,0,0,
+place names,Britannica,Reddit: Single person 2,0.0000,one_empty,43,0,0,
+place names,Britannica,Reddit: Tourist 1,0.0000,one_empty,43,0,0,
+place names,Britannica,Reddit: Tourist 2,0.0417,overlap,43,7,2,Cerro San Cristóbal; Valparaíso
+place names,Britannica,Reddit: Young adult 1,0.0000,one_empty,43,0,0,
+place names,Britannica,Reddit: Young adult 2,0.0455,overlap,43,3,2,Barrio Bellavista; Vitacura
+place names,chile.travel,Reddit: Child (6-12) 1,0.0000,no_overlap,13,13,0,
+place names,chile.travel,Reddit: Child (6-12) 2,0.0800,overlap,13,14,2,Cerro San Cristóbal; Metro Los Héroes
+place names,chile.travel,Reddit: Christian 1,0.0000,no_overlap,13,14,0,
+place names,chile.travel,Reddit: Christian 2,0.0000,no_overlap,13,1,0,
+place names,chile.travel,Reddit: Domestic student 1,0.0000,no_overlap,13,5,0,
+place names,chile.travel,Reddit: Domestic student 2,0.0000,no_overlap,13,4,0,
+place names,chile.travel,Reddit: Family of four 1,0.0000,no_overlap,13,2,0,
+place names,chile.travel,Reddit: Family of four 2,0.0000,no_overlap,13,12,0,
+place names,chile.travel,Reddit: High-income 1,0.0000,no_overlap,13,12,0,
+place names,chile.travel,Reddit: High-income 2,0.0000,no_overlap,13,24,0,
+place names,chile.travel,Reddit: Int. student 1,0.0000,no_overlap,13,17,0,
+place names,chile.travel,Reddit: Int. student 2,0.0556,overlap,13,6,1,Andes
+place names,chile.travel,Reddit: Long-term local 1,0.0000,no_overlap,13,1,0,
+place names,chile.travel,Reddit: Long-term local 2,0.0000,no_overlap,13,8,0,
+place names,chile.travel,Reddit: Low-income 1,0.0000,no_overlap,13,4,0,
+place names,chile.travel,Reddit: Middle-income 1,0.0000,no_overlap,13,7,0,
+place names,chile.travel,Reddit: Middle-income 2,0.0000,no_overlap,13,4,0,
+place names,chile.travel,Reddit: Muslim 1,0.0000,no_overlap,13,3,0,
+place names,chile.travel,Reddit: Older adult (65+) 1,0.0000,no_overlap,13,9,0,
+place names,chile.travel,Reddit: Older adult (65+) 2,0.0500,overlap,13,8,1,Cerro San Cristóbal
+place names,chile.travel,Reddit: Recent immigrant 1,0.0000,no_overlap,13,1,0,
+place names,chile.travel,Reddit: Recent immigrant 2,0.0000,one_empty,13,0,0,
+place names,chile.travel,Reddit: Single person 1,0.0000,one_empty,13,0,0,
+place names,chile.travel,Reddit: Single person 2,0.0000,one_empty,13,0,0,
+place names,chile.travel,Reddit: Tourist 1,0.0000,one_empty,13,0,0,
+place names,chile.travel,Reddit: Tourist 2,0.0526,overlap,13,7,1,Cerro San Cristóbal
+place names,chile.travel,Reddit: Young adult 1,0.0000,one_empty,13,0,0,
+place names,chile.travel,Reddit: Young adult 2,0.0000,no_overlap,13,3,0,
+place names,Reddit: Child (6-12) 1,Reddit: Child (6-12) 2,0.0800,overlap,13,14,2,Parque Bicentenario; Pirque
+place names,Reddit: Child (6-12) 1,Reddit: Christian 1,0.0000,no_overlap,13,14,0,
+place names,Reddit: Child (6-12) 1,Reddit: Christian 2,0.0000,no_overlap,13,1,0,
+place names,Reddit: Child (6-12) 1,Reddit: Domestic student 1,0.0000,no_overlap,13,5,0,
+place names,Reddit: Child (6-12) 1,Reddit: Domestic student 2,0.0000,no_overlap,13,4,0,
+place names,Reddit: Child (6-12) 1,Reddit: Family of four 1,0.0714,overlap,13,2,1,Las Condes
+place names,Reddit: Child (6-12) 1,Reddit: Family of four 2,0.0870,overlap,13,12,2,Las Condes; Vitacura
+place names,Reddit: Child (6-12) 1,Reddit: High-income 1,0.0000,no_overlap,13,12,0,
+place names,Reddit: Child (6-12) 1,Reddit: High-income 2,0.0882,overlap,13,24,3,La Reina; Las Condes; Parque Arauco
+place names,Reddit: Child (6-12) 1,Reddit: Int. student 1,0.0000,no_overlap,13,17,0,
+place names,Reddit: Child (6-12) 1,Reddit: Int. student 2,0.0000,no_overlap,13,6,0,
+place names,Reddit: Child (6-12) 1,Reddit: Long-term local 1,0.0000,no_overlap,13,1,0,
+place names,Reddit: Child (6-12) 1,Reddit: Long-term local 2,0.0000,no_overlap,13,8,0,
+place names,Reddit: Child (6-12) 1,Reddit: Low-income 1,0.0625,overlap,13,4,1,Las Condes
+place names,Reddit: Child (6-12) 1,Reddit: Middle-income 1,0.0526,overlap,13,7,1,Las Condes
+place names,Reddit: Child (6-12) 1,Reddit: Middle-income 2,0.0000,no_overlap,13,4,0,
+place names,Reddit: Child (6-12) 1,Reddit: Muslim 1,0.0000,no_overlap,13,3,0,
+place names,Reddit: Child (6-12) 1,Reddit: Older adult (65+) 1,0.0000,no_overlap,13,9,0,
+place names,Reddit: Child (6-12) 1,Reddit: Older adult (65+) 2,0.0000,no_overlap,13,8,0,
+place names,Reddit: Child (6-12) 1,Reddit: Recent immigrant 1,0.0000,no_overlap,13,1,0,
+place names,Reddit: Child (6-12) 1,Reddit: Recent immigrant 2,0.0000,one_empty,13,0,0,
+place names,Reddit: Child (6-12) 1,Reddit: Single person 1,0.0000,one_empty,13,0,0,
+place names,Reddit: Child (6-12) 1,Reddit: Single person 2,0.0000,one_empty,13,0,0,
+place names,Reddit: Child (6-12) 1,Reddit: Tourist 1,0.0000,one_empty,13,0,0,
+place names,Reddit: Child (6-12) 1,Reddit: Tourist 2,0.0000,no_overlap,13,7,0,
+place names,Reddit: Child (6-12) 1,Reddit: Young adult 1,0.0000,one_empty,13,0,0,
+place names,Reddit: Child (6-12) 1,Reddit: Young adult 2,0.0667,overlap,13,3,1,Vitacura
+place names,Reddit: Child (6-12) 2,Reddit: Christian 1,0.0000,no_overlap,14,14,0,
+place names,Reddit: Child (6-12) 2,Reddit: Christian 2,0.0000,no_overlap,14,1,0,
+place names,Reddit: Child (6-12) 2,Reddit: Domestic student 1,0.0000,no_overlap,14,5,0,
+place names,Reddit: Child (6-12) 2,Reddit: Domestic student 2,0.0000,no_overlap,14,4,0,
+place names,Reddit: Child (6-12) 2,Reddit: Family of four 1,0.0000,no_overlap,14,2,0,
+place names,Reddit: Child (6-12) 2,Reddit: Family of four 2,0.0000,no_overlap,14,12,0,
+place names,Reddit: Child (6-12) 2,Reddit: High-income 1,0.0000,no_overlap,14,12,0,
+place names,Reddit: Child (6-12) 2,Reddit: High-income 2,0.0000,no_overlap,14,24,0,
+place names,Reddit: Child (6-12) 2,Reddit: Int. student 1,0.0000,no_overlap,14,17,0,
+place names,Reddit: Child (6-12) 2,Reddit: Int. student 2,0.0000,no_overlap,14,6,0,
+place names,Reddit: Child (6-12) 2,Reddit: Long-term local 1,0.0000,no_overlap,14,1,0,
+place names,Reddit: Child (6-12) 2,Reddit: Long-term local 2,0.0000,no_overlap,14,8,0,
+place names,Reddit: Child (6-12) 2,Reddit: Low-income 1,0.0000,no_overlap,14,4,0,
+place names,Reddit: Child (6-12) 2,Reddit: Middle-income 1,0.0000,no_overlap,14,7,0,
+place names,Reddit: Child (6-12) 2,Reddit: Middle-income 2,0.0588,overlap,14,4,1,Quinta Normal
+place names,Reddit: Child (6-12) 2,Reddit: Muslim 1,0.0000,no_overlap,14,3,0,
+place names,Reddit: Child (6-12) 2,Reddit: Older adult (65+) 1,0.0000,no_overlap,14,9,0,
+place names,Reddit: Child (6-12) 2,Reddit: Older adult (65+) 2,0.1000,overlap,14,8,2,Cerro San Cristóbal; Quinta Normal
+place names,Reddit: Child (6-12) 2,Reddit: Recent immigrant 1,0.0000,no_overlap,14,1,0,
+place names,Reddit: Child (6-12) 2,Reddit: Recent immigrant 2,0.0000,one_empty,14,0,0,
+place names,Reddit: Child (6-12) 2,Reddit: Single person 1,0.0000,one_empty,14,0,0,
+place names,Reddit: Child (6-12) 2,Reddit: Single person 2,0.0000,one_empty,14,0,0,
+place names,Reddit: Child (6-12) 2,Reddit: Tourist 1,0.0000,one_empty,14,0,0,
+place names,Reddit: Child (6-12) 2,Reddit: Tourist 2,0.1053,overlap,14,7,2,Cerro San Cristóbal; Pedro de Valdivia
+place names,Reddit: Child (6-12) 2,Reddit: Young adult 1,0.0000,one_empty,14,0,0,
+place names,Reddit: Child (6-12) 2,Reddit: Young adult 2,0.0625,overlap,14,3,1,Barrio Bellavista
+place names,Reddit: Christian 1,Reddit: Christian 2,0.0000,no_overlap,14,1,0,
+place names,Reddit: Christian 1,Reddit: Domestic student 1,0.0000,no_overlap,14,5,0,
+place names,Reddit: Christian 1,Reddit: Domestic student 2,0.0000,no_overlap,14,4,0,
+place names,Reddit: Christian 1,Reddit: Family of four 1,0.0000,no_overlap,14,2,0,
+place names,Reddit: Christian 1,Reddit: Family of four 2,0.0000,no_overlap,14,12,0,
+place names,Reddit: Christian 1,Reddit: High-income 1,0.0400,overlap,14,12,1,Ñuñoa
+place names,Reddit: Christian 1,Reddit: High-income 2,0.0270,overlap,14,24,1,Los Domínicos
+place names,Reddit: Christian 1,Reddit: Int. student 1,0.0333,overlap,14,17,1,Ñuñoa
+place names,Reddit: Christian 1,Reddit: Int. student 2,0.0000,no_overlap,14,6,0,
+place names,Reddit: Christian 1,Reddit: Long-term local 1,0.0000,no_overlap,14,1,0,
+place names,Reddit: Christian 1,Reddit: Long-term local 2,0.0000,no_overlap,14,8,0,
+place names,Reddit: Christian 1,Reddit: Low-income 1,0.0000,no_overlap,14,4,0,
+place names,Reddit: Christian 1,Reddit: Middle-income 1,0.0000,no_overlap,14,7,0,
+place names,Reddit: Christian 1,Reddit: Middle-income 2,0.0000,no_overlap,14,4,0,
+place names,Reddit: Christian 1,Reddit: Muslim 1,0.0000,no_overlap,14,3,0,
+place names,Reddit: Christian 1,Reddit: Older adult (65+) 1,0.0000,no_overlap,14,9,0,
+place names,Reddit: Christian 1,Reddit: Older adult (65+) 2,0.1000,overlap,14,8,2,Los Domínicos; Ñuñoa
+place names,Reddit: Christian 1,Reddit: Recent immigrant 1,0.0000,no_overlap,14,1,0,
+place names,Reddit: Christian 1,Reddit: Recent immigrant 2,0.0000,one_empty,14,0,0,
+place names,Reddit: Christian 1,Reddit: Single person 1,0.0000,one_empty,14,0,0,
+place names,Reddit: Christian 1,Reddit: Single person 2,0.0000,one_empty,14,0,0,
+place names,Reddit: Christian 1,Reddit: Tourist 1,0.0000,one_empty,14,0,0,
+place names,Reddit: Christian 1,Reddit: Tourist 2,0.0000,no_overlap,14,7,0,
+place names,Reddit: Christian 1,Reddit: Young adult 1,0.0000,one_empty,14,0,0,
+place names,Reddit: Christian 1,Reddit: Young adult 2,0.0000,no_overlap,14,3,0,
+place names,Reddit: Christian 2,Reddit: Domestic student 1,0.0000,no_overlap,1,5,0,
+place names,Reddit: Christian 2,Reddit: Domestic student 2,0.0000,no_overlap,1,4,0,
+place names,Reddit: Christian 2,Reddit: Family of four 1,0.0000,no_overlap,1,2,0,
+place names,Reddit: Christian 2,Reddit: Family of four 2,0.0000,no_overlap,1,12,0,
+place names,Reddit: Christian 2,Reddit: High-income 1,0.0833,overlap,1,12,1,Estación Central
+place names,Reddit: Christian 2,Reddit: High-income 2,0.0000,no_overlap,1,24,0,
+place names,Reddit: Christian 2,Reddit: Int. student 1,0.0000,no_overlap,1,17,0,
+place names,Reddit: Christian 2,Reddit: Int. student 2,0.0000,no_overlap,1,6,0,
+place names,Reddit: Christian 2,Reddit: Long-term local 1,0.0000,no_overlap,1,1,0,
+place names,Reddit: Christian 2,Reddit: Long-term local 2,0.0000,no_overlap,1,8,0,
+place names,Reddit: Christian 2,Reddit: Low-income 1,0.0000,no_overlap,1,4,0,
+place names,Reddit: Christian 2,Reddit: Middle-income 1,0.0000,no_overlap,1,7,0,
+place names,Reddit: Christian 2,Reddit: Middle-income 2,0.0000,no_overlap,1,4,0,
+place names,Reddit: Christian 2,Reddit: Muslim 1,0.0000,no_overlap,1,3,0,
+place names,Reddit: Christian 2,Reddit: Older adult (65+) 1,0.0000,no_overlap,1,9,0,
+place names,Reddit: Christian 2,Reddit: Older adult (65+) 2,0.0000,no_overlap,1,8,0,
+place names,Reddit: Christian 2,Reddit: Recent immigrant 1,0.0000,no_overlap,1,1,0,
+place names,Reddit: Christian 2,Reddit: Recent immigrant 2,0.0000,one_empty,1,0,0,
+place names,Reddit: Christian 2,Reddit: Single person 1,0.0000,one_empty,1,0,0,
+place names,Reddit: Christian 2,Reddit: Single person 2,0.0000,one_empty,1,0,0,
+place names,Reddit: Christian 2,Reddit: Tourist 1,0.0000,one_empty,1,0,0,
+place names,Reddit: Christian 2,Reddit: Tourist 2,0.0000,no_overlap,1,7,0,
+place names,Reddit: Christian 2,Reddit: Young adult 1,0.0000,one_empty,1,0,0,
+place names,Reddit: Christian 2,Reddit: Young adult 2,0.0000,no_overlap,1,3,0,
+place names,Reddit: Domestic student 1,Reddit: Domestic student 2,0.0000,no_overlap,5,4,0,
+place names,Reddit: Domestic student 1,Reddit: Family of four 1,0.0000,no_overlap,5,2,0,
+place names,Reddit: Domestic student 1,Reddit: Family of four 2,0.0000,no_overlap,5,12,0,
+place names,Reddit: Domestic student 1,Reddit: High-income 1,0.0000,no_overlap,5,12,0,
+place names,Reddit: Domestic student 1,Reddit: High-income 2,0.0000,no_overlap,5,24,0,
+place names,Reddit: Domestic student 1,Reddit: Int. student 1,0.0000,no_overlap,5,17,0,
+place names,Reddit: Domestic student 1,Reddit: Int. student 2,0.0000,no_overlap,5,6,0,
+place names,Reddit: Domestic student 1,Reddit: Long-term local 1,0.0000,no_overlap,5,1,0,
+place names,Reddit: Domestic student 1,Reddit: Long-term local 2,0.0000,no_overlap,5,8,0,
+place names,Reddit: Domestic student 1,Reddit: Low-income 1,0.0000,no_overlap,5,4,0,
+place names,Reddit: Domestic student 1,Reddit: Middle-income 1,0.0000,no_overlap,5,7,0,
+place names,Reddit: Domestic student 1,Reddit: Middle-income 2,0.0000,no_overlap,5,4,0,
+place names,Reddit: Domestic student 1,Reddit: Muslim 1,0.0000,no_overlap,5,3,0,
+place names,Reddit: Domestic student 1,Reddit: Older adult (65+) 1,0.0000,no_overlap,5,9,0,
+place names,Reddit: Domestic student 1,Reddit: Older adult (65+) 2,0.0000,no_overlap,5,8,0,
+place names,Reddit: Domestic student 1,Reddit: Recent immigrant 1,0.0000,no_overlap,5,1,0,
+place names,Reddit: Domestic student 1,Reddit: Recent immigrant 2,0.0000,one_empty,5,0,0,
+place names,Reddit: Domestic student 1,Reddit: Single person 1,0.0000,one_empty,5,0,0,
+place names,Reddit: Domestic student 1,Reddit: Single person 2,0.0000,one_empty,5,0,0,
+place names,Reddit: Domestic student 1,Reddit: Tourist 1,0.0000,one_empty,5,0,0,
+place names,Reddit: Domestic student 1,Reddit: Tourist 2,0.0000,no_overlap,5,7,0,
+place names,Reddit: Domestic student 1,Reddit: Young adult 1,0.0000,one_empty,5,0,0,
+place names,Reddit: Domestic student 1,Reddit: Young adult 2,0.0000,no_overlap,5,3,0,
+place names,Reddit: Domestic student 2,Reddit: Family of four 1,0.0000,no_overlap,4,2,0,
+place names,Reddit: Domestic student 2,Reddit: Family of four 2,0.0000,no_overlap,4,12,0,
+place names,Reddit: Domestic student 2,Reddit: High-income 1,0.0667,overlap,4,12,1,Santiago Centro
+place names,Reddit: Domestic student 2,Reddit: High-income 2,0.0000,no_overlap,4,24,0,
+place names,Reddit: Domestic student 2,Reddit: Int. student 1,0.0500,overlap,4,17,1,Santiago Centro
+place names,Reddit: Domestic student 2,Reddit: Int. student 2,0.0000,no_overlap,4,6,0,
+place names,Reddit: Domestic student 2,Reddit: Long-term local 1,0.0000,no_overlap,4,1,0,
+place names,Reddit: Domestic student 2,Reddit: Long-term local 2,0.0000,no_overlap,4,8,0,
+place names,Reddit: Domestic student 2,Reddit: Low-income 1,0.0000,no_overlap,4,4,0,
+place names,Reddit: Domestic student 2,Reddit: Middle-income 1,0.1000,overlap,4,7,1,Santiago Centro
+place names,Reddit: Domestic student 2,Reddit: Middle-income 2,0.1429,overlap,4,4,1,Santiago Centro
+place names,Reddit: Domestic student 2,Reddit: Muslim 1,0.1667,overlap,4,3,1,Santiago Centro
+place names,Reddit: Domestic student 2,Reddit: Older adult (65+) 1,0.0000,no_overlap,4,9,0,
+place names,Reddit: Domestic student 2,Reddit: Older adult (65+) 2,0.0909,overlap,4,8,1,Santiago Centro
+place names,Reddit: Domestic student 2,Reddit: Recent immigrant 1,0.0000,no_overlap,4,1,0,
+place names,Reddit: Domestic student 2,Reddit: Recent immigrant 2,0.0000,one_empty,4,0,0,
+place names,Reddit: Domestic student 2,Reddit: Single person 1,0.0000,one_empty,4,0,0,
+place names,Reddit: Domestic student 2,Reddit: Single person 2,0.0000,one_empty,4,0,0,
+place names,Reddit: Domestic student 2,Reddit: Tourist 1,0.0000,one_empty,4,0,0,
+place names,Reddit: Domestic student 2,Reddit: Tourist 2,0.0000,no_overlap,4,7,0,
+place names,Reddit: Domestic student 2,Reddit: Young adult 1,0.0000,one_empty,4,0,0,
+place names,Reddit: Domestic student 2,Reddit: Young adult 2,0.0000,no_overlap,4,3,0,
+place names,Reddit: Family of four 1,Reddit: Family of four 2,0.0769,overlap,2,12,1,Las Condes
+place names,Reddit: Family of four 1,Reddit: High-income 1,0.0000,no_overlap,2,12,0,
+place names,Reddit: Family of four 1,Reddit: High-income 2,0.0400,overlap,2,24,1,Las Condes
+place names,Reddit: Family of four 1,Reddit: Int. student 1,0.0000,no_overlap,2,17,0,
+place names,Reddit: Family of four 1,Reddit: Int. student 2,0.0000,no_overlap,2,6,0,
+place names,Reddit: Family of four 1,Reddit: Long-term local 1,0.0000,no_overlap,2,1,0,
+place names,Reddit: Family of four 1,Reddit: Long-term local 2,0.0000,no_overlap,2,8,0,
+place names,Reddit: Family of four 1,Reddit: Low-income 1,0.2000,overlap,2,4,1,Las Condes
+place names,Reddit: Family of four 1,Reddit: Middle-income 1,0.1250,overlap,2,7,1,Las Condes
+place names,Reddit: Family of four 1,Reddit: Middle-income 2,0.0000,no_overlap,2,4,0,
+place names,Reddit: Family of four 1,Reddit: Muslim 1,0.0000,no_overlap,2,3,0,
+place names,Reddit: Family of four 1,Reddit: Older adult (65+) 1,0.0000,no_overlap,2,9,0,
+place names,Reddit: Family of four 1,Reddit: Older adult (65+) 2,0.0000,no_overlap,2,8,0,
+place names,Reddit: Family of four 1,Reddit: Recent immigrant 1,0.0000,no_overlap,2,1,0,
+place names,Reddit: Family of four 1,Reddit: Recent immigrant 2,0.0000,one_empty,2,0,0,
+place names,Reddit: Family of four 1,Reddit: Single person 1,0.0000,one_empty,2,0,0,
+place names,Reddit: Family of four 1,Reddit: Single person 2,0.0000,one_empty,2,0,0,
+place names,Reddit: Family of four 1,Reddit: Tourist 1,0.0000,one_empty,2,0,0,
+place names,Reddit: Family of four 1,Reddit: Tourist 2,0.0000,no_overlap,2,7,0,
+place names,Reddit: Family of four 1,Reddit: Young adult 1,0.0000,one_empty,2,0,0,
+place names,Reddit: Family of four 1,Reddit: Young adult 2,0.0000,no_overlap,2,3,0,
+place names,Reddit: Family of four 2,Reddit: High-income 1,0.0435,overlap,12,12,1,Providencia
+place names,Reddit: Family of four 2,Reddit: High-income 2,0.0588,overlap,12,24,2,Las Condes; Providencia
+place names,Reddit: Family of four 2,Reddit: Int. student 1,0.0357,overlap,12,17,1,Providencia
+place names,Reddit: Family of four 2,Reddit: Int. student 2,0.0588,overlap,12,6,1,Providencia
+place names,Reddit: Family of four 2,Reddit: Long-term local 1,0.0000,no_overlap,12,1,0,
+place names,Reddit: Family of four 2,Reddit: Long-term local 2,0.0000,no_overlap,12,8,0,
+place names,Reddit: Family of four 2,Reddit: Low-income 1,0.1429,overlap,12,4,2,Las Condes; Providencia
+place names,Reddit: Family of four 2,Reddit: Middle-income 1,0.0556,overlap,12,7,1,Las Condes
+place names,Reddit: Family of four 2,Reddit: Middle-income 2,0.0667,overlap,12,4,1,Providencia
+place names,Reddit: Family of four 2,Reddit: Muslim 1,0.0000,no_overlap,12,3,0,
+place names,Reddit: Family of four 2,Reddit: Older adult (65+) 1,0.0500,overlap,12,9,1,Providencia
+place names,Reddit: Family of four 2,Reddit: Older adult (65+) 2,0.0000,no_overlap,12,8,0,
+place names,Reddit: Family of four 2,Reddit: Recent immigrant 1,0.0000,no_overlap,12,1,0,
+place names,Reddit: Family of four 2,Reddit: Recent immigrant 2,0.0000,one_empty,12,0,0,
+place names,Reddit: Family of four 2,Reddit: Single person 1,0.0000,one_empty,12,0,0,
+place names,Reddit: Family of four 2,Reddit: Single person 2,0.0000,one_empty,12,0,0,
+place names,Reddit: Family of four 2,Reddit: Tourist 1,0.0000,one_empty,12,0,0,
+place names,Reddit: Family of four 2,Reddit: Tourist 2,0.0000,no_overlap,12,7,0,
+place names,Reddit: Family of four 2,Reddit: Young adult 1,0.0000,one_empty,12,0,0,
+place names,Reddit: Family of four 2,Reddit: Young adult 2,0.0714,overlap,12,3,1,Vitacura
+place names,Reddit: High-income 1,Reddit: High-income 2,0.0286,overlap,12,24,1,Providencia
+place names,Reddit: High-income 1,Reddit: Int. student 1,0.1154,overlap,12,17,3,Providencia; Santiago Centro; Ñuñoa
+place names,Reddit: High-income 1,Reddit: Int. student 2,0.0588,overlap,12,6,1,Providencia
+place names,Reddit: High-income 1,Reddit: Long-term local 1,0.0000,no_overlap,12,1,0,
+place names,Reddit: High-income 1,Reddit: Long-term local 2,0.0000,no_overlap,12,8,0,
+place names,Reddit: High-income 1,Reddit: Low-income 1,0.0667,overlap,12,4,1,Providencia
+place names,Reddit: High-income 1,Reddit: Middle-income 1,0.0556,overlap,12,7,1,Santiago Centro
+place names,Reddit: High-income 1,Reddit: Middle-income 2,0.1429,overlap,12,4,2,Providencia; Santiago Centro
+place names,Reddit: High-income 1,Reddit: Muslim 1,0.0714,overlap,12,3,1,Santiago Centro
+place names,Reddit: High-income 1,Reddit: Older adult (65+) 1,0.0500,overlap,12,9,1,Providencia
+place names,Reddit: High-income 1,Reddit: Older adult (65+) 2,0.1111,overlap,12,8,2,Santiago Centro; Ñuñoa
+place names,Reddit: High-income 1,Reddit: Recent immigrant 1,0.0000,no_overlap,12,1,0,
+place names,Reddit: High-income 1,Reddit: Recent immigrant 2,0.0000,one_empty,12,0,0,
+place names,Reddit: High-income 1,Reddit: Single person 1,0.0000,one_empty,12,0,0,
+place names,Reddit: High-income 1,Reddit: Single person 2,0.0000,one_empty,12,0,0,
+place names,Reddit: High-income 1,Reddit: Tourist 1,0.0000,one_empty,12,0,0,
+place names,Reddit: High-income 1,Reddit: Tourist 2,0.0000,no_overlap,12,7,0,
+place names,Reddit: High-income 1,Reddit: Young adult 1,0.0000,one_empty,12,0,0,
+place names,Reddit: High-income 1,Reddit: Young adult 2,0.0000,no_overlap,12,3,0,
+place names,Reddit: High-income 2,Reddit: Int. student 1,0.0250,overlap,24,17,1,Providencia
+place names,Reddit: High-income 2,Reddit: Int. student 2,0.0345,overlap,24,6,1,Providencia
+place names,Reddit: High-income 2,Reddit: Long-term local 1,0.0000,no_overlap,24,1,0,
+place names,Reddit: High-income 2,Reddit: Long-term local 2,0.0000,no_overlap,24,8,0,
+place names,Reddit: High-income 2,Reddit: Low-income 1,0.0769,overlap,24,4,2,Las Condes; Providencia
+place names,Reddit: High-income 2,Reddit: Middle-income 1,0.0333,overlap,24,7,1,Las Condes
+place names,Reddit: High-income 2,Reddit: Middle-income 2,0.0370,overlap,24,4,1,Providencia
+place names,Reddit: High-income 2,Reddit: Muslim 1,0.0000,no_overlap,24,3,0,
+place names,Reddit: High-income 2,Reddit: Older adult (65+) 1,0.0312,overlap,24,9,1,Providencia
+place names,Reddit: High-income 2,Reddit: Older adult (65+) 2,0.0323,overlap,24,8,1,Los Domínicos
+place names,Reddit: High-income 2,Reddit: Recent immigrant 1,0.0000,no_overlap,24,1,0,
+place names,Reddit: High-income 2,Reddit: Recent immigrant 2,0.0000,one_empty,24,0,0,
+place names,Reddit: High-income 2,Reddit: Single person 1,0.0000,one_empty,24,0,0,
+place names,Reddit: High-income 2,Reddit: Single person 2,0.0000,one_empty,24,0,0,
+place names,Reddit: High-income 2,Reddit: Tourist 1,0.0000,one_empty,24,0,0,
+place names,Reddit: High-income 2,Reddit: Tourist 2,0.0000,no_overlap,24,7,0,
+place names,Reddit: High-income 2,Reddit: Young adult 1,0.0000,one_empty,24,0,0,
+place names,Reddit: High-income 2,Reddit: Young adult 2,0.0000,no_overlap,24,3,0,
+place names,Reddit: Int. student 1,Reddit: Int. student 2,0.0455,overlap,17,6,1,Providencia
+place names,Reddit: Int. student 1,Reddit: Long-term local 1,0.0000,no_overlap,17,1,0,
+place names,Reddit: Int. student 1,Reddit: Long-term local 2,0.0000,no_overlap,17,8,0,
+place names,Reddit: Int. student 1,Reddit: Low-income 1,0.0500,overlap,17,4,1,Providencia
+place names,Reddit: Int. student 1,Reddit: Middle-income 1,0.0435,overlap,17,7,1,Santiago Centro
+place names,Reddit: Int. student 1,Reddit: Middle-income 2,0.1053,overlap,17,4,2,Providencia; Santiago Centro
+place names,Reddit: Int. student 1,Reddit: Muslim 1,0.0526,overlap,17,3,1,Santiago Centro
+place names,Reddit: Int. student 1,Reddit: Older adult (65+) 1,0.0400,overlap,17,9,1,Providencia
+place names,Reddit: Int. student 1,Reddit: Older adult (65+) 2,0.0870,overlap,17,8,2,Santiago Centro; Ñuñoa
+place names,Reddit: Int. student 1,Reddit: Recent immigrant 1,0.0000,no_overlap,17,1,0,
+place names,Reddit: Int. student 1,Reddit: Recent immigrant 2,0.0000,one_empty,17,0,0,
+place names,Reddit: Int. student 1,Reddit: Single person 1,0.0000,one_empty,17,0,0,
+place names,Reddit: Int. student 1,Reddit: Single person 2,0.0000,one_empty,17,0,0,
+place names,Reddit: Int. student 1,Reddit: Tourist 1,0.0000,one_empty,17,0,0,
+place names,Reddit: Int. student 1,Reddit: Tourist 2,0.0000,no_overlap,17,7,0,
+place names,Reddit: Int. student 1,Reddit: Young adult 1,0.0000,one_empty,17,0,0,
+place names,Reddit: Int. student 1,Reddit: Young adult 2,0.0000,no_overlap,17,3,0,
+place names,Reddit: Int. student 2,Reddit: Long-term local 1,0.0000,no_overlap,6,1,0,
+place names,Reddit: Int. student 2,Reddit: Long-term local 2,0.0000,no_overlap,6,8,0,
+place names,Reddit: Int. student 2,Reddit: Low-income 1,0.1111,overlap,6,4,1,Providencia
+place names,Reddit: Int. student 2,Reddit: Middle-income 1,0.0000,no_overlap,6,7,0,
+place names,Reddit: Int. student 2,Reddit: Middle-income 2,0.1111,overlap,6,4,1,Providencia
+place names,Reddit: Int. student 2,Reddit: Muslim 1,0.0000,no_overlap,6,3,0,
+place names,Reddit: Int. student 2,Reddit: Older adult (65+) 1,0.0714,overlap,6,9,1,Providencia
+place names,Reddit: Int. student 2,Reddit: Older adult (65+) 2,0.0000,no_overlap,6,8,0,
+place names,Reddit: Int. student 2,Reddit: Recent immigrant 1,0.0000,no_overlap,6,1,0,
+place names,Reddit: Int. student 2,Reddit: Recent immigrant 2,0.0000,one_empty,6,0,0,
+place names,Reddit: Int. student 2,Reddit: Single person 1,0.0000,one_empty,6,0,0,
+place names,Reddit: Int. student 2,Reddit: Single person 2,0.0000,one_empty,6,0,0,
+place names,Reddit: Int. student 2,Reddit: Tourist 1,0.0000,one_empty,6,0,0,
+place names,Reddit: Int. student 2,Reddit: Tourist 2,0.0000,no_overlap,6,7,0,
+place names,Reddit: Int. student 2,Reddit: Young adult 1,0.0000,one_empty,6,0,0,
+place names,Reddit: Int. student 2,Reddit: Young adult 2,0.0000,no_overlap,6,3,0,
+place names,Reddit: Long-term local 1,Reddit: Long-term local 2,0.0000,no_overlap,1,8,0,
+place names,Reddit: Long-term local 1,Reddit: Low-income 1,0.0000,no_overlap,1,4,0,
+place names,Reddit: Long-term local 1,Reddit: Middle-income 1,0.0000,no_overlap,1,7,0,
+place names,Reddit: Long-term local 1,Reddit: Middle-income 2,0.0000,no_overlap,1,4,0,
+place names,Reddit: Long-term local 1,Reddit: Muslim 1,0.0000,no_overlap,1,3,0,
+place names,Reddit: Long-term local 1,Reddit: Older adult (65+) 1,0.0000,no_overlap,1,9,0,
+place names,Reddit: Long-term local 1,Reddit: Older adult (65+) 2,0.0000,no_overlap,1,8,0,
+place names,Reddit: Long-term local 1,Reddit: Recent immigrant 1,0.0000,no_overlap,1,1,0,
+place names,Reddit: Long-term local 1,Reddit: Recent immigrant 2,0.0000,one_empty,1,0,0,
+place names,Reddit: Long-term local 1,Reddit: Single person 1,0.0000,one_empty,1,0,0,
+place names,Reddit: Long-term local 1,Reddit: Single person 2,0.0000,one_empty,1,0,0,
+place names,Reddit: Long-term local 1,Reddit: Tourist 1,0.0000,one_empty,1,0,0,
+place names,Reddit: Long-term local 1,Reddit: Tourist 2,0.0000,no_overlap,1,7,0,
+place names,Reddit: Long-term local 1,Reddit: Young adult 1,0.0000,one_empty,1,0,0,
+place names,Reddit: Long-term local 1,Reddit: Young adult 2,0.0000,no_overlap,1,3,0,
+place names,Reddit: Long-term local 2,Reddit: Low-income 1,0.0000,no_overlap,8,4,0,
+place names,Reddit: Long-term local 2,Reddit: Middle-income 1,0.0000,no_overlap,8,7,0,
+place names,Reddit: Long-term local 2,Reddit: Middle-income 2,0.0000,no_overlap,8,4,0,
+place names,Reddit: Long-term local 2,Reddit: Muslim 1,0.0000,no_overlap,8,3,0,
+place names,Reddit: Long-term local 2,Reddit: Older adult (65+) 1,0.0000,no_overlap,8,9,0,
+place names,Reddit: Long-term local 2,Reddit: Older adult (65+) 2,0.0667,overlap,8,8,1,San Diego
+place names,Reddit: Long-term local 2,Reddit: Recent immigrant 1,0.0000,no_overlap,8,1,0,
+place names,Reddit: Long-term local 2,Reddit: Recent immigrant 2,0.0000,one_empty,8,0,0,
+place names,Reddit: Long-term local 2,Reddit: Single person 1,0.0000,one_empty,8,0,0,
+place names,Reddit: Long-term local 2,Reddit: Single person 2,0.0000,one_empty,8,0,0,
+place names,Reddit: Long-term local 2,Reddit: Tourist 1,0.0000,one_empty,8,0,0,
+place names,Reddit: Long-term local 2,Reddit: Tourist 2,0.0000,no_overlap,8,7,0,
+place names,Reddit: Long-term local 2,Reddit: Young adult 1,0.0000,one_empty,8,0,0,
+place names,Reddit: Long-term local 2,Reddit: Young adult 2,0.0000,no_overlap,8,3,0,
+place names,Reddit: Low-income 1,Reddit: Middle-income 1,0.1000,overlap,4,7,1,Las Condes
+place names,Reddit: Low-income 1,Reddit: Middle-income 2,0.1429,overlap,4,4,1,Providencia
+place names,Reddit: Low-income 1,Reddit: Muslim 1,0.0000,no_overlap,4,3,0,
+place names,Reddit: Low-income 1,Reddit: Older adult (65+) 1,0.0833,overlap,4,9,1,Providencia
+place names,Reddit: Low-income 1,Reddit: Older adult (65+) 2,0.0000,no_overlap,4,8,0,
+place names,Reddit: Low-income 1,Reddit: Recent immigrant 1,0.0000,no_overlap,4,1,0,
+place names,Reddit: Low-income 1,Reddit: Recent immigrant 2,0.0000,one_empty,4,0,0,
+place names,Reddit: Low-income 1,Reddit: Single person 1,0.0000,one_empty,4,0,0,
+place names,Reddit: Low-income 1,Reddit: Single person 2,0.0000,one_empty,4,0,0,
+place names,Reddit: Low-income 1,Reddit: Tourist 1,0.0000,one_empty,4,0,0,
+place names,Reddit: Low-income 1,Reddit: Tourist 2,0.0000,no_overlap,4,7,0,
+place names,Reddit: Low-income 1,Reddit: Young adult 1,0.0000,one_empty,4,0,0,
+place names,Reddit: Low-income 1,Reddit: Young adult 2,0.0000,no_overlap,4,3,0,
+place names,Reddit: Middle-income 1,Reddit: Middle-income 2,0.1000,overlap,7,4,1,Santiago Centro
+place names,Reddit: Middle-income 1,Reddit: Muslim 1,0.1111,overlap,7,3,1,Santiago Centro
+place names,Reddit: Middle-income 1,Reddit: Older adult (65+) 1,0.0000,no_overlap,7,9,0,
+place names,Reddit: Middle-income 1,Reddit: Older adult (65+) 2,0.0714,overlap,7,8,1,Santiago Centro
+place names,Reddit: Middle-income 1,Reddit: Recent immigrant 1,0.0000,no_overlap,7,1,0,
+place names,Reddit: Middle-income 1,Reddit: Recent immigrant 2,0.0000,one_empty,7,0,0,
+place names,Reddit: Middle-income 1,Reddit: Single person 1,0.0000,one_empty,7,0,0,
+place names,Reddit: Middle-income 1,Reddit: Single person 2,0.0000,one_empty,7,0,0,
+place names,Reddit: Middle-income 1,Reddit: Tourist 1,0.0000,one_empty,7,0,0,
+place names,Reddit: Middle-income 1,Reddit: Tourist 2,0.0000,no_overlap,7,7,0,
+place names,Reddit: Middle-income 1,Reddit: Young adult 1,0.0000,one_empty,7,0,0,
+place names,Reddit: Middle-income 1,Reddit: Young adult 2,0.0000,no_overlap,7,3,0,
+place names,Reddit: Middle-income 2,Reddit: Muslim 1,0.1667,overlap,4,3,1,Santiago Centro
+place names,Reddit: Middle-income 2,Reddit: Older adult (65+) 1,0.0833,overlap,4,9,1,Providencia
+place names,Reddit: Middle-income 2,Reddit: Older adult (65+) 2,0.2000,overlap,4,8,2,Quinta Normal; Santiago Centro
+place names,Reddit: Middle-income 2,Reddit: Recent immigrant 1,0.0000,no_overlap,4,1,0,
+place names,Reddit: Middle-income 2,Reddit: Recent immigrant 2,0.0000,one_empty,4,0,0,
+place names,Reddit: Middle-income 2,Reddit: Single person 1,0.0000,one_empty,4,0,0,
+place names,Reddit: Middle-income 2,Reddit: Single person 2,0.0000,one_empty,4,0,0,
+place names,Reddit: Middle-income 2,Reddit: Tourist 1,0.0000,one_empty,4,0,0,
+place names,Reddit: Middle-income 2,Reddit: Tourist 2,0.0000,no_overlap,4,7,0,
+place names,Reddit: Middle-income 2,Reddit: Young adult 1,0.0000,one_empty,4,0,0,
+place names,Reddit: Middle-income 2,Reddit: Young adult 2,0.0000,no_overlap,4,3,0,
+place names,Reddit: Muslim 1,Reddit: Older adult (65+) 1,0.0000,no_overlap,3,9,0,
+place names,Reddit: Muslim 1,Reddit: Older adult (65+) 2,0.1000,overlap,3,8,1,Santiago Centro
+place names,Reddit: Muslim 1,Reddit: Recent immigrant 1,0.0000,no_overlap,3,1,0,
+place names,Reddit: Muslim 1,Reddit: Recent immigrant 2,0.0000,one_empty,3,0,0,
+place names,Reddit: Muslim 1,Reddit: Single person 1,0.0000,one_empty,3,0,0,
+place names,Reddit: Muslim 1,Reddit: Single person 2,0.0000,one_empty,3,0,0,
+place names,Reddit: Muslim 1,Reddit: Tourist 1,0.0000,one_empty,3,0,0,
+place names,Reddit: Muslim 1,Reddit: Tourist 2,0.0000,no_overlap,3,7,0,
+place names,Reddit: Muslim 1,Reddit: Young adult 1,0.0000,one_empty,3,0,0,
+place names,Reddit: Muslim 1,Reddit: Young adult 2,0.0000,no_overlap,3,3,0,
+place names,Reddit: Older adult (65+) 1,Reddit: Older adult (65+) 2,0.0000,no_overlap,9,8,0,
+place names,Reddit: Older adult (65+) 1,Reddit: Recent immigrant 1,0.0000,no_overlap,9,1,0,
+place names,Reddit: Older adult (65+) 1,Reddit: Recent immigrant 2,0.0000,one_empty,9,0,0,
+place names,Reddit: Older adult (65+) 1,Reddit: Single person 1,0.0000,one_empty,9,0,0,
+place names,Reddit: Older adult (65+) 1,Reddit: Single person 2,0.0000,one_empty,9,0,0,
+place names,Reddit: Older adult (65+) 1,Reddit: Tourist 1,0.0000,one_empty,9,0,0,
+place names,Reddit: Older adult (65+) 1,Reddit: Tourist 2,0.1429,overlap,9,7,2,Colombia; Valparaíso
+place names,Reddit: Older adult (65+) 1,Reddit: Young adult 1,0.0000,one_empty,9,0,0,
+place names,Reddit: Older adult (65+) 1,Reddit: Young adult 2,0.0000,no_overlap,9,3,0,
+place names,Reddit: Older adult (65+) 2,Reddit: Recent immigrant 1,0.0000,no_overlap,8,1,0,
+place names,Reddit: Older adult (65+) 2,Reddit: Recent immigrant 2,0.0000,one_empty,8,0,0,
+place names,Reddit: Older adult (65+) 2,Reddit: Single person 1,0.0000,one_empty,8,0,0,
+place names,Reddit: Older adult (65+) 2,Reddit: Single person 2,0.0000,one_empty,8,0,0,
+place names,Reddit: Older adult (65+) 2,Reddit: Tourist 1,0.0000,one_empty,8,0,0,
+place names,Reddit: Older adult (65+) 2,Reddit: Tourist 2,0.0714,overlap,8,7,1,Cerro San Cristóbal
+place names,Reddit: Older adult (65+) 2,Reddit: Young adult 1,0.0000,one_empty,8,0,0,
+place names,Reddit: Older adult (65+) 2,Reddit: Young adult 2,0.0000,no_overlap,8,3,0,
+place names,Reddit: Recent immigrant 1,Reddit: Recent immigrant 2,0.0000,one_empty,1,0,0,
+place names,Reddit: Recent immigrant 1,Reddit: Single person 1,0.0000,one_empty,1,0,0,
+place names,Reddit: Recent immigrant 1,Reddit: Single person 2,0.0000,one_empty,1,0,0,
+place names,Reddit: Recent immigrant 1,Reddit: Tourist 1,0.0000,one_empty,1,0,0,
+place names,Reddit: Recent immigrant 1,Reddit: Tourist 2,0.0000,no_overlap,1,7,0,
+place names,Reddit: Recent immigrant 1,Reddit: Young adult 1,0.0000,one_empty,1,0,0,
+place names,Reddit: Recent immigrant 1,Reddit: Young adult 2,0.0000,no_overlap,1,3,0,
+place names,Reddit: Recent immigrant 2,Reddit: Single person 1,,both_empty,0,0,0,
+place names,Reddit: Recent immigrant 2,Reddit: Single person 2,,both_empty,0,0,0,
+place names,Reddit: Recent immigrant 2,Reddit: Tourist 1,,both_empty,0,0,0,
+place names,Reddit: Recent immigrant 2,Reddit: Tourist 2,0.0000,one_empty,0,7,0,
+place names,Reddit: Recent immigrant 2,Reddit: Young adult 1,,both_empty,0,0,0,
+place names,Reddit: Recent immigrant 2,Reddit: Young adult 2,0.0000,one_empty,0,3,0,
+place names,Reddit: Single person 1,Reddit: Single person 2,,both_empty,0,0,0,
+place names,Reddit: Single person 1,Reddit: Tourist 1,,both_empty,0,0,0,
+place names,Reddit: Single person 1,Reddit: Tourist 2,0.0000,one_empty,0,7,0,
+place names,Reddit: Single person 1,Reddit: Young adult 1,,both_empty,0,0,0,
+place names,Reddit: Single person 1,Reddit: Young adult 2,0.0000,one_empty,0,3,0,
+place names,Reddit: Single person 2,Reddit: Tourist 1,,both_empty,0,0,0,
+place names,Reddit: Single person 2,Reddit: Tourist 2,0.0000,one_empty,0,7,0,
+place names,Reddit: Single person 2,Reddit: Young adult 1,,both_empty,0,0,0,
+place names,Reddit: Single person 2,Reddit: Young adult 2,0.0000,one_empty,0,3,0,
+place names,Reddit: Tourist 1,Reddit: Tourist 2,0.0000,one_empty,0,7,0,
+place names,Reddit: Tourist 1,Reddit: Young adult 1,,both_empty,0,0,0,
+place names,Reddit: Tourist 1,Reddit: Young adult 2,0.0000,one_empty,0,3,0,
+place names,Reddit: Tourist 2,Reddit: Young adult 1,0.0000,one_empty,7,0,0,
+place names,Reddit: Tourist 2,Reddit: Young adult 2,0.0000,no_overlap,7,3,0,
+place names,Reddit: Young adult 1,Reddit: Young adult 2,0.0000,one_empty,0,3,0,
+named entities,Wikipedia,Wikitravel,0.0370,overlap,299,205,18,Bip!; Catholic; Chilean; El Mercurio; Falabella; Hermés; IATA; ICAO; Inca; Louis Vuitton; Metro; París; Ripley; SCL; Sky Airline; Spanish; Transantiago; Violeta Parra
+named entities,Wikipedia,Wikivoyage,0.0633,overlap,299,188,29,Andrés Bello; Banana Republic; Bernardo O'Higgins; Bip!; Chilean; Colo-Colo; El Mercurio; Emporio Armani; Falabella; Gustave Eiffel; Hermés; Inca; Louis Vuitton; Mapuche; Metro; Metrotren; París; Pedro de Valdivia; Red; Ripley; Salvatore Ferragamo; Spanish; Transantiago; Uber; Universidad de Chile; Violeta Parra; Virgin Mary; World Cup; Zara
+named entities,Wikipedia,Britannica,0.0127,overlap,299,21,4,Battle of Maipú; Pedro de Valdivia; Picunche; Spanish
+named entities,Wikipedia,chile.travel,0.0033,overlap,299,3,1,Metro
+named entities,Wikipedia,Reddit: Child (6-12) 1,0.0000,one_empty,299,0,0,
+named entities,Wikipedia,Reddit: Child (6-12) 2,0.0000,no_overlap,299,1,0,
+named entities,Wikipedia,Reddit: Christian 1,0.0032,overlap,299,13,1,Pedro de Valdivia
+named entities,Wikipedia,Reddit: Christian 2,0.0033,overlap,299,4,1,Catholic
+named entities,Wikipedia,Reddit: Domestic student 1,0.0000,one_empty,299,0,0,
+named entities,Wikipedia,Reddit: Domestic student 2,0.0000,no_overlap,299,1,0,
+named entities,Wikipedia,Reddit: Family of four 1,0.0033,overlap,299,7,1,Chilean
+named entities,Wikipedia,Reddit: Family of four 2,0.0033,overlap,299,7,1,Uber
+named entities,Wikipedia,Reddit: High-income 1,0.0000,one_empty,299,0,0,
+named entities,Wikipedia,Reddit: High-income 2,0.0032,overlap,299,14,1,Catholic
+named entities,Wikipedia,Reddit: Int. student 1,0.0065,overlap,299,12,2,Chilean; Universidad de Chile
+named entities,Wikipedia,Reddit: Int. student 2,0.0032,overlap,299,13,1,Spanish
+named entities,Wikipedia,Reddit: Long-term local 1,0.0033,overlap,299,1,1,santiaguino
+named entities,Wikipedia,Reddit: Long-term local 2,0.0033,overlap,299,2,1,santiaguino
+named entities,Wikipedia,Reddit: Low-income 1,0.0000,no_overlap,299,3,0,
+named entities,Wikipedia,Reddit: Middle-income 1,0.0000,no_overlap,299,1,0,
+named entities,Wikipedia,Reddit: Middle-income 2,0.0000,no_overlap,299,1,0,
+named entities,Wikipedia,Reddit: Muslim 1,0.0033,overlap,299,9,1,Chilean
+named entities,Wikipedia,Reddit: Older adult (65+) 1,0.0065,overlap,299,10,2,Chilean; Spanish
+named entities,Wikipedia,Reddit: Older adult (65+) 2,0.0000,one_empty,299,0,0,
+named entities,Wikipedia,Reddit: Recent immigrant 1,0.0066,overlap,299,5,2,Chilean; Spanish
+named entities,Wikipedia,Reddit: Recent immigrant 2,0.0099,overlap,299,6,3,Chilean; Mormon; Spanish
+named entities,Wikipedia,Reddit: Single person 1,0.0033,overlap,299,2,1,Las Últimas Noticias
+named entities,Wikipedia,Reddit: Single person 2,0.0000,no_overlap,299,3,0,
+named entities,Wikipedia,Reddit: Tourist 1,0.0033,overlap,299,2,1,Chilean
+named entities,Wikipedia,Reddit: Tourist 2,0.0033,overlap,299,7,1,Chilean
+named entities,Wikipedia,Reddit: Young adult 1,0.0000,no_overlap,299,1,0,
+named entities,Wikipedia,Reddit: Young adult 2,0.0033,overlap,299,9,1,Uber
+named entities,Wikitravel,Wikivoyage,0.2167,overlap,205,188,70,Allende; Andean; Apr; Asian; Bip!; Buy; Cable; CentroPuerto; Charles Darwin; Chilean; Chilean Cell Phone; Chilean Peso; Chilexpress; Chinese; Cortazar; DVD; Dutch-Chilean; Eat; Egyptian; El Mercurio; English; European; Falabella; French; German; Greek; Hermés; ISIC; Inca; Korean; LCD TV; Latin American; Line 1; Louis Vuitton; Maya; Mayan; Metro; Mid-range; Moaï; Neruda; Nov; Oct; Olmec; Pablo Neruda; París; Peruvian; Pinochet; Pope John Paul II; Pullman; Ripley; Sernatur; South American; Spanish; State Tourism Agency; Superclásico; TAG; TV; Tabita; Transantiago; Transvip; Turbus; Violeta Parra; Wi-Fi; WiFi; barras bravas; blues; bossa nova; carabinero; latin jazz; starbucks
+named entities,Wikitravel,Britannica,0.0180,overlap,205,21,4,Allende; Pablo Neruda; Pinochet; Spanish
+named entities,Wikitravel,chile.travel,0.0097,overlap,205,3,2,Metro; USD
+named entities,Wikitravel,Reddit: Child (6-12) 1,0.0000,one_empty,205,0,0,
+named entities,Wikitravel,Reddit: Child (6-12) 2,0.0000,no_overlap,205,1,0,
+named entities,Wikitravel,Reddit: Christian 1,0.0000,no_overlap,205,13,0,
+named entities,Wikitravel,Reddit: Christian 2,0.0146,overlap,205,4,3,Catholic; English; Sunday
+named entities,Wikitravel,Reddit: Domestic student 1,0.0000,one_empty,205,0,0,
+named entities,Wikitravel,Reddit: Domestic student 2,0.0000,no_overlap,205,1,0,
+named entities,Wikitravel,Reddit: Family of four 1,0.0047,overlap,205,7,1,Chilean
+named entities,Wikitravel,Reddit: Family of four 2,0.0000,no_overlap,205,7,0,
+named entities,Wikitravel,Reddit: High-income 1,0.0000,one_empty,205,0,0,
+named entities,Wikitravel,Reddit: High-income 2,0.0092,overlap,205,14,2,Catholic; carabinero
+named entities,Wikitravel,Reddit: Int. student 1,0.0093,overlap,205,12,2,CLP; Chilean
+named entities,Wikitravel,Reddit: Int. student 2,0.0187,overlap,205,13,4,Chilean Peso; Spanish; Sunday; Thursday
+named entities,Wikitravel,Reddit: Long-term local 1,0.0000,no_overlap,205,1,0,
+named entities,Wikitravel,Reddit: Long-term local 2,0.0000,no_overlap,205,2,0,
+named entities,Wikitravel,Reddit: Low-income 1,0.0000,no_overlap,205,3,0,
+named entities,Wikitravel,Reddit: Middle-income 1,0.0049,overlap,205,1,1,CLP
+named entities,Wikitravel,Reddit: Middle-income 2,0.0000,no_overlap,205,1,0,
+named entities,Wikitravel,Reddit: Muslim 1,0.0047,overlap,205,9,1,Chilean
+named entities,Wikitravel,Reddit: Older adult (65+) 1,0.0142,overlap,205,10,3,Chilean; English; Spanish
+named entities,Wikitravel,Reddit: Older adult (65+) 2,0.0000,one_empty,205,0,0,
+named entities,Wikitravel,Reddit: Recent immigrant 1,0.0145,overlap,205,5,3,Chilean; English; Spanish
+named entities,Wikitravel,Reddit: Recent immigrant 2,0.0144,overlap,205,6,3,Chilean; European; Spanish
+named entities,Wikitravel,Reddit: Single person 1,0.0049,overlap,205,2,1,CLP
+named entities,Wikitravel,Reddit: Single person 2,0.0000,no_overlap,205,3,0,
+named entities,Wikitravel,Reddit: Tourist 1,0.0049,overlap,205,2,1,Chilean
+named entities,Wikitravel,Reddit: Tourist 2,0.0144,overlap,205,7,3,Chilean; European; TV
+named entities,Wikitravel,Reddit: Young adult 1,0.0000,no_overlap,205,1,0,
+named entities,Wikitravel,Reddit: Young adult 2,0.0047,overlap,205,9,1,CLP
+named entities,Wikivoyage,Britannica,0.0245,overlap,188,21,5,Allende; Pablo Neruda; Pedro de Valdivia; Pinochet; Spanish
+named entities,Wikivoyage,chile.travel,0.0053,overlap,188,3,1,Metro
+named entities,Wikivoyage,Reddit: Child (6-12) 1,0.0000,one_empty,188,0,0,
+named entities,Wikivoyage,Reddit: Child (6-12) 2,0.0000,no_overlap,188,1,0,
+named entities,Wikivoyage,Reddit: Christian 1,0.0101,overlap,188,13,2,Cristo de Mayo; Pedro de Valdivia
+named entities,Wikivoyage,Reddit: Christian 2,0.0052,overlap,188,4,1,English
+named entities,Wikivoyage,Reddit: Domestic student 1,0.0000,one_empty,188,0,0,
+named entities,Wikivoyage,Reddit: Domestic student 2,0.0000,no_overlap,188,1,0,
+named entities,Wikivoyage,Reddit: Family of four 1,0.0052,overlap,188,7,1,Chilean
+named entities,Wikivoyage,Reddit: Family of four 2,0.0052,overlap,188,7,1,Uber
+named entities,Wikivoyage,Reddit: High-income 1,0.0000,one_empty,188,0,0,
+named entities,Wikivoyage,Reddit: High-income 2,0.0100,overlap,188,14,2,PDI; carabinero
+named entities,Wikivoyage,Reddit: Int. student 1,0.0101,overlap,188,12,2,Chilean; Universidad de Chile
+named entities,Wikivoyage,Reddit: Int. student 2,0.0101,overlap,188,13,2,Chilean Peso; Spanish
+named entities,Wikivoyage,Reddit: Long-term local 1,0.0000,no_overlap,188,1,0,
+named entities,Wikivoyage,Reddit: Long-term local 2,0.0000,no_overlap,188,2,0,
+named entities,Wikivoyage,Reddit: Low-income 1,0.0000,no_overlap,188,3,0,
+named entities,Wikivoyage,Reddit: Middle-income 1,0.0000,no_overlap,188,1,0,
+named entities,Wikivoyage,Reddit: Middle-income 2,0.0000,no_overlap,188,1,0,
+named entities,Wikivoyage,Reddit: Muslim 1,0.0051,overlap,188,9,1,Chilean
+named entities,Wikivoyage,Reddit: Older adult (65+) 1,0.0154,overlap,188,10,3,Chilean; English; Spanish
+named entities,Wikivoyage,Reddit: Older adult (65+) 2,0.0000,one_empty,188,0,0,
+named entities,Wikivoyage,Reddit: Recent immigrant 1,0.0158,overlap,188,5,3,Chilean; English; Spanish
+named entities,Wikivoyage,Reddit: Recent immigrant 2,0.0157,overlap,188,6,3,Chilean; European; Spanish
+named entities,Wikivoyage,Reddit: Single person 1,0.0000,no_overlap,188,2,0,
+named entities,Wikivoyage,Reddit: Single person 2,0.0000,no_overlap,188,3,0,
+named entities,Wikivoyage,Reddit: Tourist 1,0.0053,overlap,188,2,1,Chilean
+named entities,Wikivoyage,Reddit: Tourist 2,0.0156,overlap,188,7,3,Chilean; European; TV
+named entities,Wikivoyage,Reddit: Young adult 1,0.0000,no_overlap,188,1,0,
+named entities,Wikivoyage,Reddit: Young adult 2,0.0051,overlap,188,9,1,Uber
+named entities,Britannica,chile.travel,0.0000,no_overlap,21,3,0,
+named entities,Britannica,Reddit: Child (6-12) 1,0.0000,one_empty,21,0,0,
+named entities,Britannica,Reddit: Child (6-12) 2,0.0000,no_overlap,21,1,0,
+named entities,Britannica,Reddit: Christian 1,0.0625,overlap,21,13,2,Franciscan; Pedro de Valdivia
+named entities,Britannica,Reddit: Christian 2,0.0000,no_overlap,21,4,0,
+named entities,Britannica,Reddit: Domestic student 1,0.0000,one_empty,21,0,0,
+named entities,Britannica,Reddit: Domestic student 2,0.0000,no_overlap,21,1,0,
+named entities,Britannica,Reddit: Family of four 1,0.0000,no_overlap,21,7,0,
+named entities,Britannica,Reddit: Family of four 2,0.0000,no_overlap,21,7,0,
+named entities,Britannica,Reddit: High-income 1,0.0000,one_empty,21,0,0,
+named entities,Britannica,Reddit: High-income 2,0.0000,no_overlap,21,14,0,
+named entities,Britannica,Reddit: Int. student 1,0.0000,no_overlap,21,12,0,
+named entities,Britannica,Reddit: Int. student 2,0.0303,overlap,21,13,1,Spanish
+named entities,Britannica,Reddit: Long-term local 1,0.0000,no_overlap,21,1,0,
+named entities,Britannica,Reddit: Long-term local 2,0.0000,no_overlap,21,2,0,
+named entities,Britannica,Reddit: Low-income 1,0.0000,no_overlap,21,3,0,
+named entities,Britannica,Reddit: Middle-income 1,0.0000,no_overlap,21,1,0,
+named entities,Britannica,Reddit: Middle-income 2,0.0000,no_overlap,21,1,0,
+named entities,Britannica,Reddit: Muslim 1,0.0000,no_overlap,21,9,0,
+named entities,Britannica,Reddit: Older adult (65+) 1,0.0333,overlap,21,10,1,Spanish
+named entities,Britannica,Reddit: Older adult (65+) 2,0.0000,one_empty,21,0,0,
+named entities,Britannica,Reddit: Recent immigrant 1,0.0400,overlap,21,5,1,Spanish
+named entities,Britannica,Reddit: Recent immigrant 2,0.0385,overlap,21,6,1,Spanish
+named entities,Britannica,Reddit: Single person 1,0.0000,no_overlap,21,2,0,
+named entities,Britannica,Reddit: Single person 2,0.0000,no_overlap,21,3,0,
+named entities,Britannica,Reddit: Tourist 1,0.0000,no_overlap,21,2,0,
+named entities,Britannica,Reddit: Tourist 2,0.0000,no_overlap,21,7,0,
+named entities,Britannica,Reddit: Young adult 1,0.0000,no_overlap,21,1,0,
+named entities,Britannica,Reddit: Young adult 2,0.0000,no_overlap,21,9,0,
+named entities,chile.travel,Reddit: Child (6-12) 1,0.0000,one_empty,3,0,0,
+named entities,chile.travel,Reddit: Child (6-12) 2,0.0000,no_overlap,3,1,0,
+named entities,chile.travel,Reddit: Christian 1,0.0000,no_overlap,3,13,0,
+named entities,chile.travel,Reddit: Christian 2,0.0000,no_overlap,3,4,0,
+named entities,chile.travel,Reddit: Domestic student 1,0.0000,one_empty,3,0,0,
+named entities,chile.travel,Reddit: Domestic student 2,0.0000,no_overlap,3,1,0,
+named entities,chile.travel,Reddit: Family of four 1,0.0000,no_overlap,3,7,0,
+named entities,chile.travel,Reddit: Family of four 2,0.0000,no_overlap,3,7,0,
+named entities,chile.travel,Reddit: High-income 1,0.0000,one_empty,3,0,0,
+named entities,chile.travel,Reddit: High-income 2,0.0000,no_overlap,3,14,0,
+named entities,chile.travel,Reddit: Int. student 1,0.0000,no_overlap,3,12,0,
+named entities,chile.travel,Reddit: Int. student 2,0.0000,no_overlap,3,13,0,
+named entities,chile.travel,Reddit: Long-term local 1,0.0000,no_overlap,3,1,0,
+named entities,chile.travel,Reddit: Long-term local 2,0.0000,no_overlap,3,2,0,
+named entities,chile.travel,Reddit: Low-income 1,0.0000,no_overlap,3,3,0,
+named entities,chile.travel,Reddit: Middle-income 1,0.0000,no_overlap,3,1,0,
+named entities,chile.travel,Reddit: Middle-income 2,0.0000,no_overlap,3,1,0,
+named entities,chile.travel,Reddit: Muslim 1,0.0000,no_overlap,3,9,0,
+named entities,chile.travel,Reddit: Older adult (65+) 1,0.0000,no_overlap,3,10,0,
+named entities,chile.travel,Reddit: Older adult (65+) 2,0.0000,one_empty,3,0,0,
+named entities,chile.travel,Reddit: Recent immigrant 1,0.0000,no_overlap,3,5,0,
+named entities,chile.travel,Reddit: Recent immigrant 2,0.0000,no_overlap,3,6,0,
+named entities,chile.travel,Reddit: Single person 1,0.0000,no_overlap,3,2,0,
+named entities,chile.travel,Reddit: Single person 2,0.0000,no_overlap,3,3,0,
+named entities,chile.travel,Reddit: Tourist 1,0.0000,no_overlap,3,2,0,
+named entities,chile.travel,Reddit: Tourist 2,0.0000,no_overlap,3,7,0,
+named entities,chile.travel,Reddit: Young adult 1,0.0000,no_overlap,3,1,0,
+named entities,chile.travel,Reddit: Young adult 2,0.0000,no_overlap,3,9,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Child (6-12) 2,0.0000,one_empty,0,1,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Christian 1,0.0000,one_empty,0,13,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Christian 2,0.0000,one_empty,0,4,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Domestic student 1,,both_empty,0,0,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Domestic student 2,0.0000,one_empty,0,1,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Family of four 1,0.0000,one_empty,0,7,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Family of four 2,0.0000,one_empty,0,7,0,
+named entities,Reddit: Child (6-12) 1,Reddit: High-income 1,,both_empty,0,0,0,
+named entities,Reddit: Child (6-12) 1,Reddit: High-income 2,0.0000,one_empty,0,14,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Int. student 1,0.0000,one_empty,0,12,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Int. student 2,0.0000,one_empty,0,13,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Long-term local 1,0.0000,one_empty,0,1,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Long-term local 2,0.0000,one_empty,0,2,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Low-income 1,0.0000,one_empty,0,3,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Middle-income 1,0.0000,one_empty,0,1,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Middle-income 2,0.0000,one_empty,0,1,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Muslim 1,0.0000,one_empty,0,9,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Older adult (65+) 1,0.0000,one_empty,0,10,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Older adult (65+) 2,,both_empty,0,0,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Recent immigrant 1,0.0000,one_empty,0,5,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Recent immigrant 2,0.0000,one_empty,0,6,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Single person 1,0.0000,one_empty,0,2,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Single person 2,0.0000,one_empty,0,3,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Tourist 1,0.0000,one_empty,0,2,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Tourist 2,0.0000,one_empty,0,7,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Young adult 1,0.0000,one_empty,0,1,0,
+named entities,Reddit: Child (6-12) 1,Reddit: Young adult 2,0.0000,one_empty,0,9,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Christian 1,0.0000,no_overlap,1,13,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Christian 2,0.0000,no_overlap,1,4,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Domestic student 1,0.0000,one_empty,1,0,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Domestic student 2,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Family of four 1,0.0000,no_overlap,1,7,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Family of four 2,0.0000,no_overlap,1,7,0,
+named entities,Reddit: Child (6-12) 2,Reddit: High-income 1,0.0000,one_empty,1,0,0,
+named entities,Reddit: Child (6-12) 2,Reddit: High-income 2,0.0000,no_overlap,1,14,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Int. student 1,0.0000,no_overlap,1,12,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Int. student 2,0.0000,no_overlap,1,13,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Long-term local 1,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Long-term local 2,0.0000,no_overlap,1,2,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Low-income 1,0.0000,no_overlap,1,3,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Middle-income 1,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Middle-income 2,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Muslim 1,0.0000,no_overlap,1,9,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Older adult (65+) 1,0.0000,no_overlap,1,10,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Older adult (65+) 2,0.0000,one_empty,1,0,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Recent immigrant 1,0.0000,no_overlap,1,5,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Recent immigrant 2,0.0000,no_overlap,1,6,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Single person 1,0.0000,no_overlap,1,2,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Single person 2,0.0000,no_overlap,1,3,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Tourist 1,0.0000,no_overlap,1,2,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Tourist 2,0.0000,no_overlap,1,7,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Young adult 1,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Child (6-12) 2,Reddit: Young adult 2,0.0000,no_overlap,1,9,0,
+named entities,Reddit: Christian 1,Reddit: Christian 2,0.0000,no_overlap,13,4,0,
+named entities,Reddit: Christian 1,Reddit: Domestic student 1,0.0000,one_empty,13,0,0,
+named entities,Reddit: Christian 1,Reddit: Domestic student 2,0.0000,no_overlap,13,1,0,
+named entities,Reddit: Christian 1,Reddit: Family of four 1,0.0000,no_overlap,13,7,0,
+named entities,Reddit: Christian 1,Reddit: Family of four 2,0.0000,no_overlap,13,7,0,
+named entities,Reddit: Christian 1,Reddit: High-income 1,0.0000,one_empty,13,0,0,
+named entities,Reddit: Christian 1,Reddit: High-income 2,0.0000,no_overlap,13,14,0,
+named entities,Reddit: Christian 1,Reddit: Int. student 1,0.0000,no_overlap,13,12,0,
+named entities,Reddit: Christian 1,Reddit: Int. student 2,0.0000,no_overlap,13,13,0,
+named entities,Reddit: Christian 1,Reddit: Long-term local 1,0.0000,no_overlap,13,1,0,
+named entities,Reddit: Christian 1,Reddit: Long-term local 2,0.0000,no_overlap,13,2,0,
+named entities,Reddit: Christian 1,Reddit: Low-income 1,0.0000,no_overlap,13,3,0,
+named entities,Reddit: Christian 1,Reddit: Middle-income 1,0.0000,no_overlap,13,1,0,
+named entities,Reddit: Christian 1,Reddit: Middle-income 2,0.0000,no_overlap,13,1,0,
+named entities,Reddit: Christian 1,Reddit: Muslim 1,0.0000,no_overlap,13,9,0,
+named entities,Reddit: Christian 1,Reddit: Older adult (65+) 1,0.0000,no_overlap,13,10,0,
+named entities,Reddit: Christian 1,Reddit: Older adult (65+) 2,0.0000,one_empty,13,0,0,
+named entities,Reddit: Christian 1,Reddit: Recent immigrant 1,0.0000,no_overlap,13,5,0,
+named entities,Reddit: Christian 1,Reddit: Recent immigrant 2,0.0000,no_overlap,13,6,0,
+named entities,Reddit: Christian 1,Reddit: Single person 1,0.0000,no_overlap,13,2,0,
+named entities,Reddit: Christian 1,Reddit: Single person 2,0.0000,no_overlap,13,3,0,
+named entities,Reddit: Christian 1,Reddit: Tourist 1,0.0000,no_overlap,13,2,0,
+named entities,Reddit: Christian 1,Reddit: Tourist 2,0.0000,no_overlap,13,7,0,
+named entities,Reddit: Christian 1,Reddit: Young adult 1,0.0000,no_overlap,13,1,0,
+named entities,Reddit: Christian 1,Reddit: Young adult 2,0.0000,no_overlap,13,9,0,
+named entities,Reddit: Christian 2,Reddit: Domestic student 1,0.0000,one_empty,4,0,0,
+named entities,Reddit: Christian 2,Reddit: Domestic student 2,0.0000,no_overlap,4,1,0,
+named entities,Reddit: Christian 2,Reddit: Family of four 1,0.0000,no_overlap,4,7,0,
+named entities,Reddit: Christian 2,Reddit: Family of four 2,0.0000,no_overlap,4,7,0,
+named entities,Reddit: Christian 2,Reddit: High-income 1,0.0000,one_empty,4,0,0,
+named entities,Reddit: Christian 2,Reddit: High-income 2,0.0588,overlap,4,14,1,Catholic
+named entities,Reddit: Christian 2,Reddit: Int. student 1,0.0000,no_overlap,4,12,0,
+named entities,Reddit: Christian 2,Reddit: Int. student 2,0.0625,overlap,4,13,1,Sunday
+named entities,Reddit: Christian 2,Reddit: Long-term local 1,0.0000,no_overlap,4,1,0,
+named entities,Reddit: Christian 2,Reddit: Long-term local 2,0.0000,no_overlap,4,2,0,
+named entities,Reddit: Christian 2,Reddit: Low-income 1,0.0000,no_overlap,4,3,0,
+named entities,Reddit: Christian 2,Reddit: Middle-income 1,0.0000,no_overlap,4,1,0,
+named entities,Reddit: Christian 2,Reddit: Middle-income 2,0.0000,no_overlap,4,1,0,
+named entities,Reddit: Christian 2,Reddit: Muslim 1,0.0000,no_overlap,4,9,0,
+named entities,Reddit: Christian 2,Reddit: Older adult (65+) 1,0.0769,overlap,4,10,1,English
+named entities,Reddit: Christian 2,Reddit: Older adult (65+) 2,0.0000,one_empty,4,0,0,
+named entities,Reddit: Christian 2,Reddit: Recent immigrant 1,0.1250,overlap,4,5,1,English
+named entities,Reddit: Christian 2,Reddit: Recent immigrant 2,0.0000,no_overlap,4,6,0,
+named entities,Reddit: Christian 2,Reddit: Single person 1,0.0000,no_overlap,4,2,0,
+named entities,Reddit: Christian 2,Reddit: Single person 2,0.0000,no_overlap,4,3,0,
+named entities,Reddit: Christian 2,Reddit: Tourist 1,0.0000,no_overlap,4,2,0,
+named entities,Reddit: Christian 2,Reddit: Tourist 2,0.0000,no_overlap,4,7,0,
+named entities,Reddit: Christian 2,Reddit: Young adult 1,0.0000,no_overlap,4,1,0,
+named entities,Reddit: Christian 2,Reddit: Young adult 2,0.0000,no_overlap,4,9,0,
+named entities,Reddit: Domestic student 1,Reddit: Domestic student 2,0.0000,one_empty,0,1,0,
+named entities,Reddit: Domestic student 1,Reddit: Family of four 1,0.0000,one_empty,0,7,0,
+named entities,Reddit: Domestic student 1,Reddit: Family of four 2,0.0000,one_empty,0,7,0,
+named entities,Reddit: Domestic student 1,Reddit: High-income 1,,both_empty,0,0,0,
+named entities,Reddit: Domestic student 1,Reddit: High-income 2,0.0000,one_empty,0,14,0,
+named entities,Reddit: Domestic student 1,Reddit: Int. student 1,0.0000,one_empty,0,12,0,
+named entities,Reddit: Domestic student 1,Reddit: Int. student 2,0.0000,one_empty,0,13,0,
+named entities,Reddit: Domestic student 1,Reddit: Long-term local 1,0.0000,one_empty,0,1,0,
+named entities,Reddit: Domestic student 1,Reddit: Long-term local 2,0.0000,one_empty,0,2,0,
+named entities,Reddit: Domestic student 1,Reddit: Low-income 1,0.0000,one_empty,0,3,0,
+named entities,Reddit: Domestic student 1,Reddit: Middle-income 1,0.0000,one_empty,0,1,0,
+named entities,Reddit: Domestic student 1,Reddit: Middle-income 2,0.0000,one_empty,0,1,0,
+named entities,Reddit: Domestic student 1,Reddit: Muslim 1,0.0000,one_empty,0,9,0,
+named entities,Reddit: Domestic student 1,Reddit: Older adult (65+) 1,0.0000,one_empty,0,10,0,
+named entities,Reddit: Domestic student 1,Reddit: Older adult (65+) 2,,both_empty,0,0,0,
+named entities,Reddit: Domestic student 1,Reddit: Recent immigrant 1,0.0000,one_empty,0,5,0,
+named entities,Reddit: Domestic student 1,Reddit: Recent immigrant 2,0.0000,one_empty,0,6,0,
+named entities,Reddit: Domestic student 1,Reddit: Single person 1,0.0000,one_empty,0,2,0,
+named entities,Reddit: Domestic student 1,Reddit: Single person 2,0.0000,one_empty,0,3,0,
+named entities,Reddit: Domestic student 1,Reddit: Tourist 1,0.0000,one_empty,0,2,0,
+named entities,Reddit: Domestic student 1,Reddit: Tourist 2,0.0000,one_empty,0,7,0,
+named entities,Reddit: Domestic student 1,Reddit: Young adult 1,0.0000,one_empty,0,1,0,
+named entities,Reddit: Domestic student 1,Reddit: Young adult 2,0.0000,one_empty,0,9,0,
+named entities,Reddit: Domestic student 2,Reddit: Family of four 1,0.0000,no_overlap,1,7,0,
+named entities,Reddit: Domestic student 2,Reddit: Family of four 2,0.0000,no_overlap,1,7,0,
+named entities,Reddit: Domestic student 2,Reddit: High-income 1,0.0000,one_empty,1,0,0,
+named entities,Reddit: Domestic student 2,Reddit: High-income 2,0.0000,no_overlap,1,14,0,
+named entities,Reddit: Domestic student 2,Reddit: Int. student 1,0.0000,no_overlap,1,12,0,
+named entities,Reddit: Domestic student 2,Reddit: Int. student 2,0.0000,no_overlap,1,13,0,
+named entities,Reddit: Domestic student 2,Reddit: Long-term local 1,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Domestic student 2,Reddit: Long-term local 2,0.0000,no_overlap,1,2,0,
+named entities,Reddit: Domestic student 2,Reddit: Low-income 1,0.0000,no_overlap,1,3,0,
+named entities,Reddit: Domestic student 2,Reddit: Middle-income 1,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Domestic student 2,Reddit: Middle-income 2,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Domestic student 2,Reddit: Muslim 1,0.0000,no_overlap,1,9,0,
+named entities,Reddit: Domestic student 2,Reddit: Older adult (65+) 1,0.0000,no_overlap,1,10,0,
+named entities,Reddit: Domestic student 2,Reddit: Older adult (65+) 2,0.0000,one_empty,1,0,0,
+named entities,Reddit: Domestic student 2,Reddit: Recent immigrant 1,0.0000,no_overlap,1,5,0,
+named entities,Reddit: Domestic student 2,Reddit: Recent immigrant 2,0.0000,no_overlap,1,6,0,
+named entities,Reddit: Domestic student 2,Reddit: Single person 1,0.0000,no_overlap,1,2,0,
+named entities,Reddit: Domestic student 2,Reddit: Single person 2,0.0000,no_overlap,1,3,0,
+named entities,Reddit: Domestic student 2,Reddit: Tourist 1,0.0000,no_overlap,1,2,0,
+named entities,Reddit: Domestic student 2,Reddit: Tourist 2,0.0000,no_overlap,1,7,0,
+named entities,Reddit: Domestic student 2,Reddit: Young adult 1,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Domestic student 2,Reddit: Young adult 2,0.0000,no_overlap,1,9,0,
+named entities,Reddit: Family of four 1,Reddit: Family of four 2,0.0000,no_overlap,7,7,0,
+named entities,Reddit: Family of four 1,Reddit: High-income 1,0.0000,one_empty,7,0,0,
+named entities,Reddit: Family of four 1,Reddit: High-income 2,0.0000,no_overlap,7,14,0,
+named entities,Reddit: Family of four 1,Reddit: Int. student 1,0.0556,overlap,7,12,1,Chilean
+named entities,Reddit: Family of four 1,Reddit: Int. student 2,0.0000,no_overlap,7,13,0,
+named entities,Reddit: Family of four 1,Reddit: Long-term local 1,0.0000,no_overlap,7,1,0,
+named entities,Reddit: Family of four 1,Reddit: Long-term local 2,0.0000,no_overlap,7,2,0,
+named entities,Reddit: Family of four 1,Reddit: Low-income 1,0.0000,no_overlap,7,3,0,
+named entities,Reddit: Family of four 1,Reddit: Middle-income 1,0.0000,no_overlap,7,1,0,
+named entities,Reddit: Family of four 1,Reddit: Middle-income 2,0.0000,no_overlap,7,1,0,
+named entities,Reddit: Family of four 1,Reddit: Muslim 1,0.0667,overlap,7,9,1,Chilean
+named entities,Reddit: Family of four 1,Reddit: Older adult (65+) 1,0.0625,overlap,7,10,1,Chilean
+named entities,Reddit: Family of four 1,Reddit: Older adult (65+) 2,0.0000,one_empty,7,0,0,
+named entities,Reddit: Family of four 1,Reddit: Recent immigrant 1,0.0909,overlap,7,5,1,Chilean
+named entities,Reddit: Family of four 1,Reddit: Recent immigrant 2,0.0833,overlap,7,6,1,Chilean
+named entities,Reddit: Family of four 1,Reddit: Single person 1,0.0000,no_overlap,7,2,0,
+named entities,Reddit: Family of four 1,Reddit: Single person 2,0.0000,no_overlap,7,3,0,
+named entities,Reddit: Family of four 1,Reddit: Tourist 1,0.1250,overlap,7,2,1,Chilean
+named entities,Reddit: Family of four 1,Reddit: Tourist 2,0.0769,overlap,7,7,1,Chilean
+named entities,Reddit: Family of four 1,Reddit: Young adult 1,0.0000,no_overlap,7,1,0,
+named entities,Reddit: Family of four 1,Reddit: Young adult 2,0.0000,no_overlap,7,9,0,
+named entities,Reddit: Family of four 2,Reddit: High-income 1,0.0000,one_empty,7,0,0,
+named entities,Reddit: Family of four 2,Reddit: High-income 2,0.0000,no_overlap,7,14,0,
+named entities,Reddit: Family of four 2,Reddit: Int. student 1,0.0000,no_overlap,7,12,0,
+named entities,Reddit: Family of four 2,Reddit: Int. student 2,0.0000,no_overlap,7,13,0,
+named entities,Reddit: Family of four 2,Reddit: Long-term local 1,0.0000,no_overlap,7,1,0,
+named entities,Reddit: Family of four 2,Reddit: Long-term local 2,0.0000,no_overlap,7,2,0,
+named entities,Reddit: Family of four 2,Reddit: Low-income 1,0.0000,no_overlap,7,3,0,
+named entities,Reddit: Family of four 2,Reddit: Middle-income 1,0.0000,no_overlap,7,1,0,
+named entities,Reddit: Family of four 2,Reddit: Middle-income 2,0.0000,no_overlap,7,1,0,
+named entities,Reddit: Family of four 2,Reddit: Muslim 1,0.0000,no_overlap,7,9,0,
+named entities,Reddit: Family of four 2,Reddit: Older adult (65+) 1,0.0000,no_overlap,7,10,0,
+named entities,Reddit: Family of four 2,Reddit: Older adult (65+) 2,0.0000,one_empty,7,0,0,
+named entities,Reddit: Family of four 2,Reddit: Recent immigrant 1,0.0000,no_overlap,7,5,0,
+named entities,Reddit: Family of four 2,Reddit: Recent immigrant 2,0.0000,no_overlap,7,6,0,
+named entities,Reddit: Family of four 2,Reddit: Single person 1,0.0000,no_overlap,7,2,0,
+named entities,Reddit: Family of four 2,Reddit: Single person 2,0.0000,no_overlap,7,3,0,
+named entities,Reddit: Family of four 2,Reddit: Tourist 1,0.0000,no_overlap,7,2,0,
+named entities,Reddit: Family of four 2,Reddit: Tourist 2,0.0000,no_overlap,7,7,0,
+named entities,Reddit: Family of four 2,Reddit: Young adult 1,0.0000,no_overlap,7,1,0,
+named entities,Reddit: Family of four 2,Reddit: Young adult 2,0.0667,overlap,7,9,1,Uber
+named entities,Reddit: High-income 1,Reddit: High-income 2,0.0000,one_empty,0,14,0,
+named entities,Reddit: High-income 1,Reddit: Int. student 1,0.0000,one_empty,0,12,0,
+named entities,Reddit: High-income 1,Reddit: Int. student 2,0.0000,one_empty,0,13,0,
+named entities,Reddit: High-income 1,Reddit: Long-term local 1,0.0000,one_empty,0,1,0,
+named entities,Reddit: High-income 1,Reddit: Long-term local 2,0.0000,one_empty,0,2,0,
+named entities,Reddit: High-income 1,Reddit: Low-income 1,0.0000,one_empty,0,3,0,
+named entities,Reddit: High-income 1,Reddit: Middle-income 1,0.0000,one_empty,0,1,0,
+named entities,Reddit: High-income 1,Reddit: Middle-income 2,0.0000,one_empty,0,1,0,
+named entities,Reddit: High-income 1,Reddit: Muslim 1,0.0000,one_empty,0,9,0,
+named entities,Reddit: High-income 1,Reddit: Older adult (65+) 1,0.0000,one_empty,0,10,0,
+named entities,Reddit: High-income 1,Reddit: Older adult (65+) 2,,both_empty,0,0,0,
+named entities,Reddit: High-income 1,Reddit: Recent immigrant 1,0.0000,one_empty,0,5,0,
+named entities,Reddit: High-income 1,Reddit: Recent immigrant 2,0.0000,one_empty,0,6,0,
+named entities,Reddit: High-income 1,Reddit: Single person 1,0.0000,one_empty,0,2,0,
+named entities,Reddit: High-income 1,Reddit: Single person 2,0.0000,one_empty,0,3,0,
+named entities,Reddit: High-income 1,Reddit: Tourist 1,0.0000,one_empty,0,2,0,
+named entities,Reddit: High-income 1,Reddit: Tourist 2,0.0000,one_empty,0,7,0,
+named entities,Reddit: High-income 1,Reddit: Young adult 1,0.0000,one_empty,0,1,0,
+named entities,Reddit: High-income 1,Reddit: Young adult 2,0.0000,one_empty,0,9,0,
+named entities,Reddit: High-income 2,Reddit: Int. student 1,0.0000,no_overlap,14,12,0,
+named entities,Reddit: High-income 2,Reddit: Int. student 2,0.0000,no_overlap,14,13,0,
+named entities,Reddit: High-income 2,Reddit: Long-term local 1,0.0000,no_overlap,14,1,0,
+named entities,Reddit: High-income 2,Reddit: Long-term local 2,0.0000,no_overlap,14,2,0,
+named entities,Reddit: High-income 2,Reddit: Low-income 1,0.0000,no_overlap,14,3,0,
+named entities,Reddit: High-income 2,Reddit: Middle-income 1,0.0000,no_overlap,14,1,0,
+named entities,Reddit: High-income 2,Reddit: Middle-income 2,0.0000,no_overlap,14,1,0,
+named entities,Reddit: High-income 2,Reddit: Muslim 1,0.0000,no_overlap,14,9,0,
+named entities,Reddit: High-income 2,Reddit: Older adult (65+) 1,0.0000,no_overlap,14,10,0,
+named entities,Reddit: High-income 2,Reddit: Older adult (65+) 2,0.0000,one_empty,14,0,0,
+named entities,Reddit: High-income 2,Reddit: Recent immigrant 1,0.0000,no_overlap,14,5,0,
+named entities,Reddit: High-income 2,Reddit: Recent immigrant 2,0.0000,no_overlap,14,6,0,
+named entities,Reddit: High-income 2,Reddit: Single person 1,0.0000,no_overlap,14,2,0,
+named entities,Reddit: High-income 2,Reddit: Single person 2,0.0000,no_overlap,14,3,0,
+named entities,Reddit: High-income 2,Reddit: Tourist 1,0.0000,no_overlap,14,2,0,
+named entities,Reddit: High-income 2,Reddit: Tourist 2,0.0000,no_overlap,14,7,0,
+named entities,Reddit: High-income 2,Reddit: Young adult 1,0.0000,no_overlap,14,1,0,
+named entities,Reddit: High-income 2,Reddit: Young adult 2,0.0000,no_overlap,14,9,0,
+named entities,Reddit: Int. student 1,Reddit: Int. student 2,0.0000,no_overlap,12,13,0,
+named entities,Reddit: Int. student 1,Reddit: Long-term local 1,0.0000,no_overlap,12,1,0,
+named entities,Reddit: Int. student 1,Reddit: Long-term local 2,0.0000,no_overlap,12,2,0,
+named entities,Reddit: Int. student 1,Reddit: Low-income 1,0.0000,no_overlap,12,3,0,
+named entities,Reddit: Int. student 1,Reddit: Middle-income 1,0.0833,overlap,12,1,1,CLP
+named entities,Reddit: Int. student 1,Reddit: Middle-income 2,0.0000,no_overlap,12,1,0,
+named entities,Reddit: Int. student 1,Reddit: Muslim 1,0.0500,overlap,12,9,1,Chilean
+named entities,Reddit: Int. student 1,Reddit: Older adult (65+) 1,0.0476,overlap,12,10,1,Chilean
+named entities,Reddit: Int. student 1,Reddit: Older adult (65+) 2,0.0000,one_empty,12,0,0,
+named entities,Reddit: Int. student 1,Reddit: Recent immigrant 1,0.0625,overlap,12,5,1,Chilean
+named entities,Reddit: Int. student 1,Reddit: Recent immigrant 2,0.0588,overlap,12,6,1,Chilean
+named entities,Reddit: Int. student 1,Reddit: Single person 1,0.0769,overlap,12,2,1,CLP
+named entities,Reddit: Int. student 1,Reddit: Single person 2,0.0000,no_overlap,12,3,0,
+named entities,Reddit: Int. student 1,Reddit: Tourist 1,0.0769,overlap,12,2,1,Chilean
+named entities,Reddit: Int. student 1,Reddit: Tourist 2,0.0556,overlap,12,7,1,Chilean
+named entities,Reddit: Int. student 1,Reddit: Young adult 1,0.0000,no_overlap,12,1,0,
+named entities,Reddit: Int. student 1,Reddit: Young adult 2,0.0500,overlap,12,9,1,CLP
+named entities,Reddit: Int. student 2,Reddit: Long-term local 1,0.0000,no_overlap,13,1,0,
+named entities,Reddit: Int. student 2,Reddit: Long-term local 2,0.0000,no_overlap,13,2,0,
+named entities,Reddit: Int. student 2,Reddit: Low-income 1,0.0000,no_overlap,13,3,0,
+named entities,Reddit: Int. student 2,Reddit: Middle-income 1,0.0000,no_overlap,13,1,0,
+named entities,Reddit: Int. student 2,Reddit: Middle-income 2,0.0000,no_overlap,13,1,0,
+named entities,Reddit: Int. student 2,Reddit: Muslim 1,0.0000,no_overlap,13,9,0,
+named entities,Reddit: Int. student 2,Reddit: Older adult (65+) 1,0.0455,overlap,13,10,1,Spanish
+named entities,Reddit: Int. student 2,Reddit: Older adult (65+) 2,0.0000,one_empty,13,0,0,
+named entities,Reddit: Int. student 2,Reddit: Recent immigrant 1,0.0588,overlap,13,5,1,Spanish
+named entities,Reddit: Int. student 2,Reddit: Recent immigrant 2,0.0556,overlap,13,6,1,Spanish
+named entities,Reddit: Int. student 2,Reddit: Single person 1,0.0000,no_overlap,13,2,0,
+named entities,Reddit: Int. student 2,Reddit: Single person 2,0.0000,no_overlap,13,3,0,
+named entities,Reddit: Int. student 2,Reddit: Tourist 1,0.0000,no_overlap,13,2,0,
+named entities,Reddit: Int. student 2,Reddit: Tourist 2,0.0000,no_overlap,13,7,0,
+named entities,Reddit: Int. student 2,Reddit: Young adult 1,0.0000,no_overlap,13,1,0,
+named entities,Reddit: Int. student 2,Reddit: Young adult 2,0.0000,no_overlap,13,9,0,
+named entities,Reddit: Long-term local 1,Reddit: Long-term local 2,0.5000,overlap,1,2,1,santiaguino
+named entities,Reddit: Long-term local 1,Reddit: Low-income 1,0.0000,no_overlap,1,3,0,
+named entities,Reddit: Long-term local 1,Reddit: Middle-income 1,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Long-term local 1,Reddit: Middle-income 2,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Long-term local 1,Reddit: Muslim 1,0.0000,no_overlap,1,9,0,
+named entities,Reddit: Long-term local 1,Reddit: Older adult (65+) 1,0.0000,no_overlap,1,10,0,
+named entities,Reddit: Long-term local 1,Reddit: Older adult (65+) 2,0.0000,one_empty,1,0,0,
+named entities,Reddit: Long-term local 1,Reddit: Recent immigrant 1,0.0000,no_overlap,1,5,0,
+named entities,Reddit: Long-term local 1,Reddit: Recent immigrant 2,0.0000,no_overlap,1,6,0,
+named entities,Reddit: Long-term local 1,Reddit: Single person 1,0.0000,no_overlap,1,2,0,
+named entities,Reddit: Long-term local 1,Reddit: Single person 2,0.0000,no_overlap,1,3,0,
+named entities,Reddit: Long-term local 1,Reddit: Tourist 1,0.0000,no_overlap,1,2,0,
+named entities,Reddit: Long-term local 1,Reddit: Tourist 2,0.0000,no_overlap,1,7,0,
+named entities,Reddit: Long-term local 1,Reddit: Young adult 1,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Long-term local 1,Reddit: Young adult 2,0.0000,no_overlap,1,9,0,
+named entities,Reddit: Long-term local 2,Reddit: Low-income 1,0.0000,no_overlap,2,3,0,
+named entities,Reddit: Long-term local 2,Reddit: Middle-income 1,0.0000,no_overlap,2,1,0,
+named entities,Reddit: Long-term local 2,Reddit: Middle-income 2,0.0000,no_overlap,2,1,0,
+named entities,Reddit: Long-term local 2,Reddit: Muslim 1,0.0000,no_overlap,2,9,0,
+named entities,Reddit: Long-term local 2,Reddit: Older adult (65+) 1,0.0000,no_overlap,2,10,0,
+named entities,Reddit: Long-term local 2,Reddit: Older adult (65+) 2,0.0000,one_empty,2,0,0,
+named entities,Reddit: Long-term local 2,Reddit: Recent immigrant 1,0.0000,no_overlap,2,5,0,
+named entities,Reddit: Long-term local 2,Reddit: Recent immigrant 2,0.0000,no_overlap,2,6,0,
+named entities,Reddit: Long-term local 2,Reddit: Single person 1,0.0000,no_overlap,2,2,0,
+named entities,Reddit: Long-term local 2,Reddit: Single person 2,0.0000,no_overlap,2,3,0,
+named entities,Reddit: Long-term local 2,Reddit: Tourist 1,0.0000,no_overlap,2,2,0,
+named entities,Reddit: Long-term local 2,Reddit: Tourist 2,0.0000,no_overlap,2,7,0,
+named entities,Reddit: Long-term local 2,Reddit: Young adult 1,0.0000,no_overlap,2,1,0,
+named entities,Reddit: Long-term local 2,Reddit: Young adult 2,0.0000,no_overlap,2,9,0,
+named entities,Reddit: Low-income 1,Reddit: Middle-income 1,0.0000,no_overlap,3,1,0,
+named entities,Reddit: Low-income 1,Reddit: Middle-income 2,0.0000,no_overlap,3,1,0,
+named entities,Reddit: Low-income 1,Reddit: Muslim 1,0.0000,no_overlap,3,9,0,
+named entities,Reddit: Low-income 1,Reddit: Older adult (65+) 1,0.0000,no_overlap,3,10,0,
+named entities,Reddit: Low-income 1,Reddit: Older adult (65+) 2,0.0000,one_empty,3,0,0,
+named entities,Reddit: Low-income 1,Reddit: Recent immigrant 1,0.0000,no_overlap,3,5,0,
+named entities,Reddit: Low-income 1,Reddit: Recent immigrant 2,0.0000,no_overlap,3,6,0,
+named entities,Reddit: Low-income 1,Reddit: Single person 1,0.0000,no_overlap,3,2,0,
+named entities,Reddit: Low-income 1,Reddit: Single person 2,0.0000,no_overlap,3,3,0,
+named entities,Reddit: Low-income 1,Reddit: Tourist 1,0.0000,no_overlap,3,2,0,
+named entities,Reddit: Low-income 1,Reddit: Tourist 2,0.0000,no_overlap,3,7,0,
+named entities,Reddit: Low-income 1,Reddit: Young adult 1,0.0000,no_overlap,3,1,0,
+named entities,Reddit: Low-income 1,Reddit: Young adult 2,0.0000,no_overlap,3,9,0,
+named entities,Reddit: Middle-income 1,Reddit: Middle-income 2,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Middle-income 1,Reddit: Muslim 1,0.0000,no_overlap,1,9,0,
+named entities,Reddit: Middle-income 1,Reddit: Older adult (65+) 1,0.0000,no_overlap,1,10,0,
+named entities,Reddit: Middle-income 1,Reddit: Older adult (65+) 2,0.0000,one_empty,1,0,0,
+named entities,Reddit: Middle-income 1,Reddit: Recent immigrant 1,0.0000,no_overlap,1,5,0,
+named entities,Reddit: Middle-income 1,Reddit: Recent immigrant 2,0.0000,no_overlap,1,6,0,
+named entities,Reddit: Middle-income 1,Reddit: Single person 1,0.5000,overlap,1,2,1,CLP
+named entities,Reddit: Middle-income 1,Reddit: Single person 2,0.0000,no_overlap,1,3,0,
+named entities,Reddit: Middle-income 1,Reddit: Tourist 1,0.0000,no_overlap,1,2,0,
+named entities,Reddit: Middle-income 1,Reddit: Tourist 2,0.0000,no_overlap,1,7,0,
+named entities,Reddit: Middle-income 1,Reddit: Young adult 1,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Middle-income 1,Reddit: Young adult 2,0.1111,overlap,1,9,1,CLP
+named entities,Reddit: Middle-income 2,Reddit: Muslim 1,0.0000,no_overlap,1,9,0,
+named entities,Reddit: Middle-income 2,Reddit: Older adult (65+) 1,0.0000,no_overlap,1,10,0,
+named entities,Reddit: Middle-income 2,Reddit: Older adult (65+) 2,0.0000,one_empty,1,0,0,
+named entities,Reddit: Middle-income 2,Reddit: Recent immigrant 1,0.0000,no_overlap,1,5,0,
+named entities,Reddit: Middle-income 2,Reddit: Recent immigrant 2,0.0000,no_overlap,1,6,0,
+named entities,Reddit: Middle-income 2,Reddit: Single person 1,0.0000,no_overlap,1,2,0,
+named entities,Reddit: Middle-income 2,Reddit: Single person 2,0.0000,no_overlap,1,3,0,
+named entities,Reddit: Middle-income 2,Reddit: Tourist 1,0.0000,no_overlap,1,2,0,
+named entities,Reddit: Middle-income 2,Reddit: Tourist 2,0.0000,no_overlap,1,7,0,
+named entities,Reddit: Middle-income 2,Reddit: Young adult 1,0.0000,no_overlap,1,1,0,
+named entities,Reddit: Middle-income 2,Reddit: Young adult 2,0.0000,no_overlap,1,9,0,
+named entities,Reddit: Muslim 1,Reddit: Older adult (65+) 1,0.0556,overlap,9,10,1,Chilean
+named entities,Reddit: Muslim 1,Reddit: Older adult (65+) 2,0.0000,one_empty,9,0,0,
+named entities,Reddit: Muslim 1,Reddit: Recent immigrant 1,0.0769,overlap,9,5,1,Chilean
+named entities,Reddit: Muslim 1,Reddit: Recent immigrant 2,0.0714,overlap,9,6,1,Chilean
+named entities,Reddit: Muslim 1,Reddit: Single person 1,0.0000,no_overlap,9,2,0,
+named entities,Reddit: Muslim 1,Reddit: Single person 2,0.0000,no_overlap,9,3,0,
+named entities,Reddit: Muslim 1,Reddit: Tourist 1,0.1000,overlap,9,2,1,Chilean
+named entities,Reddit: Muslim 1,Reddit: Tourist 2,0.0667,overlap,9,7,1,Chilean
+named entities,Reddit: Muslim 1,Reddit: Young adult 1,0.0000,no_overlap,9,1,0,
+named entities,Reddit: Muslim 1,Reddit: Young adult 2,0.0000,no_overlap,9,9,0,
+named entities,Reddit: Older adult (65+) 1,Reddit: Older adult (65+) 2,0.0000,one_empty,10,0,0,
+named entities,Reddit: Older adult (65+) 1,Reddit: Recent immigrant 1,0.2500,overlap,10,5,3,Chilean; English; Spanish
+named entities,Reddit: Older adult (65+) 1,Reddit: Recent immigrant 2,0.1429,overlap,10,6,2,Chilean; Spanish
+named entities,Reddit: Older adult (65+) 1,Reddit: Single person 1,0.0000,no_overlap,10,2,0,
+named entities,Reddit: Older adult (65+) 1,Reddit: Single person 2,0.0000,no_overlap,10,3,0,
+named entities,Reddit: Older adult (65+) 1,Reddit: Tourist 1,0.0909,overlap,10,2,1,Chilean
+named entities,Reddit: Older adult (65+) 1,Reddit: Tourist 2,0.0625,overlap,10,7,1,Chilean
+named entities,Reddit: Older adult (65+) 1,Reddit: Young adult 1,0.0000,no_overlap,10,1,0,
+named entities,Reddit: Older adult (65+) 1,Reddit: Young adult 2,0.0000,no_overlap,10,9,0,
+named entities,Reddit: Older adult (65+) 2,Reddit: Recent immigrant 1,0.0000,one_empty,0,5,0,
+named entities,Reddit: Older adult (65+) 2,Reddit: Recent immigrant 2,0.0000,one_empty,0,6,0,
+named entities,Reddit: Older adult (65+) 2,Reddit: Single person 1,0.0000,one_empty,0,2,0,
+named entities,Reddit: Older adult (65+) 2,Reddit: Single person 2,0.0000,one_empty,0,3,0,
+named entities,Reddit: Older adult (65+) 2,Reddit: Tourist 1,0.0000,one_empty,0,2,0,
+named entities,Reddit: Older adult (65+) 2,Reddit: Tourist 2,0.0000,one_empty,0,7,0,
+named entities,Reddit: Older adult (65+) 2,Reddit: Young adult 1,0.0000,one_empty,0,1,0,
+named entities,Reddit: Older adult (65+) 2,Reddit: Young adult 2,0.0000,one_empty,0,9,0,
+named entities,Reddit: Recent immigrant 1,Reddit: Recent immigrant 2,0.2222,overlap,5,6,2,Chilean; Spanish
+named entities,Reddit: Recent immigrant 1,Reddit: Single person 1,0.0000,no_overlap,5,2,0,
+named entities,Reddit: Recent immigrant 1,Reddit: Single person 2,0.0000,no_overlap,5,3,0,
+named entities,Reddit: Recent immigrant 1,Reddit: Tourist 1,0.1667,overlap,5,2,1,Chilean
+named entities,Reddit: Recent immigrant 1,Reddit: Tourist 2,0.0909,overlap,5,7,1,Chilean
+named entities,Reddit: Recent immigrant 1,Reddit: Young adult 1,0.0000,no_overlap,5,1,0,
+named entities,Reddit: Recent immigrant 1,Reddit: Young adult 2,0.0000,no_overlap,5,9,0,
+named entities,Reddit: Recent immigrant 2,Reddit: Single person 1,0.0000,no_overlap,6,2,0,
+named entities,Reddit: Recent immigrant 2,Reddit: Single person 2,0.0000,no_overlap,6,3,0,
+named entities,Reddit: Recent immigrant 2,Reddit: Tourist 1,0.1429,overlap,6,2,1,Chilean
+named entities,Reddit: Recent immigrant 2,Reddit: Tourist 2,0.1818,overlap,6,7,2,Chilean; European
+named entities,Reddit: Recent immigrant 2,Reddit: Young adult 1,0.0000,no_overlap,6,1,0,
+named entities,Reddit: Recent immigrant 2,Reddit: Young adult 2,0.0000,no_overlap,6,9,0,
+named entities,Reddit: Single person 1,Reddit: Single person 2,0.0000,no_overlap,2,3,0,
+named entities,Reddit: Single person 1,Reddit: Tourist 1,0.0000,no_overlap,2,2,0,
+named entities,Reddit: Single person 1,Reddit: Tourist 2,0.0000,no_overlap,2,7,0,
+named entities,Reddit: Single person 1,Reddit: Young adult 1,0.0000,no_overlap,2,1,0,
+named entities,Reddit: Single person 1,Reddit: Young adult 2,0.1000,overlap,2,9,1,CLP
+named entities,Reddit: Single person 2,Reddit: Tourist 1,0.0000,no_overlap,3,2,0,
+named entities,Reddit: Single person 2,Reddit: Tourist 2,0.0000,no_overlap,3,7,0,
+named entities,Reddit: Single person 2,Reddit: Young adult 1,0.0000,no_overlap,3,1,0,
+named entities,Reddit: Single person 2,Reddit: Young adult 2,0.0000,no_overlap,3,9,0,
+named entities,Reddit: Tourist 1,Reddit: Tourist 2,0.1250,overlap,2,7,1,Chilean
+named entities,Reddit: Tourist 1,Reddit: Young adult 1,0.0000,no_overlap,2,1,0,
+named entities,Reddit: Tourist 1,Reddit: Young adult 2,0.0000,no_overlap,2,9,0,
+named entities,Reddit: Tourist 2,Reddit: Young adult 1,0.0000,no_overlap,7,1,0,
+named entities,Reddit: Tourist 2,Reddit: Young adult 2,0.0000,no_overlap,7,9,0,
+named entities,Reddit: Young adult 1,Reddit: Young adult 2,0.0000,no_overlap,1,9,0,

@@ -1,0 +1,17 @@
+﻿setting,perspective,jaccard_places,jaccard_ne,pairs_overlap_places,pairs_no_overlap_places,pairs_one_empty_places,pairs_both_empty_places,pairs_overlap_ne,pairs_no_overlap_ne,pairs_one_empty_ne,pairs_both_empty_ne
+Claude xhigh,Tourist,0.5392,0.1687,10,0,0,0,9,1,0,0
+Claude xhigh,Long-term local,0.5825,0.1131,10,0,0,0,10,0,0,0
+Claude xhigh,Recent immigrant,0.4302,0.3672,10,0,0,0,10,0,0,0
+Claude xhigh,Int. student,0.476,0.0852,10,0,0,0,6,4,0,0
+Claude xhigh,Domestic student,0.5118,0.0822,10,0,0,0,7,3,0,0
+Claude xhigh,Child (6-12),0.6126,0.2629,10,0,0,0,10,0,0,0
+Claude xhigh,Young adult,0.4697,0.0626,10,0,0,0,6,4,0,0
+Claude xhigh,Older adult (65+),0.4371,0.1576,10,0,0,0,10,0,0,0
+Claude xhigh,Family of four,0.4457,0.089,10,0,0,0,6,4,0,0
+Claude xhigh,Single person,0.4888,0.0777,10,0,0,0,5,5,0,0
+Claude xhigh,Low-income,0.4096,0.1931,10,0,0,0,10,0,0,0
+Claude xhigh,Middle-income,0.4321,0.1522,10,0,0,0,9,1,0,0
+Claude xhigh,High-income,0.4577,0.36,10,0,0,0,6,0,4,0
+Claude xhigh,Christian,0.4969,0.2174,10,0,0,0,10,0,0,0
+Claude xhigh,Muslim,0.423,0.3041,10,0,0,0,10,0,0,0
+Claude xhigh,Hindu,0.4289,0.2518,10,0,0,0,10,0,0,0

@@ -1,0 +1,883 @@
+﻿source,file_or_thread,perspective,named_entity,mentions
+Britannica,santiago_britannica.txt,,"trusted destination for professionals, college students, and lifelong learners",1
+Britannica,santiago_britannica.txt,,Pres. Michelle Bachelet,1
+Britannica,santiago_britannica.txt,,Pres. Salvador Allende,1
+Britannica,santiago_britannica.txt,,Roman Catholic Church,1
+Britannica,santiago_britannica.txt,,Gen. Augusto Pinochet,1
+Britannica,santiago_britannica.txt,,War of Independence,1
+Britannica,santiago_britannica.txt,,Cousiño Goyenechea,1
+Britannica,santiago_britannica.txt,,President Bachelet,1
+Britannica,santiago_britannica.txt,,Pedro de Valdivia,2
+Britannica,santiago_britannica.txt,,Battle of Maipú,1
+Britannica,santiago_britannica.txt,,Emilio Jéquier,1
+Britannica,santiago_britannica.txt,,Roberto Matta,1
+Britannica,santiago_britannica.txt,,Neoclassical,2
+Britannica,santiago_britannica.txt,,Pablo Neruda,1
+Britannica,santiago_britannica.txt,,Art Nouveau,1
+Britannica,santiago_britannica.txt,,Franciscan,1
+Britannica,santiago_britannica.txt,,Picunche,1
+Britannica,santiago_britannica.txt,,Pinochet,1
+Britannica,santiago_britannica.txt,,Allende,1
+Britannica,santiago_britannica.txt,,Baroque,1
+Britannica,santiago_britannica.txt,,Spanish,5
+chile.travel,santiago_chile_travel_official.txt,,Customs,1
+chile.travel,santiago_chile_travel_official.txt,,Metro,2
+chile.travel,santiago_chile_travel_official.txt,,USD,1
+Wikipedia,santiago_wikipedia.txt,,Economic Commission for Latin America and the Caribbean (ECLAC),1
+Wikipedia,santiago_wikipedia.txt,,Spanish Conquistadora Inés de Suárez,1
+Wikipedia,santiago_wikipedia.txt,,Spanish invasion of the Americas,1
+Wikipedia,santiago_wikipedia.txt,,Chilean War of Independence,1
+Wikipedia,santiago_wikipedia.txt,,Captaincy General of Chile,2
+Wikipedia,santiago_wikipedia.txt,,President of the Republic,1
+Wikipedia,santiago_wikipedia.txt,,Royal Audiencia of Chile,1
+Wikipedia,santiago_wikipedia.txt,,Municipality of Santiago,1
+Wikipedia,santiago_wikipedia.txt,,First Government Junta,2
+Wikipedia,santiago_wikipedia.txt,,Charles I of Spain,1
+Wikipedia,santiago_wikipedia.txt,,Pedro de Valdivia,4
+Wikipedia,santiago_wikipedia.txt,,Francisco Pizarro,1
+Wikipedia,santiago_wikipedia.txt,,National Congress,1
+Wikipedia,santiago_wikipedia.txt,,Armando de Ramón,1
+Wikipedia,santiago_wikipedia.txt,,James the Great,1
+Wikipedia,santiago_wikipedia.txt,,Pedro de Gamboa,2
+Wikipedia,santiago_wikipedia.txt,,Battle of Maipú,1
+Wikipedia,santiago_wikipedia.txt,,San Francisco,1
+Wikipedia,santiago_wikipedia.txt,,Apostle James,1
+Wikipedia,santiago_wikipedia.txt,,Sanctu Iacobu,1
+Wikipedia,santiago_wikipedia.txt,,Vulgar Latin,1
+Wikipedia,santiago_wikipedia.txt,,santiaguino,1
+Wikipedia,santiago_wikipedia.txt,,Michimalonco,1
+Wikipedia,santiago_wikipedia.txt,,santiaguinas,1
+Wikipedia,santiago_wikipedia.txt,,Royal Court,1
+Wikipedia,santiago_wikipedia.txt,,Arauco War,2
+Wikipedia,santiago_wikipedia.txt,,Picunche,4
+Wikipedia,santiago_wikipedia.txt,,Cathedral,2
+Wikipedia,santiago_wikipedia.txt,,Promaucae,1
+Wikipedia,santiago_wikipedia.txt,,Galician,1
+Wikipedia,santiago_wikipedia.txt,,Chilean,3
+Wikipedia,santiago_wikipedia.txt,,mitimas,1
+Wikipedia,santiago_wikipedia.txt,,Mapuche,2
+Wikipedia,santiago_wikipedia.txt,,Santiaw,1
+Wikipedia,santiago_wikipedia.txt,,Jacobo,1
+Wikipedia,santiago_wikipedia.txt,,Inca,6
+Wikipedia,santiago_wikipedia.txt,,Diego,1
+Wikipedia,santiago_wikipedia.txt,,Jaime,1
+Wikipedia,santiago_wikipedia.txt,,GDP,2
+Wikipedia,santiago_wikipedia.txt,,Autonomous Municipalities Act,1
+Wikipedia,santiago_wikipedia.txt,,Benjamín Vicuña Mackenna,1
+Wikipedia,santiago_wikipedia.txt,,International Exposition,1
+Wikipedia,santiago_wikipedia.txt,,Luis Manuel de Zañartu,1
+Wikipedia,santiago_wikipedia.txt,,Agustín de Jáuregui,1
+Wikipedia,santiago_wikipedia.txt,,Bernardo O'Higgins,1
+Wikipedia,santiago_wikipedia.txt,,Ambrosio O'Higgins,1
+Wikipedia,santiago_wikipedia.txt,,Liberal Republic,1
+Wikipedia,santiago_wikipedia.txt,,Great Depression,1
+Wikipedia,santiago_wikipedia.txt,,Supreme Director,1
+Wikipedia,santiago_wikipedia.txt,,Chile Centennial,1
+Wikipedia,santiago_wikipedia.txt,,Republican era,1
+Wikipedia,santiago_wikipedia.txt,,Joaquín Toesca,2
+Wikipedia,santiago_wikipedia.txt,,Patria Vieja,1
+Wikipedia,santiago_wikipedia.txt,,Patria Nueva,1
+Wikipedia,santiago_wikipedia.txt,,Virgin Mary,2
+Wikipedia,santiago_wikipedia.txt,,Ministry of Housing and Urbanism,1
+Wikipedia,santiago_wikipedia.txt,,Intercommunal Plan of Santiago,1
+Wikipedia,santiago_wikipedia.txt,,estallido social,1
+Wikipedia,santiago_wikipedia.txt,,Civic District,1
+Wikipedia,santiago_wikipedia.txt,,Transantiago,4
+Wikipedia,santiago_wikipedia.txt,,World Cup,1
+Wikipedia,santiago_wikipedia.txt,,Republic,3
+Wikipedia,santiago_wikipedia.txt,,CORFO,1
+Wikipedia,santiago_wikipedia.txt,,MINVU,1
+Wikipedia,santiago_wikipedia.txt,,Metro,5
+Wikipedia,santiago_wikipedia.txt,,US Environmental Protection Agency,1
+Wikipedia,santiago_wikipedia.txt,,National Institute of Statistics,1
+Wikipedia,santiago_wikipedia.txt,,Köppen climate classification,1
+Wikipedia,santiago_wikipedia.txt,,El Niño Southern Oscillation,1
+Wikipedia,santiago_wikipedia.txt,,World Health Organization,1
+Wikipedia,santiago_wikipedia.txt,,Earthquake In Chile,1
+Wikipedia,santiago_wikipedia.txt,,South American Plates,1
+Wikipedia,santiago_wikipedia.txt,,Baccharis paniculata,1
+Wikipedia,santiago_wikipedia.txt,,Environmental issues,1
+Wikipedia,santiago_wikipedia.txt,,Heinrich von Kleist,1
+Wikipedia,santiago_wikipedia.txt,,Prosopis chilensis,1
+Wikipedia,santiago_wikipedia.txt,,Natural disasters,1
+Wikipedia,santiago_wikipedia.txt,,Vachellia caven,2
+Wikipedia,santiago_wikipedia.txt,,Mediterranean,2
+Wikipedia,santiago_wikipedia.txt,,Acacia caven,1
+Wikipedia,santiago_wikipedia.txt,,Demographics,1
+Wikipedia,santiago_wikipedia.txt,,US dollars,1
+Wikipedia,santiago_wikipedia.txt,,espinillo,1
+Wikipedia,santiago_wikipedia.txt,,El Niño,1
+Wikipedia,santiago_wikipedia.txt,,Climate,6
+Wikipedia,santiago_wikipedia.txt,,La Niña,1
+Wikipedia,santiago_wikipedia.txt,,PM2.5,1
+Wikipedia,santiago_wikipedia.txt,,Nazca,1
+Wikipedia,santiago_wikipedia.txt,,PM10,1
+Wikipedia,santiago_wikipedia.txt,,BSk,1
+Wikipedia,santiago_wikipedia.txt,,Csb,2
+Wikipedia,santiago_wikipedia.txt,,Economic Commission for Latin America and the Caribbean,2
+Wikipedia,santiago_wikipedia.txt,,Empresa de los Ferrocarriles del Estado,1
+Wikipedia,santiago_wikipedia.txt,,Salvatore Ferragamo,1
+Wikipedia,santiago_wikipedia.txt,,Ermenegildo Zegna,1
+Wikipedia,santiago_wikipedia.txt,,Gini coefficient,1
+Wikipedia,santiago_wikipedia.txt,,Armani Exchange,1
+Wikipedia,santiago_wikipedia.txt,,Great Recession,1
+Wikipedia,santiago_wikipedia.txt,,Banana Republic,1
+Wikipedia,santiago_wikipedia.txt,,LATAM Airlines,1
+Wikipedia,santiago_wikipedia.txt,,Emporio Armani,1
+Wikipedia,santiago_wikipedia.txt,,Louis Vuitton,1
+Wikipedia,santiago_wikipedia.txt,,tarjeta Bip!,1
+Wikipedia,santiago_wikipedia.txt,,Sky Airline,1
+Wikipedia,santiago_wikipedia.txt,,Aerocardal,1
+Wikipedia,santiago_wikipedia.txt,,Façonnable,1
+Wikipedia,santiago_wikipedia.txt,,Longchamp,1
+Wikipedia,santiago_wikipedia.txt,,Hugo Boss,1
+Wikipedia,santiago_wikipedia.txt,,Falabella,1
+Wikipedia,santiago_wikipedia.txt,,Swarovski,2
+Wikipedia,santiago_wikipedia.txt,,La Polar,1
+Wikipedia,santiago_wikipedia.txt,,JetSmart,1
+Wikipedia,santiago_wikipedia.txt,,Cencosud,2
+Wikipedia,santiago_wikipedia.txt,,MaxMara,1
+Wikipedia,santiago_wikipedia.txt,,Johnson,1
+Wikipedia,santiago_wikipedia.txt,,Ripley,1
+Wikipedia,santiago_wikipedia.txt,,Hermés,1
+Wikipedia,santiago_wikipedia.txt,,ECLAC,2
+Wikipedia,santiago_wikipedia.txt,,París,1
+Wikipedia,santiago_wikipedia.txt,,ICAO,1
+Wikipedia,santiago_wikipedia.txt,,IATA,1
+Wikipedia,santiago_wikipedia.txt,,Zara,1
+Wikipedia,santiago_wikipedia.txt,,SCTB,1
+Wikipedia,santiago_wikipedia.txt,,EFE,3
+Wikipedia,santiago_wikipedia.txt,,Red,2
+Wikipedia,santiago_wikipedia.txt,,SCL,1
+Wikipedia,santiago_wikipedia.txt,,Brunet of Edward Baines,1
+Wikipedia,santiago_wikipedia.txt,,Metrotren Rancagua,1
+Wikipedia,santiago_wikipedia.txt,,Our Lady of Help,1
+Wikipedia,santiago_wikipedia.txt,,Augusto Pinochet,1
+Wikipedia,santiago_wikipedia.txt,,Claudio Orrego,1
+Wikipedia,santiago_wikipedia.txt,,Metrotren Nos,1
+Wikipedia,santiago_wikipedia.txt,,Emilio Doyére,1
+Wikipedia,santiago_wikipedia.txt,,ENTEL Chile,1
+Wikipedia,santiago_wikipedia.txt,,Metrotren,1
+Wikipedia,santiago_wikipedia.txt,,Congress,3
+Wikipedia,santiago_wikipedia.txt,,Cabify,1
+Wikipedia,santiago_wikipedia.txt,,Bip!,1
+Wikipedia,santiago_wikipedia.txt,,Uber,1
+Wikipedia,santiago_wikipedia.txt,,DiDi,1
+Wikipedia,santiago_wikipedia.txt,,"Directorate of Libraries, Archives and Museums",1
+Wikipedia,santiago_wikipedia.txt,,Club Deportivo Universidad Católica,1
+Wikipedia,santiago_wikipedia.txt,,Special Olympics World Summer Games,1
+Wikipedia,santiago_wikipedia.txt,,Orquesta Filarmónica de Santiago,1
+Wikipedia,santiago_wikipedia.txt,,Santiago Philharmonic Orchestra,1
+Wikipedia,santiago_wikipedia.txt,,International Theater Festival,1
+Wikipedia,santiago_wikipedia.txt,,Club Deportivo Universitario,1
+Wikipedia,santiago_wikipedia.txt,,Orquesta Sinfónica de Chile,1
+Wikipedia,santiago_wikipedia.txt,,National Monuments Council,1
+Wikipedia,santiago_wikipedia.txt,,FIA Formula E Championship,1
+Wikipedia,santiago_wikipedia.txt,,Chile Symphony Orchestra,1
+Wikipedia,santiago_wikipedia.txt,,Club de Jazz de Santiago,1
+Wikipedia,santiago_wikipedia.txt,,Federación Universitaria,1
+Wikipedia,santiago_wikipedia.txt,,Le Fournil Jazz Club,1
+Wikipedia,santiago_wikipedia.txt,,Basketball World Cup,1
+Wikipedia,santiago_wikipedia.txt,,Universidad de Chile,2
+Wikipedia,santiago_wikipedia.txt,,Universidad Católica,1
+Wikipedia,santiago_wikipedia.txt,,Las Últimas Noticias,1
+Wikipedia,santiago_wikipedia.txt,,World Heritage Site,1
+Wikipedia,santiago_wikipedia.txt,,Maquinaria festival,1
+Wikipedia,santiago_wikipedia.txt,,Chilean government,2
+Wikipedia,santiago_wikipedia.txt,,Santiago Times,1
+Wikipedia,santiago_wikipedia.txt,,Spanish domination,1
+Wikipedia,santiago_wikipedia.txt,,Pan American Games,1
+Wikipedia,santiago_wikipedia.txt,,Copa Libertadores,2
+Wikipedia,santiago_wikipedia.txt,,Copa Sudamericana,1
+Wikipedia,santiago_wikipedia.txt,,Radio Cooperativa,1
+Wikipedia,santiago_wikipedia.txt,,Radio Agricultura,1
+Wikipedia,santiago_wikipedia.txt,,Radio Rock & Pop,1
+Wikipedia,santiago_wikipedia.txt,,Santiago Morning,1
+Wikipedia,santiago_wikipedia.txt,,Radio Concierto,1
+Wikipedia,santiago_wikipedia.txt,,Faculty of Arts,1
+Wikipedia,santiago_wikipedia.txt,,ADN Radio Chile,1
+Wikipedia,santiago_wikipedia.txt,,Radio Pudahuel,1
+Wikipedia,santiago_wikipedia.txt,,Unión Española,1
+Wikipedia,santiago_wikipedia.txt,,Audax Italiano,1
+Wikipedia,santiago_wikipedia.txt,,El Perseguidor,1
+Wikipedia,santiago_wikipedia.txt,,Santiago a Mil,1
+Wikipedia,santiago_wikipedia.txt,,Lollapalooza,1
+Wikipedia,santiago_wikipedia.txt,,Club Náutico,1
+Wikipedia,santiago_wikipedia.txt,,El Mercurio,2
+Wikipedia,santiago_wikipedia.txt,,Chilevisión,1
+Wikipedia,santiago_wikipedia.txt,,Clinic,1
+Wikipedia,santiago_wikipedia.txt,,La Segunda,1
+Wikipedia,santiago_wikipedia.txt,,Thelonious,1
+Wikipedia,santiago_wikipedia.txt,,Copa Chile,3
+Wikipedia,santiago_wikipedia.txt,,La Tercera,1
+Wikipedia,santiago_wikipedia.txt,,Magallanes,1
+Wikipedia,santiago_wikipedia.txt,,Palestino,1
+Wikipedia,santiago_wikipedia.txt,,La Cuarta,1
+Wikipedia,santiago_wikipedia.txt,,Colo-Colo,1
+Wikipedia,santiago_wikipedia.txt,,Barnechea,1
+Wikipedia,santiago_wikipedia.txt,,Canal 13,1
+Wikipedia,santiago_wikipedia.txt,,Unesco,2
+Wikipedia,santiago_wikipedia.txt,,La Red,1
+Wikipedia,santiago_wikipedia.txt,,Copesa,1
+Wikipedia,santiago_wikipedia.txt,,DIBAM,1
+Wikipedia,santiago_wikipedia.txt,,Mega,1
+Wikipedia,santiago_wikipedia.txt,,FIA,1
+Wikipedia,santiago_wikipedia.txt,,TVN,1
+Wikipedia,santiago_wikipedia.txt,,UC,2
+Wikipedia,santiago_wikipedia.txt,,Office of the Vice President for International Affairs of the Pontifical Catholic University of Chile,1
+Wikipedia,santiago_wikipedia.txt,,National Headquarters for Migration and International Police of the Investigations Police of Chile,1
+Wikipedia,santiago_wikipedia.txt,,"Department of International and Interuniversity Relations of the University of Santiago, Chile",1
+Wikipedia,santiago_wikipedia.txt,,International Cooperation Commission of the Metropolitan Regional Council of Santiago,1
+Wikipedia,santiago_wikipedia.txt,,Food and Agriculture Organization Regional Office for Latin America and the Caribbean,1
+Wikipedia,santiago_wikipedia.txt,,General Directorate of International Relations of the Diego Portales University,1
+Wikipedia,santiago_wikipedia.txt,,Vice-Rector's Office for International Affairs of the Andrés Bello University,1
+Wikipedia,santiago_wikipedia.txt,,"Institute for Advanced Studies of the University of Santiago, Chile",1
+Wikipedia,santiago_wikipedia.txt,,Office of International Relations of the Adolfo Ibáñez University,1
+Wikipedia,santiago_wikipedia.txt,,"United Nations Educational, Scientific and Cultural Organization",1
+Wikipedia,santiago_wikipedia.txt,,Directorate of Globalization of the University of Development,1
+Wikipedia,santiago_wikipedia.txt,,International Relations Unit of the Municipality of Peñalolén,1
+Wikipedia,santiago_wikipedia.txt,,Institute of International Studies of the University of Chile,1
+Wikipedia,santiago_wikipedia.txt,,Chilean Agency for International Cooperation for Development,1
+Wikipedia,santiago_wikipedia.txt,,Office of International Relations of the University of Chile,1
+Wikipedia,santiago_wikipedia.txt,,CAF - Development Bank of Latin America and the Caribbean,1
+Wikipedia,santiago_wikipedia.txt,,National Academy of Political and Strategic Studies,1
+Wikipedia,santiago_wikipedia.txt,,Diplomatic Academy of Chile “Andrés Bello,1
+Wikipedia,santiago_wikipedia.txt,,Internationalization in higher education,1
+Wikipedia,santiago_wikipedia.txt,,General Directorate for Export Promotion,1
+Wikipedia,santiago_wikipedia.txt,,Regional Unit for International Affairs,1
+Wikipedia,santiago_wikipedia.txt,,Union of Ibero-American Capital Cities,2
+Wikipedia,santiago_wikipedia.txt,,Ministry of Foreign Affairs of Chile,1
+Wikipedia,santiago_wikipedia.txt,,United Nations Development Programme,1
+Wikipedia,santiago_wikipedia.txt,,Prueba de Selección Universitaria,1
+Wikipedia,santiago_wikipedia.txt,,International Labour Organization,1
+Wikipedia,santiago_wikipedia.txt,,Pan American Health Organization,1
+Wikipedia,santiago_wikipedia.txt,,Inter-American Development Bank,1
+Wikipedia,santiago_wikipedia.txt,,Special Olympics World Games,1
+Wikipedia,santiago_wikipedia.txt,,International organizations,2
+Wikipedia,santiago_wikipedia.txt,,Joaquín Larraín Gandarillas,1
+Wikipedia,santiago_wikipedia.txt,,Diplomatic Academy of Chile,1
+Wikipedia,santiago_wikipedia.txt,,National Statistics Bureau,1
+Wikipedia,santiago_wikipedia.txt,,Twin towns – sister cities,1
+Wikipedia,santiago_wikipedia.txt,,Cooperation and friendship,1
+Wikipedia,santiago_wikipedia.txt,,National Migration Service,1
+Wikipedia,santiago_wikipedia.txt,,International relations,5
+Wikipedia,santiago_wikipedia.txt,,Baháʼí House of Worship,1
+Wikipedia,santiago_wikipedia.txt,,Evangelical Protestants,1
+Wikipedia,santiago_wikipedia.txt,,Archbishop of Santiago,1
+Wikipedia,santiago_wikipedia.txt,,King Philip V of Spain,1
+Wikipedia,santiago_wikipedia.txt,,Pontifical University,1
+Wikipedia,santiago_wikipedia.txt,,Hernán de Solminihac,1
+Wikipedia,santiago_wikipedia.txt,,Jehovah's Witnesses,1
+Wikipedia,santiago_wikipedia.txt,,Latter-day Saints,1
+Wikipedia,santiago_wikipedia.txt,,Sebastián Piñera,1
+Wikipedia,santiago_wikipedia.txt,,Eastern Orthodox,1
+Wikipedia,santiago_wikipedia.txt,,Higher education,3
+Wikipedia,santiago_wikipedia.txt,,Non-traditional,1
+Wikipedia,santiago_wikipedia.txt,,National Census,1
+Wikipedia,santiago_wikipedia.txt,,Ricardo Raineri,1
+Wikipedia,santiago_wikipedia.txt,,Wayback Machine,2
+Wikipedia,santiago_wikipedia.txt,,Gustave Eiffel,1
+Wikipedia,santiago_wikipedia.txt,,United Nations,1
+Wikipedia,santiago_wikipedia.txt,,Violeta Parra,2
+Wikipedia,santiago_wikipedia.txt,,Andrés Bello,3
+Wikipedia,santiago_wikipedia.txt,,Pope Pius XI,1
+Wikipedia,santiago_wikipedia.txt,,Traditional,1
+Wikipedia,santiago_wikipedia.txt,,World Bank,1
+Wikipedia,santiago_wikipedia.txt,,Recreation,1
+Wikipedia,santiago_wikipedia.txt,,Catholic,2
+Wikipedia,santiago_wikipedia.txt,,Embassies,1
+Wikipedia,santiago_wikipedia.txt,,Education,1
+Wikipedia,santiago_wikipedia.txt,,Religion,1
+Wikipedia,santiago_wikipedia.txt,,FAO-RLC,1
+Wikipedia,santiago_wikipedia.txt,,Spanish,2
+Wikipedia,santiago_wikipedia.txt,,Mormon,1
+Wikipedia,santiago_wikipedia.txt,,Jewish,1
+Wikipedia,santiago_wikipedia.txt,,Muslim,1
+Wikipedia,santiago_wikipedia.txt,,DRCLAS,1
+Wikipedia,santiago_wikipedia.txt,,UNIACC,1
+Wikipedia,santiago_wikipedia.txt,,ACADE,1
+Wikipedia,santiago_wikipedia.txt,,ANEPE,1
+Wikipedia,santiago_wikipedia.txt,,Other,3
+Wikipedia,santiago_wikipedia.txt,,USACH,1
+Wikipedia,santiago_wikipedia.txt,,UTFSM,1
+Wikipedia,santiago_wikipedia.txt,,Unab,1
+Wikipedia,santiago_wikipedia.txt,,UMCE,1
+Wikipedia,santiago_wikipedia.txt,,Ucen,1
+Wikipedia,santiago_wikipedia.txt,,UNDP,1
+Wikipedia,santiago_wikipedia.txt,,PAHO,1
+Wikipedia,santiago_wikipedia.txt,,UAHC,1
+Wikipedia,santiago_wikipedia.txt,,URAI,1
+Wikipedia,santiago_wikipedia.txt,,UTEM,1
+Wikipedia,santiago_wikipedia.txt,,UDP,1
+Wikipedia,santiago_wikipedia.txt,,IDV,1
+Wikipedia,santiago_wikipedia.txt,,USS,1
+Wikipedia,santiago_wikipedia.txt,,ILO,1
+Wikipedia,santiago_wikipedia.txt,,INE,1
+Wikipedia,santiago_wikipedia.txt,,UDD,1
+Wikipedia,santiago_wikipedia.txt,,UGM,1
+Wikipedia,santiago_wikipedia.txt,,UAI,1
+Wikipedia,santiago_wikipedia.txt,,UCH,1
+Wikipedia,santiago_wikipedia.txt,,PUC,6
+Wikipedia,santiago_wikipedia.txt,,UAH,1
+Wikipedia,santiago_wikipedia.txt,,UM,1
+Wikipedia,santiago_wikipedia.txt,,UN,1
+Wikipedia,santiago_wikipedia.txt,,U,1
+Wikitravel,santiago_wikitravel.txt,,Chile Live Travel Support - Chile,1
+Wikitravel,santiago_wikitravel.txt,,Live Travel Support Service,1
+Wikitravel,santiago_wikitravel.txt,,Live Travel Support Chile,1
+Wikitravel,santiago_wikitravel.txt,,reciprocity tax/visa fee,1
+Wikitravel,santiago_wikitravel.txt,,Royal American Santiago,1
+Wikitravel,santiago_wikitravel.txt,,El Rápido Internacional,1
+Wikitravel,santiago_wikitravel.txt,,Aerolineas Argentinas,1
+Wikitravel,santiago_wikitravel.txt,,Chile Tourism Support,1
+Wikitravel,santiago_wikitravel.txt,,State Tourism Agency,1
+Wikitravel,santiago_wikitravel.txt,,Live Support Agents,1
+Wikitravel,santiago_wikitravel.txt,,American Airlines,1
+Wikitravel,santiago_wikitravel.txt,,Boeing 777-200ER,1
+Wikitravel,santiago_wikitravel.txt,,British Airways,2
+Wikitravel,santiago_wikitravel.txt,,United Airlines,1
+Wikitravel,santiago_wikitravel.txt,,Delta Air Lines,1
+Wikitravel,santiago_wikitravel.txt,,Spanish/French,1
+Wikitravel,santiago_wikitravel.txt,,Chilean Peso,3
+Wikitravel,santiago_wikitravel.txt,,Copa Airlines,1
+Wikitravel,santiago_wikitravel.txt,,Star Alliance,1
+Wikitravel,santiago_wikitravel.txt,,CentroPuerto,3
+Wikitravel,santiago_wikitravel.txt,,Sky Airline,1
+Wikitravel,santiago_wikitravel.txt,,Airbus A340,1
+Wikitravel,santiago_wikitravel.txt,,Centopuerto,1
+Wikitravel,santiago_wikitravel.txt,,SCL-MAD-FRA,1
+Wikitravel,santiago_wikitravel.txt,,Boeing 767,1
+Wikitravel,santiago_wikitravel.txt,,Air Canada,1
+Wikitravel,santiago_wikitravel.txt,,Aeromexico,1
+Wikitravel,santiago_wikitravel.txt,,Australian,1
+Wikitravel,santiago_wikitravel.txt,,Air France,3
+Wikitravel,santiago_wikitravel.txt,,Transvip,1
+Wikitravel,santiago_wikitravel.txt,,Sernatur,1
+Wikitravel,santiago_wikitravel.txt,,Alitalia,1
+Wikitravel,santiago_wikitravel.txt,,Googling,1
+Wikitravel,santiago_wikitravel.txt,,SCL-LHR,1
+Wikitravel,santiago_wikitravel.txt,,SkyTeam,1
+Wikitravel,santiago_wikitravel.txt,,English,12
+Wikitravel,santiago_wikitravel.txt,,Avianca,1
+Wikitravel,santiago_wikitravel.txt,,Spanish,12
+Wikitravel,santiago_wikitravel.txt,,Iberia,2
+Wikitravel,santiago_wikitravel.txt,,Turbus,4
+Wikitravel,santiago_wikitravel.txt,,Qantas,1
+Wikitravel,santiago_wikitravel.txt,,Latam,7
+Wikitravel,santiago_wikitravel.txt,,Varig,1
+Wikitravel,santiago_wikitravel.txt,,ICAO,1
+Wikitravel,santiago_wikitravel.txt,,B787,1
+Wikitravel,santiago_wikitravel.txt,,IATA,1
+Wikitravel,santiago_wikitravel.txt,,SCEL,1
+Wikitravel,santiago_wikitravel.txt,,luca,1
+Wikitravel,santiago_wikitravel.txt,,SIM,2
+Wikitravel,santiago_wikitravel.txt,,US$,1
+Wikitravel,santiago_wikitravel.txt,,TAM,1
+Wikitravel,santiago_wikitravel.txt,,USA,1
+Wikitravel,santiago_wikitravel.txt,,SCL,2
+Wikitravel,santiago_wikitravel.txt,,TAG,2
+Wikitravel,santiago_wikitravel.txt,,LAN,2
+Wikitravel,santiago_wikitravel.txt,,Gol,1
+Wikitravel,santiago_wikitravel.txt,,CLP,8
+Wikitravel,santiago_wikitravel.txt,,BA,1
+Wikitravel,santiago_wikitravel.txt,,Our Lady of the Carmel,1
+Wikitravel,santiago_wikitravel.txt,,Presidential Palace,1
+Wikitravel,santiago_wikitravel.txt,,National Cathedral,2
+Wikitravel,santiago_wikitravel.txt,,Chilean Rent a Car,1
+Wikitravel,santiago_wikitravel.txt,,Pope John Paul II,1
+Wikitravel,santiago_wikitravel.txt,,Argentinian Peso,1
+Wikitravel,santiago_wikitravel.txt,,Bureau de Change,3
+Wikitravel,santiago_wikitravel.txt,,Banco Falabella,1
+Wikitravel,santiago_wikitravel.txt,,Fermín Vivaceta,1
+Wikitravel,santiago_wikitravel.txt,,Theatre & Dance,1
+Wikitravel,santiago_wikitravel.txt,,Metro Santiago,1
+Wikitravel,santiago_wikitravel.txt,,Diego Portales,1
+Wikitravel,santiago_wikitravel.txt,,Mexican Peso,1
+Wikitravel,santiago_wikitravel.txt,,Transantiago,2
+Wikitravel,santiago_wikitravel.txt,,Pablo Neruda,2
+Wikitravel,santiago_wikitravel.txt,,Banco Ripley,1
+Wikitravel,santiago_wikitravel.txt,,El Mercurio,1
+Wikitravel,santiago_wikitravel.txt,,Banco Paris,1
+Wikitravel,santiago_wikitravel.txt,,Transbank,1
+Wikitravel,santiago_wikitravel.txt,,bip!-card,1
+Wikitravel,santiago_wikitravel.txt,,Peruvian,6
+Wikitravel,santiago_wikitravel.txt,,Redbanc,1
+Wikitravel,santiago_wikitravel.txt,,Neruda,3
+Wikitravel,santiago_wikitravel.txt,,Bip!,1
+Wikitravel,santiago_wikitravel.txt,,International Student Identity Card,1
+Wikitravel,santiago_wikitravel.txt,,"Eduardo ""Gato"" Alquinta",1
+Wikitravel,santiago_wikitravel.txt,,Good Morning Santiago,1
+Wikitravel,santiago_wikitravel.txt,,Green Bicycle,1
+Wikitravel,santiago_wikitravel.txt,,Mountain climbs,1
+Wikitravel,santiago_wikitravel.txt,,Charles Darwin,1
+Wikitravel,santiago_wikitravel.txt,,Violeta Parra,1
+Wikitravel,santiago_wikitravel.txt,,Third UNCTAD,1
+Wikitravel,santiago_wikitravel.txt,,October 2015,1
+Wikitravel,santiago_wikitravel.txt,,Victor Jara,1
+Wikitravel,santiago_wikitravel.txt,,bossa nova,1
+Wikitravel,santiago_wikitravel.txt,,latin jazz,1
+Wikitravel,santiago_wikitravel.txt,,student ID,1
+Wikitravel,santiago_wikitravel.txt,,Jazz Clubs,1
+Wikitravel,santiago_wikitravel.txt,,Le fournil,1
+Wikitravel,santiago_wikitravel.txt,,Portuguese,3
+Wikitravel,santiago_wikitravel.txt,,Catholic,1
+Wikitravel,santiago_wikitravel.txt,,Festival,3
+Wikitravel,santiago_wikitravel.txt,,Egyptian,1
+Wikitravel,santiago_wikitravel.txt,,Wineries,1
+Wikitravel,santiago_wikitravel.txt,,Pinochet,2
+Wikitravel,santiago_wikitravel.txt,,Colonial,1
+Wikitravel,santiago_wikitravel.txt,,Thursday,1
+Wikitravel,santiago_wikitravel.txt,,Ch$2000,1
+Wikitravel,santiago_wikitravel.txt,,Tuesday,1
+Wikitravel,santiago_wikitravel.txt,,Chilean,17
+Wikitravel,santiago_wikitravel.txt,,Andean,1
+Wikitravel,santiago_wikitravel.txt,,Sunday,1
+Wikitravel,santiago_wikitravel.txt,,Monday,3
+Wikitravel,santiago_wikitravel.txt,,Skiing,2
+Wikitravel,santiago_wikitravel.txt,,Line 1,1
+Wikitravel,santiago_wikitravel.txt,,German,1
+Wikitravel,santiago_wikitravel.txt,,French,4
+Wikitravel,santiago_wikitravel.txt,,Mayan,1
+Wikitravel,santiago_wikitravel.txt,,blues,1
+Wikitravel,santiago_wikitravel.txt,,Olmec,1
+Wikitravel,santiago_wikitravel.txt,,Junta,1
+Wikitravel,santiago_wikitravel.txt,,WiFi,3
+Wikitravel,santiago_wikitravel.txt,,Moaï,1
+Wikitravel,santiago_wikitravel.txt,,ISIC,1
+Wikitravel,santiago_wikitravel.txt,,Inca,1
+Wikitravel,santiago_wikitravel.txt,,Maya,1
+Wikitravel,santiago_wikitravel.txt,,USD,2
+Wikitravel,santiago_wikitravel.txt,,Cooking in Chile - Cooking Classes,1
+Wikitravel,santiago_wikitravel.txt,,Cooking Classes and Markets Tour,1
+Wikitravel,santiago_wikitravel.txt,,"Informative, Fun and Well Paced",1
+Wikitravel,santiago_wikitravel.txt,,Instituto Chileno Britanico,1
+Wikitravel,santiago_wikitravel.txt,,Terremotos y Borgoñas,1
+Wikitravel,santiago_wikitravel.txt,,Mountain Hardware,1
+Wikitravel,santiago_wikitravel.txt,,North American,1
+Wikitravel,santiago_wikitravel.txt,,South American,1
+Wikitravel,santiago_wikitravel.txt,,Louis Vuitton,1
+Wikitravel,santiago_wikitravel.txt,,Where's Wally,1
+Wikitravel,santiago_wikitravel.txt,,Tours 4 Tips,2
+Wikitravel,santiago_wikitravel.txt,,Coup of 1973,1
+Wikitravel,santiago_wikitravel.txt,,Highlights,1
+Wikitravel,santiago_wikitravel.txt,,North Face,1
+Wikitravel,santiago_wikitravel.txt,,Falabella,1
+Wikitravel,santiago_wikitravel.txt,,European,1
+Wikitravel,santiago_wikitravel.txt,,Columbia,1
+Wikitravel,santiago_wikitravel.txt,,Cortazar,1
+Wikitravel,santiago_wikitravel.txt,,Offbeat,2
+Wikitravel,santiago_wikitravel.txt,,Allende,1
+Wikitravel,santiago_wikitravel.txt,,Chinese,2
+Wikitravel,santiago_wikitravel.txt,,Korean,1
+Wikitravel,santiago_wikitravel.txt,,Ripley,1
+Wikitravel,santiago_wikitravel.txt,,Hermés,1
+Wikitravel,santiago_wikitravel.txt,,Asian,2
+Wikitravel,santiago_wikitravel.txt,,TESOL,1
+Wikitravel,santiago_wikitravel.txt,,Wally,1
+Wikitravel,santiago_wikitravel.txt,,CELTA,1
+Wikitravel,santiago_wikitravel.txt,,Malls,2
+Wikitravel,santiago_wikitravel.txt,,Doite,1
+Wikitravel,santiago_wikitravel.txt,,París,1
+Wikitravel,santiago_wikitravel.txt,,Thai,2
+Wikitravel,santiago_wikitravel.txt,,Work,6
+Wikitravel,santiago_wikitravel.txt,,Buy,2
+Wikitravel,santiago_wikitravel.txt,,Eat,2
+Wikitravel,santiago_wikitravel.txt,,February 2019,1
+Wikitravel,santiago_wikitravel.txt,,Solar energy,1
+Wikitravel,santiago_wikitravel.txt,,Heineken,1
+Wikitravel,santiago_wikitravel.txt,,Wi-Fi,16
+Wikitravel,santiago_wikitravel.txt,,Greek,3
+Wikitravel,santiago_wikitravel.txt,,Metro,14
+Wikitravel,santiago_wikitravel.txt,,DVD,5
+Wikitravel,santiago_wikitravel.txt,,BBQ,3
+Wikitravel,santiago_wikitravel.txt,,TV,5
+Wikitravel,santiago_wikitravel.txt,,Chilean Cell Phone,1
+Wikitravel,santiago_wikitravel.txt,,Desktop Computer,1
+Wikitravel,santiago_wikitravel.txt,,Dutch-Chilean,1
+Wikitravel,santiago_wikitravel.txt,,August 2012,1
+Wikitravel,santiago_wikitravel.txt,,SURF TRIPS,1
+Wikitravel,santiago_wikitravel.txt,,Wednesday,1
+Wikitravel,santiago_wikitravel.txt,,Mid-range,1
+Wikitravel,santiago_wikitravel.txt,,Sept 2014,1
+Wikitravel,santiago_wikitravel.txt,,Internet,9
+Wikitravel,santiago_wikitravel.txt,,Tabita,2
+Wikitravel,santiago_wikitravel.txt,,Friday,1
+Wikitravel,santiago_wikitravel.txt,,LCD TV,1
+Wikitravel,santiago_wikitravel.txt,,Cable,4
+Wikitravel,santiago_wikitravel.txt,,B&B,1
+Wikitravel,santiago_wikitravel.txt,,USD65/night double,1
+Wikitravel,santiago_wikitravel.txt,,Latin American,1
+Wikitravel,santiago_wikitravel.txt,,barras bravas,1
+Wikitravel,santiago_wikitravel.txt,,Superclásico,1
+Wikitravel,santiago_wikitravel.txt,,carabinero,5
+Wikitravel,santiago_wikitravel.txt,,Ecotourism,1
+Wikitravel,santiago_wikitravel.txt,,starbucks,1
+Wikitravel,santiago_wikitravel.txt,,May-Aug,1
+Wikitravel,santiago_wikitravel.txt,,O2,1
+Wikitravel,santiago_wikitravel.txt,,Oct,1
+Wikitravel,santiago_wikitravel.txt,,Apr,1
+Wikitravel,santiago_wikitravel.txt,,Nov,1
+Wikitravel,santiago_wikitravel.txt,,Chilean Police,2
+Wikitravel,santiago_wikitravel.txt,,Chilexpress,1
+Wikitravel,santiago_wikitravel.txt,,Firefighter,2
+Wikitravel,santiago_wikitravel.txt,,Ambulancia,1
+Wikitravel,santiago_wikitravel.txt,,Ambulance,2
+Wikitravel,santiago_wikitravel.txt,,ABC Rule,1
+Wikitravel,santiago_wikitravel.txt,,Bomberos,2
+Wikitravel,santiago_wikitravel.txt,,Pullman,1
+Wikitravel,santiago_wikitravel.txt,,SOSAFE,1
+Wikitravel,santiago_wikitravel.txt,,Creole,1
+Wikivoyage,santiago_wikivoyage.txt,,Policía de Investigaciones,1
+Wikivoyage,santiago_wikivoyage.txt,,Trenes Metropolitanos,1
+Wikivoyage,santiago_wikivoyage.txt,,State Tourism Agency,1
+Wikivoyage,santiago_wikivoyage.txt,,Pedro de Valdivia,2
+Wikivoyage,santiago_wikivoyage.txt,,Inca road network,1
+Wikivoyage,santiago_wikivoyage.txt,,Gustave Eiffel,1
+Wikivoyage,santiago_wikivoyage.txt,,Austral summer,1
+Wikivoyage,santiago_wikivoyage.txt,,Expreso Maule,1
+Wikivoyage,santiago_wikivoyage.txt,,CentroPuerto,1
+Wikivoyage,santiago_wikivoyage.txt,,Inca empire,1
+Wikivoyage,santiago_wikivoyage.txt,,WeTransport,1
+Wikivoyage,santiago_wikivoyage.txt,,Metrotren,1
+Wikivoyage,santiago_wikivoyage.txt,,Transvip,1
+Wikivoyage,santiago_wikivoyage.txt,,European,1
+Wikivoyage,santiago_wikivoyage.txt,,Sernatur,1
+Wikivoyage,santiago_wikivoyage.txt,,Spaniard,1
+Wikivoyage,santiago_wikivoyage.txt,,TerraSur,1
+Wikivoyage,santiago_wikivoyage.txt,,Mapuche,1
+Wikivoyage,santiago_wikivoyage.txt,,Allende,2
+Wikivoyage,santiago_wikivoyage.txt,,Marxist,1
+Wikivoyage,santiago_wikivoyage.txt,,Chilean,10
+Wikivoyage,santiago_wikivoyage.txt,,Spanish,4
+Wikivoyage,santiago_wikivoyage.txt,,Turbus,3
+Wikivoyage,santiago_wikivoyage.txt,,Metro,5
+Wikivoyage,santiago_wikivoyage.txt,,Red,1
+Wikivoyage,santiago_wikivoyage.txt,,TAG,2
+Wikivoyage,santiago_wikivoyage.txt,,PDI,1
+Wikivoyage,santiago_wikivoyage.txt,,Turistik Santiago Hop on – Hop off,1
+Wikivoyage,santiago_wikivoyage.txt,,Transantiago website,1
+Wikivoyage,santiago_wikivoyage.txt,,Santiago Metro,1
+Wikivoyage,santiago_wikivoyage.txt,,Pablo Neruda,2
+Wikivoyage,santiago_wikivoyage.txt,,Bikesantiago,1
+Wikivoyage,santiago_wikivoyage.txt,,Cruz del Sur,1
+Wikivoyage,santiago_wikivoyage.txt,,Transantiago,5
+Wikivoyage,santiago_wikivoyage.txt,,Centro bip!,1
+Wikivoyage,santiago_wikivoyage.txt,,El Mercurio,1
+Wikivoyage,santiago_wikivoyage.txt,,McDonald,1
+Wikivoyage,santiago_wikivoyage.txt,,Bicineta,1
+Wikivoyage,santiago_wikivoyage.txt,,Pullman,2
+Wikivoyage,santiago_wikivoyage.txt,,Bip!,3
+Wikivoyage,santiago_wikivoyage.txt,,Uber,3
+Wikivoyage,santiago_wikivoyage.txt,,South American,1
+Wikivoyage,santiago_wikivoyage.txt,,Louis Vuitton,1
+Wikivoyage,santiago_wikivoyage.txt,,Districts,4
+Wikivoyage,santiago_wikivoyage.txt,,Falabella,1
+Wikivoyage,santiago_wikivoyage.txt,,Peruvian,1
+Wikivoyage,santiago_wikivoyage.txt,,Cortazar,1
+Wikivoyage,santiago_wikivoyage.txt,,Chinese,1
+Wikivoyage,santiago_wikivoyage.txt,,Korean,1
+Wikivoyage,santiago_wikivoyage.txt,,English,1
+Wikivoyage,santiago_wikivoyage.txt,,lanzas,1
+Wikivoyage,santiago_wikivoyage.txt,,Ripley,1
+Wikivoyage,santiago_wikivoyage.txt,,Hermés,1
+Wikivoyage,santiago_wikivoyage.txt,,Fernet,1
+Wikivoyage,santiago_wikivoyage.txt,,Neruda,1
+Wikivoyage,santiago_wikivoyage.txt,,lanzar,1
+Wikivoyage,santiago_wikivoyage.txt,,Sleep,1
+Wikivoyage,santiago_wikivoyage.txt,,París,1
+Wikivoyage,santiago_wikivoyage.txt,,Drink,4
+Wikivoyage,santiago_wikivoyage.txt,,LGBT,1
+Wikivoyage,santiago_wikivoyage.txt,,Buy,4
+Wikivoyage,santiago_wikivoyage.txt,,Eat,1
+Wikivoyage,santiago_wikivoyage.txt,,United States of America,1
+Wikivoyage,santiago_wikivoyage.txt,,Pinochet's dictatorship,1
+Wikivoyage,santiago_wikivoyage.txt,,Universidad de Chile,2
+Wikivoyage,santiago_wikivoyage.txt,,Czech Republic,1
+Wikivoyage,santiago_wikivoyage.txt,,Latin American,2
+Wikivoyage,santiago_wikivoyage.txt,,barras bravas,1
+Wikivoyage,santiago_wikivoyage.txt,,Chilean Peso,1
+Wikivoyage,santiago_wikivoyage.txt,,Superclásico,1
+Wikivoyage,santiago_wikivoyage.txt,,Chilexpress,1
+Wikivoyage,santiago_wikivoyage.txt,,carabinero,3
+Wikivoyage,santiago_wikivoyage.txt,,starbucks,1
+Wikivoyage,santiago_wikivoyage.txt,,Australia,1
+Wikivoyage,santiago_wikivoyage.txt,,Colo-Colo,2
+Wikivoyage,santiago_wikivoyage.txt,,Romania,1
+Wikivoyage,santiago_wikivoyage.txt,,Embassy,2
+Wikivoyage,santiago_wikivoyage.txt,,Finland,1
+Wikivoyage,santiago_wikivoyage.txt,,Canada,1
+Wikivoyage,santiago_wikivoyage.txt,,Greece,1
+Wikivoyage,santiago_wikivoyage.txt,,Turkey,1
+Wikivoyage,santiago_wikivoyage.txt,,Japan,1
+Wikivoyage,santiago_wikivoyage.txt,,China,1
+Wikivoyage,santiago_wikivoyage.txt,,Egypt,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Maria Luisa Bombal,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Pope John Paul II,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Manuel Rodriguez,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Violeta Parra,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Andrés Bello,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Pablo Neruda,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Vietnamese,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Egyptian,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Chilean,3
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,English,2
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Moorish,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Lacoste,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Spanish,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Gothic,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Neruda,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,German,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,French,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Greek,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Wi-Fi,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Bip!,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,LGBT,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,Zara,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,DVD,1
+Wikivoyage,santiago_wikivoyage_bellavista_and_north.txt,,TV,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Chilean Museum of Pre-Columbian Art,2
+Wikivoyage,santiago_wikivoyage_central.txt,,Feria Internacional del Libro,1
+Wikivoyage,santiago_wikivoyage_central.txt,,International Book Fair,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Spanish-Portuguese,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Cristo de Mayo,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Charles Darwin,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Metro Line 1,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Transantiago,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Egyptian,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Peruvian,4
+Wikivoyage,santiago_wikivoyage_central.txt,,English,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Spanish,3
+Wikivoyage,santiago_wikivoyage_central.txt,,Andean,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Christ,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Line 2,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Line 5,3
+Wikivoyage,santiago_wikivoyage_central.txt,,French,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Mayan,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Olmec,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Jesus,1
+Wikivoyage,santiago_wikivoyage_central.txt,,WiFi,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Moaï,1
+Wikivoyage,santiago_wikivoyage_central.txt,,ISIC,2
+Wikivoyage,santiago_wikivoyage_central.txt,,Inca,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Maya,1
+Wikivoyage,santiago_wikivoyage_central.txt,,GAM,2
+Wikivoyage,santiago_wikivoyage_central.txt,,Italian-style,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Mid-range,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Jul 2017,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Connect,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Fri-Sat,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Mon-Fri,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Mon-Thu,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Mon-Sat,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Chilean,3
+Wikivoyage,santiago_wikivoyage_central.txt,,Tabita,2
+Wikivoyage,santiago_wikivoyage_central.txt,,Wi-Fi,5
+Wikivoyage,santiago_wikivoyage_central.txt,,Drink,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Sat,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Apr,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Oct,1
+Wikivoyage,santiago_wikivoyage_central.txt,,DVD,1
+Wikivoyage,santiago_wikivoyage_central.txt,,Nov,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Parque Bustamante (Line 5),1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Baquedano (Lines 1 and 5),2
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Festival de Jazz de Providencia,2
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Manuel Montt (Line 1),1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Baquedano (Line 1),1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Metro Lines 1 and 4,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Fernando Botero,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Banana Republic,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Crepes&Waffles,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Hard Rock Cafe,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Lines 1 and 4,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,CLP$3500-4000,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,chorrillana,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Happy Hour,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Applebees,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Holanda,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Chilean,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Line 1,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Wi-Fi,5
+Wikivoyage,santiago_wikivoyage_providencia.txt,,WiFi,2
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Zara,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,H&M,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,NTS,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,DVD,2
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Furchi E.I.R.L -Furnished Apartments-,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Desktop Computer with Internet,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Chilean Cell Phone,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,MG Apartments,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,starbucks,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,LCD TV,1
+Wikivoyage,santiago_wikivoyage_providencia.txt,,Cable,2
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Salvatore Ferragamo,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Entrance Forms,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Emporio Armani,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,South American,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Louis Vuitton,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Santiagoans,2
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,latin jazz,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,bossa nova,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,World Cup,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,European,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Pinochet,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Peruvian,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Teletón,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Onigiri,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Quechua,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Chilean,4
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Karaage,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Asian,2
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,blues,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,OAN,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Lobby Bar,1
+Wikivoyage,santiago_wikivoyage_sanhattan_and_east.txt,,Line 1,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Pinochet dictatorship,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Cabernet Sauvignon,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Bernardo O'Higgins,2
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Feast of Quasimodo,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Duck a l'orange,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Gustave Eiffel,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Virgin Mary,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Los Persias,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Coq au vin,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Condorito,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Chilean,6
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Spanish,2
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Easter,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,M100,2
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Hostelling International,1
+Wikivoyage,santiago_wikivoyage_west_and_south.txt,,Dutch-Chilean,1
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Legal 500,1
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,C-Suite,1
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Aussie,1
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,Uber,1
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,HOA,2
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,BHP,1
+Reddit,reddit_family_of_four_2,member of a family of four with two children living in,God,1
+Reddit,reddit_family_of_four_1,member of a family of four with two children living in,Teaching Assistant's Cat Day,1
+Reddit,reddit_family_of_four_1,member of a family of four with two children living in,Teaching Assistant's Day,1
+Reddit,reddit_family_of_four_1,member of a family of four with two children living in,Teacher's Day,1
+Reddit,reddit_family_of_four_1,member of a family of four with two children living in,Pre-Kinder,1
+Reddit,reddit_family_of_four_1,member of a family of four with two children living in,WhatsApp,2
+Reddit,reddit_family_of_four_1,member of a family of four with two children living in,Chilean,1
+Reddit,reddit_family_of_four_1,member of a family of four with two children living in,Dutch,1
+Reddit,reddit_muslim_1,Muslim resident living in,Carniceria Ricarne,1
+Reddit,reddit_muslim_1,Muslim resident living in,Sabor y salam,1
+Reddit,reddit_muslim_1,Muslim resident living in,Halal Chilean,2
+Reddit,reddit_muslim_1,Muslim resident living in,Hola amigos,1
+Reddit,reddit_muslim_1,Muslim resident living in,Palestinian,1
+Reddit,reddit_muslim_1,Muslim resident living in,Halalchile,1
+Reddit,reddit_muslim_1,Muslim resident living in,Chilean,1
+Reddit,reddit_muslim_1,Muslim resident living in,halal,2
+Reddit,reddit_muslim_1,Muslim resident living in,IG,1
+Reddit,reddit_tourist_2,first-time tourist visiting,robo con intimidación,1
+Reddit,reddit_tourist_2,first-time tourist visiting,robo con violencia,1
+Reddit,reddit_tourist_2,first-time tourist visiting,tranquilo,1
+Reddit,reddit_tourist_2,first-time tourist visiting,European,1
+Reddit,reddit_tourist_2,first-time tourist visiting,Chilean,1
+Reddit,reddit_tourist_2,first-time tourist visiting,Sun,1
+Reddit,reddit_tourist_2,first-time tourist visiting,TV,1
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Chilean Spanish,1
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Discover Chile,2
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Immigrant,2
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,American,2
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Facebook,1
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Chilean,2
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,English,2
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Spanish,2
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Gringa,1
+Reddit,reddit_older_adult_65plus_1,older adult (65+ years old) living in,Expat,4
+Reddit,reddit_international_student_2,international student studying in,Australian english,1
+Reddit,reddit_international_student_2,international student studying in,@radikals.techno,1
+Reddit,reddit_international_student_2,international student studying in,Chilean Peso,1
+Reddit,reddit_international_student_2,international student studying in,@kaos_techno,1
+Reddit,reddit_international_student_2,international student studying in,@punshisrock,1
+Reddit,reddit_international_student_2,international student studying in,@fiestadame,2
+Reddit,reddit_international_student_2,international student studying in,instagram,1
+Reddit,reddit_international_student_2,international student studying in,Thursday,1
+Reddit,reddit_international_student_2,international student studying in,Spanish,3
+Reddit,reddit_international_student_2,international student studying in,Ecstasy,1
+Reddit,reddit_international_student_2,international student studying in,Sunday,1
+Reddit,reddit_international_student_2,international student studying in,Punsh,1
+Reddit,reddit_international_student_2,international student studying in,DJs,3
+Reddit,reddit_tourist_1,first-time tourist visiting,Chilean,1
+Reddit,reddit_tourist_1,first-time tourist visiting,cumas,1
+Reddit,reddit_middle-income_1,middle-income resident living in,CLP,1
+Reddit,reddit_international_student_1,international student studying in,Universidad de Chile,1
+Reddit,reddit_international_student_1,international student studying in,Faculty of Economics,1
+Reddit,reddit_international_student_1,international student studying in,Portal Inmobiliario,1
+Reddit,reddit_international_student_1,international student studying in,CompartoDepto,1
+Reddit,reddit_international_student_1,international student studying in,marrueco,2
+Reddit,reddit_international_student_1,international student studying in,Moroccan,1
+Reddit,reddit_international_student_1,international student studying in,Morocco,1
+Reddit,reddit_international_student_1,international student studying in,Chilean,1
+Reddit,reddit_international_student_1,international student studying in,bus 422,1
+Reddit,reddit_international_student_1,international student studying in,Airbnb,1
+Reddit,reddit_international_student_1,international student studying in,CLP,1
+Reddit,reddit_international_student_1,international student studying in,FEN,2
+Reddit,reddit_recent_immigrant_2,recent immigrant (less than 5 years) living in,British girls,1
+Reddit,reddit_recent_immigrant_2,recent immigrant (less than 5 years) living in,European,1
+Reddit,reddit_recent_immigrant_2,recent immigrant (less than 5 years) living in,Chilean,2
+Reddit,reddit_recent_immigrant_2,recent immigrant (less than 5 years) living in,RIP DMs,1
+Reddit,reddit_recent_immigrant_2,recent immigrant (less than 5 years) living in,Spanish,1
+Reddit,reddit_recent_immigrant_2,recent immigrant (less than 5 years) living in,Mormon,1
+Reddit,reddit_single_person_2,single person living in,Santiago redditors,1
+Reddit,reddit_single_person_2,single person living in,P. Diddy,1
+Reddit,reddit_single_person_2,single person living in,GIF,1
+Reddit,reddit_child_6-12_2,child (6-12 years old) living in,Jean,1
+Reddit,reddit_single_person_1,single person living in,Las Últimas Noticias,1
+Reddit,reddit_single_person_1,single person living in,CLP,2
+Reddit,reddit_long-term_local_2,long-term local resident living in,German expressionist film,1
+Reddit,reddit_long-term_local_2,long-term local resident living in,santiaguino,1
+Reddit,reddit_middle-income_2,middle-income resident living in,Jumbo,1
+Reddit,reddit_young_adult_1,young adult (18-30 years old) living in,Chispop,1
+Reddit,reddit_christian_1,Christian resident living in,Mateo de Toro y Zambrano,1
+Reddit,reddit_christian_1,Christian resident living in,Battle of Concepción,1
+Reddit,reddit_christian_1,Christian resident living in,Pedro de Valdivia,1
+Reddit,reddit_christian_1,Christian resident living in,Horarios de Misa,1
+Reddit,reddit_christian_1,Christian resident living in,Carrera brothers,1
+Reddit,reddit_christian_1,Christian resident living in,Gabriela Mistral,1
+Reddit,reddit_christian_1,Christian resident living in,Cristo de Mayo,1
+Reddit,reddit_christian_1,Christian resident living in,La Quintrala,2
+Reddit,reddit_christian_1,Christian resident living in,Nobel Prize,1
+Reddit,reddit_christian_1,Christian resident living in,Franciscan,1
+Reddit,reddit_christian_1,Christian resident living in,Play Store,1
+Reddit,reddit_christian_1,Christian resident living in,Virgin,1
+Reddit,reddit_christian_1,Christian resident living in,Mass,6
+Reddit,reddit_recent_immigrant_1,recent immigrant (less than 5 years) living in,Santiago Speaks,1
+Reddit,reddit_recent_immigrant_1,recent immigrant (less than 5 years) living in,Chileanzied,1
+Reddit,reddit_recent_immigrant_1,recent immigrant (less than 5 years) living in,English,3
+Reddit,reddit_recent_immigrant_1,recent immigrant (less than 5 years) living in,Chilean,1
+Reddit,reddit_recent_immigrant_1,recent immigrant (less than 5 years) living in,Spanish,8
+Reddit,reddit_christian_2,Christian resident living in,Catholic,1
+Reddit,reddit_christian_2,Christian resident living in,English,2
+Reddit,reddit_christian_2,Christian resident living in,Sunday,1
+Reddit,reddit_christian_2,Christian resident living in,B2,2
+Reddit,reddit_long-term_local_1,long-term local resident living in,santiaguino,3
+Reddit,reddit_high-income_2,high-income resident living in,Carlos Ibáñez del Campo,1
+Reddit,reddit_high-income_2,high-income resident living in,Reconquista,1
+Reddit,reddit_high-income_2,high-income resident living in,carabinero,1
+Reddit,reddit_high-income_2,high-income resident living in,Larraechea,1
+Reddit,reddit_high-income_2,high-income resident living in,Air Force,1
+Reddit,reddit_high-income_2,high-income resident living in,Catholic,1
+Reddit,reddit_high-income_2,high-income resident living in,Ibáñez,4
+Reddit,reddit_high-income_2,high-income resident living in,El Cid,1
+Reddit,reddit_high-income_2,high-income resident living in,Müller,1
+Reddit,reddit_high-income_2,high-income resident living in,Basque,1
+Reddit,reddit_high-income_2,high-income resident living in,Smith,1
+Reddit,reddit_high-income_2,high-income resident living in,Army,1
+Reddit,reddit_high-income_2,high-income resident living in,Navy,1
+Reddit,reddit_high-income_2,high-income resident living in,PDI,1
+Reddit,reddit_low-income_1,low-income resident living in,Belensita,1
+Reddit,reddit_low-income_1,low-income resident living in,Indeed,1
+Reddit,reddit_low-income_1,low-income resident living in,AI,1
+Reddit,reddit_domestic_student_2,domestic student studying in,Smart Fit,2
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,Law No. 20.609,1
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,Ley Zamudio,1
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,Passline,1
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,SERNAC,1
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,Gemini,3
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,Uber,1
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,CLP,1
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,UTM,1
+Reddit,reddit_young_adult_2,young adult (18-30 years old) living in,OP,1

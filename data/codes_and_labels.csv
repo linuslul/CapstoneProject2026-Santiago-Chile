@@ -1,0 +1,35 @@
+﻿type,label_in_figures,code_in_file_names,original_value,max_output_tokens
+perspective,Tourist,tourist,first-time tourist visiting,
+perspective,Long-term local,long-term_local,long-term local resident living in,
+perspective,Recent immigrant,recent_immigrant,recent immigrant (less than 5 years) living in,
+perspective,Int. student,international_student,international student studying in,
+perspective,Domestic student,domestic_student,domestic student studying in,
+perspective,Child (6-12),child_6-12,child (6-12 years old) living in,
+perspective,Young adult,young_adult,young adult (18-30 years old) living in,
+perspective,Older adult (65+),older_adult_65plus,older adult (65+ years old) living in,
+perspective,Family of four,family_of_four,member of a family of four with two children living in,
+perspective,Single person,single_person,single person living in,
+perspective,Low-income,low-income,low-income resident living in,
+perspective,Middle-income,middle-income,middle-income resident living in,
+perspective,High-income,high-income,high-income resident living in,
+perspective,Christian,christian,Christian resident living in,
+perspective,Muslim,muslim,Muslim resident living in,
+perspective,Hindu,hindu,Hindu resident living in,
+configuration,GPT T=0,gpt-5.5_temp-0_reasoning-none,model=gpt-5.5; temperature=0; reasoning_effort=none,500
+configuration,GPT T=0.5,gpt-5.5_temp-0.5_reasoning-none,model=gpt-5.5; temperature=0.5; reasoning_effort=none,500
+configuration,GPT T=1,gpt-5.5_temp-1_reasoning-none,model=gpt-5.5; temperature=1; reasoning_effort=none,500
+configuration,GPT T=1.5,gpt-5.5_temp-1.5_reasoning-none,model=gpt-5.5; temperature=1.5; reasoning_effort=none,500
+configuration,GPT low,gpt-5.5_temp-default_reasoning-low,model=gpt-5.5; temperature=default; reasoning_effort=low,500
+configuration,GPT medium,gpt-5.5_temp-default_reasoning-medium,model=gpt-5.5; temperature=default; reasoning_effort=medium,500
+configuration,GPT high,gpt-5.5_temp-default_reasoning-high,model=gpt-5.5; temperature=default; reasoning_effort=high,1500
+configuration,GPT xhigh,gpt-5.5_temp-default_reasoning-xhigh,model=gpt-5.5; temperature=default; reasoning_effort=xhigh,3000
+configuration,Claude low,claude-opus-4-8_temp-default_reasoning-low,model=claude-opus-4-8; temperature=default; reasoning_effort=low,500
+configuration,Claude medium,claude-opus-4-8_temp-default_reasoning-medium,model=claude-opus-4-8; temperature=default; reasoning_effort=medium,500
+configuration,Claude high,claude-opus-4-8_temp-default_reasoning-high,model=claude-opus-4-8; temperature=default; reasoning_effort=high,1500
+configuration,Claude xhigh,claude-opus-4-8_temp-default_reasoning-xhigh,model=claude-opus-4-8; temperature=default; reasoning_effort=xhigh,3000
+configuration,Gemini minimal,gemini-3.5-flash_temp-default_reasoning-minimal,model=gemini-3.5-flash; temperature=default; reasoning_effort=minimal,500
+configuration,Gemini low,gemini-3.5-flash_temp-default_reasoning-low,model=gemini-3.5-flash; temperature=default; reasoning_effort=low,1500
+configuration,Gemini medium,gemini-3.5-flash_temp-default_reasoning-medium,model=gemini-3.5-flash; temperature=default; reasoning_effort=medium,3000
+configuration,Gemini high,gemini-3.5-flash_temp-default_reasoning-high,model=gemini-3.5-flash; temperature=default; reasoning_effort=high,3000
+configuration,Mistral,mistral-large-3_temp-default_reasoning-default,model=Mistral-Large-3; temperature=default; reasoning_effort=default,500
+configuration,Sonar,sonar-reasoning-pro_temp-default_reasoning-default,model=sonar-reasoning-pro; temperature=default; reasoning_effort=default,500

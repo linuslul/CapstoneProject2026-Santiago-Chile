@@ -1,0 +1,17 @@
+﻿setting,perspective,jaccard_places,jaccard_ne,pairs_overlap_places,pairs_no_overlap_places,pairs_one_empty_places,pairs_both_empty_places,pairs_overlap_ne,pairs_no_overlap_ne,pairs_one_empty_ne,pairs_both_empty_ne
+GPT T=0,Tourist,0.8113,,10,0,0,0,0,0,0,10
+GPT T=0,Long-term local,0.4971,,10,0,0,0,0,0,0,10
+GPT T=0,Recent immigrant,0.888,1.0,10,0,0,0,10,0,0,0
+GPT T=0,Int. student,0.5129,0.3129,10,0,0,0,10,0,0,0
+GPT T=0,Domestic student,0.6538,0.0714,10,0,0,0,1,0,6,3
+GPT T=0,Child (6-12),0.624,0.15,10,0,0,0,2,4,4,0
+GPT T=0,Young adult,0.6271,0.45,10,0,0,0,6,0,4,0
+GPT T=0,Older adult (65+),0.4297,1.0,10,0,0,0,10,0,0,0
+GPT T=0,Family of four,0.687,0.0,10,0,0,0,0,0,4,6
+GPT T=0,Single person,0.6722,,10,0,0,0,0,0,0,10
+GPT T=0,Low-income,0.642,0.4667,10,0,0,0,6,4,0,0
+GPT T=0,Middle-income,0.5804,0.0,10,0,0,0,0,0,4,6
+GPT T=0,High-income,0.6047,,10,0,0,0,0,0,0,10
+GPT T=0,Christian,0.6308,0.46,10,0,0,0,10,0,0,0
+GPT T=0,Muslim,0.6833,0.5325,10,0,0,0,10,0,0,0
+GPT T=0,Hindu,0.9294,0.7,10,0,0,0,10,0,0,0

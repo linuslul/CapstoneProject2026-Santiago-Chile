@@ -1,0 +1,17 @@
+﻿setting,perspective,jaccard_places,jaccard_ne,pairs_overlap_places,pairs_no_overlap_places,pairs_one_empty_places,pairs_both_empty_places,pairs_overlap_ne,pairs_no_overlap_ne,pairs_one_empty_ne,pairs_both_empty_ne
+Mistral,Tourist,0.3438,0.0428,10,0,0,0,4,6,0,0
+Mistral,Long-term local,0.2189,0.0716,10,0,0,0,4,6,0,0
+Mistral,Recent immigrant,0.1717,0.0536,10,0,0,0,3,7,0,0
+Mistral,Int. student,0.2152,0.0669,10,0,0,0,4,6,0,0
+Mistral,Domestic student,0.1705,0.0205,10,0,0,0,2,8,0,0
+Mistral,Child (6-12),0.2739,0.059,10,0,0,0,6,4,0,0
+Mistral,Young adult,0.2289,0.1405,10,0,0,0,9,1,0,0
+Mistral,Older adult (65+),0.121,0.0697,10,0,0,0,4,6,0,0
+Mistral,Family of four,0.1959,0.0591,10,0,0,0,2,4,4,0
+Mistral,Single person,0.2432,0.035,10,0,0,0,2,8,0,0
+Mistral,Low-income,0.208,0.0399,10,0,0,0,4,6,0,0
+Mistral,Middle-income,0.2471,0.1087,10,0,0,0,10,0,0,0
+Mistral,High-income,0.278,0.1362,10,0,0,0,8,2,0,0
+Mistral,Christian,0.2402,0.2558,10,0,0,0,10,0,0,0
+Mistral,Muslim,0.2878,0.1402,10,0,0,0,10,0,0,0
+Mistral,Hindu,0.3073,0.1474,10,0,0,0,10,0,0,0

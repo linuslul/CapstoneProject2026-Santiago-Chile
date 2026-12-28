@@ -1,0 +1,17 @@
+﻿setting,perspective,jaccard_places,jaccard_ne,pairs_overlap_places,pairs_no_overlap_places,pairs_one_empty_places,pairs_both_empty_places,pairs_overlap_ne,pairs_no_overlap_ne,pairs_one_empty_ne,pairs_both_empty_ne
+Gemini medium,Tourist,0.4455,0.0869,10,0,0,0,4,6,0,0
+Gemini medium,Long-term local,0.3683,0.0802,10,0,0,0,9,1,0,0
+Gemini medium,Recent immigrant,0.3705,0.1071,10,0,0,0,8,2,0,0
+Gemini medium,Int. student,0.4308,0.2697,10,0,0,0,10,0,0,0
+Gemini medium,Domestic student,0.3497,0.1581,10,0,0,0,8,2,0,0
+Gemini medium,Child (6-12),0.2518,0.1178,10,0,0,0,8,2,0,0
+Gemini medium,Young adult,0.4029,0.1327,10,0,0,0,8,2,0,0
+Gemini medium,Older adult (65+),0.2872,0.1059,10,0,0,0,6,4,0,0
+Gemini medium,Family of four,0.3414,0.2917,10,0,0,0,10,0,0,0
+Gemini medium,Single person,0.3525,0.1319,10,0,0,0,6,4,0,0
+Gemini medium,Low-income,0.36,0.1294,10,0,0,0,9,1,0,0
+Gemini medium,Middle-income,0.306,0.2828,10,0,0,0,10,0,0,0
+Gemini medium,High-income,0.4739,0.0476,10,0,0,0,2,8,0,0
+Gemini medium,Christian,0.3664,0.1586,10,0,0,0,8,2,0,0
+Gemini medium,Muslim,0.4149,0.3832,10,0,0,0,10,0,0,0
+Gemini medium,Hindu,0.3616,0.1762,10,0,0,0,10,0,0,0
